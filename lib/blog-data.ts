@@ -284,7 +284,7 @@ export const blogPosts: BlogPost[] = [
       "Layanan profesional pelancaran saluran pipa mampet 24 jam di Bandung untuk WC tersumbat, wastafel dapur penuh lemak, floor drain kamar mandi, dan pipa got pembuangan air kotor tanpa bongkar keramik, garansi 100% lancar.",
     category: "Saluran Mampet",
     date: "2026-08-21",
-    updatedDate: "2026-11-12",
+    updatedDate: "2026-11-25",
     author: "Tim Ahli Klinik Pipa",
     readTime: "9 menit baca",
     tags: [
@@ -371,7 +371,7 @@ export const blogPosts: BlogPost[] = [
       "Layanan jasa cuci detox pipa air bersih kotor di Bandung menggunakan teknologi Hydro Pressure Flushing alami tanpa zat kimia. Menghilangkan kerak hitam, bau karat, dan cacing keran bergaransi.",
     category: "Detox Pipa Kotor",
     date: "2026-08-21",
-    updatedDate: "2026-11-12",
+    updatedDate: "2026-11-25",
     author: "Tim Ahli Klinik Pipa",
     readTime: "7 menit baca",
     tags: [
@@ -425,7 +425,7 @@ export const blogPosts: BlogPost[] = [
       "Layanan jasa deteksi lokasi pipa air bocor tersembunyi di dalam tembok atau bawah lantai di Bandung menggunakan teknologi sensor geofon akustik & thermal imaging camera presisi tinggi bergaransi.",
     category: "Deteksi Pipa Bocor",
     date: "2026-08-21",
-    updatedDate: "2026-11-12",
+    updatedDate: "2026-11-25",
     author: "Tim Ahli Klinik Pipa",
     readTime: "8 menit baca",
     tags: [
@@ -478,7 +478,7 @@ export const blogPosts: BlogPost[] = [
       "Panduan lengkap rincian tarif jasa pelancaran saluran pipa air mampet di Bandung untuk wastafel cuci piring, kloset WC, floor drain kamar mandi, dan got tanpa bongkar lantai. Tarif jujur bergaransi lancar.",
     category: "Saluran Mampet",
     date: "2026-09-01",
-    updatedDate: "2026-11-20",
+    updatedDate: "2026-11-25",
     author: "Tim Ahli Klinik Pipa",
     readTime: "7 menit baca",
     tags: [
