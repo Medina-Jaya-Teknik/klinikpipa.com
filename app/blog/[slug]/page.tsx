@@ -700,10 +700,18 @@ export default async function BlogSlugPage({ params }: BlogSlugProps) {
                 </div>
                 <div>
                   <h4 className="text-xs sm:text-sm font-extrabold text-slate-900">
-                    Saluran Mampet Darurat? Hubungi Teknisi Siaga 24 Jam
+                    {post.category === "Detox Pipa Kotor"
+                      ? "Butuh Cuci Detox Pipa Air Bersih? Hubungi Teknisi 24 Jam"
+                      : post.category === "Deteksi Pipa Bocor"
+                      ? "Indikasi Pipa Air Bocor? Hubungi Teknisi Sensor Akustik"
+                      : "Saluran Mampet Darurat? Hubungi Teknisi Siaga 24 Jam"}
                   </h4>
                   <p className="text-[11px] sm:text-xs text-slate-600 font-medium">
-                    Respon kilat 25–45 menit ke lokasi rumah, ruko, restoran se-Bandung Raya.
+                    {post.category === "Detox Pipa Kotor"
+                      ? "Kuras tuntas kerak hitam, karat & cacing pipa air rumah se-Bandung Raya."
+                      : post.category === "Deteksi Pipa Bocor"
+                      ? "Lacak titik pipa bocor akurat 99% tanpa bobok acak se-Bandung Raya."
+                      : "Respon kilat 25–45 menit ke lokasi rumah, ruko, restoran se-Bandung Raya."}
                   </p>
                 </div>
               </div>
@@ -711,7 +719,7 @@ export default async function BlogSlugPage({ params }: BlogSlugProps) {
                 href={`tel:${siteConfig.phoneRaw}`}
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-700 hover:bg-sky-800 text-white font-bold text-xs shadow-xs transition-all whitespace-nowrap"
               >
-                <span>☎ {siteConfig.phone}</span>
+                <span>☎️ {siteConfig.phone}</span>
               </a>
             </div>
           </section>
@@ -723,12 +731,16 @@ export default async function BlogSlugPage({ params }: BlogSlugProps) {
                 {post.category === "Saluran Mampet"
                   ? "Saluran Air Mampet atau Kloset WC Tersumbat di Bandung?"
                   : post.category === "Deteksi Pipa Bocor"
-                    ? "Mengalami Masalah Pipa Bocor Tersembunyi di Bandung?"
-                    : "Mengalami Masalah Pipa Bocor, Kotor, atau Mampet di Bandung?"}
+                  ? "Mengalami Masalah Pipa Bocor Tersembunyi di Bandung?"
+                  : post.category === "Detox Pipa Kotor"
+                  ? "Air Keran Keruh, Kuning, Berbau Karat, atau Pipa Berkerak di Bandung?"
+                  : "Mengalami Masalah Pipa Bocor, Kotor, atau Mampet di Bandung?"}
               </h3>
               <p className="text-xs text-slate-600 font-medium mt-1">
                 {post.category === "Saluran Mampet"
                   ? "Konsultasikan langsung dengan teknisi spesialis pelancar saluran Klinik Pipa. Siap meluncur 24 jam ke lokasi Anda."
+                  : post.category === "Detox Pipa Kotor"
+                  ? "Konsultasikan jasa cuci detox pipa air bersih Klinik Pipa. Metode hydro pressure flushing tanpa zat kimia berbahaya."
                   : "Konsultasikan langsung dengan teknisi Klinik Pipa. Siap datang 24 jam nonstop ke lokasi Anda."}
               </p>
             </div>

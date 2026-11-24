@@ -363,9 +363,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "jasa-detox-pipa-kotor-bandung",
     title: "Jasa Detox Pipa Kotor Bandung - Cuci Pipa Air Bersih Bebas Kerak & Cacing",
-    metaTitle: "Cuci Pipa Bandung - Detox Bebas Kerak & Cacing",
+    metaTitle: "Jasa Detox Pipa Kotor Bandung - Bebas Kerak & Cacing",
     metaDescription:
-      "Jasa cuci pipa air bersih Bandung metode detox alami tanpa kimia. Rontokkan kerak hitam, bau karat, & cacing pipa. Hubungi ☎️ 0898-9890-071.",
+      "Jasa detox pipa kotor Bandung metode cuci pipa air bersih alami tanpa kimia. Rontokkan kerak hitam & cacing pipa. Hubungi ☎️ 0898-9890-071.",
     servicePrice: "450000",
     excerpt:
       "Layanan jasa cuci detox pipa air bersih kotor di Bandung menggunakan teknologi Hydro Pressure Flushing alami tanpa zat kimia. Menghilangkan kerak hitam, bau karat, dan cacing keran bergaransi.",
@@ -383,6 +383,32 @@ export const blogPosts: BlogPost[] = [
       "Hydro Flushing Pressure",
     ],
     image: "/images/blog/jasa-detox-pipa-kotor-bandung.webp",
+    reviews: [
+      {
+        name: "Ibu Rina Kusuma Dewi",
+        location: "Setiabudi, Bandung",
+        ratingValue: "5",
+        datePublished: "2026-11-04",
+        reviewBody:
+          "Air keran di rumah kuning keruh dan bau karat. Setelah di-detox hydro flushing oleh Klinik Pipa, keluar kerak hitam banyak sekali. Sekarang airnya super jernih dan segar!",
+      },
+      {
+        name: "Bpk. Agung Pratama",
+        location: "Dago, Bandung",
+        ratingValue: "5",
+        datePublished: "2026-11-12",
+        reviewBody:
+          "Keran kamar mandi sering keluar cacing darah kecil. Panggil tim detox Klinik Pipa pengerjaan 1 jam tuntas tanpa zat kimia berbahaya. Sekarang mandi jadi tenang bebas cacing.",
+      },
+      {
+        name: "drg. Fitriani",
+        location: "Buah Batu, Bandung",
+        ratingValue: "5",
+        datePublished: "2026-11-19",
+        reviewBody:
+          "Pipa instalasi klinik dan toren air bersih dibersihkan dengan metode hydro pulse. Hasilnya sangat memuaskan, debit air keran jadi deras kembali dan bebas kerak kotoran.",
+      },
+    ],
     content: [
       "## Cuci Pipa Air yang Keruh, Kuning, atau Berbau",
       "Cuci pipa perlu dilakukan saat keran tetap kotor setelah toren dikuras. Kerak, lumpur, dan lendir menempel di puluhan meter pipa di dalam dinding, bukan hanya di tangki. Detox pipa air Bandung menguras endapan itu tanpa bahan kimia.",
@@ -437,6 +463,32 @@ export const blogPosts: BlogPost[] = [
       "Pelacakan Pipa PDAM Bocor",
     ],
     image: "/images/blog/jasa-deteksi-pipa-bocor-bandung.webp",
+    reviews: [
+      {
+        name: "Bambang Sudrajat",
+        location: "Cicendo, Bandung",
+        ratingValue: "5",
+        datePublished: "2026-10-18",
+        reviewBody:
+          "Titik pipa bocor di bawah keramik teras langsung ketemu dalam 45 menit pakai alat sensor akustik. Hanya bongkar 1 keramik, tagihan PDAM langsung normal kembali!",
+      },
+      {
+        name: "Ibu Hany Wulandari",
+        location: "Cidadap, Bandung",
+        ratingValue: "5",
+        datePublished: "2026-11-08",
+        reviewBody:
+          "Dinding kamar tidur rembes terus padahal sudah dicat waterproofing berkali-kali. Panggil Klinik Pipa ternyata pipa air bersih bocor halus di balik semen. Pelacakan sangat presisi!",
+      },
+      {
+        name: "Pak Irwan Setiawan",
+        location: "Sukajadi, Bandung",
+        ratingValue: "5",
+        datePublished: "2026-11-16",
+        reviewBody:
+          "Pompa pendorong nyala tiap 5 menit bikin listrik boros. Dilacak pakai thermal camera langsung ketahuan sambungan T pipa pecah. Sangat recommended dan hemat biaya bongkar.",
+      },
+    ],
     content: [
       "Tagihan air PDAM Anda bulan ini tiba-tiba melesat menjadi jutaan rupiah? Atau pompa jet pump Anda terus menyala mati sepanjang malam meskipun tidak ada keran yang menyala? Jika ya, kemungkinan besar ada pipa air bersih yang pecah atau bocor halus di bawah lantai atau di balik tembok rumah Anda!",
       "Kebocoran pipa air tersembunyi (concealed pipe leak) adalah masalah darurat yang membutuhkan penanganan presisi tinggi. Tanpa alat deteksi canggih, Anda akan terjebak dalam pembobokan lantai dan tembok yang serampangan oleh tukang bangunan biasa, yang sering kali berujung pada keramik rumah hancur berantakan namun titik kebocoran tak kunjung ditemukan.",
