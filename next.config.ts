@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      {
+        source: "/blog/biaya-deteksi-pipa-bocor-bandung-harga-saluran-mampet",
+        destination: "/blog/biaya-jasa-saluran-mampet-bandung",
+        permanent: true,
+      },
+    ];
+  },
   async rewrites() {
     return [
       {

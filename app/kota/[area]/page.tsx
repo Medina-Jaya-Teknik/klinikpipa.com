@@ -30,10 +30,10 @@ export async function generateMetadata({ params }: AreaPageProps): Promise<Metad
   }
 
   const areaTitle = areaData.slug === "bandung"
-    ? "Jasa Saluran Mampet & Deteksi Pipa Bocor Bandung 24 Jam | Klinik Pipa"
-    : `Jasa Saluran Mampet & Pipa Bocor ${areaData.name} 24 Jam | Klinik Pipa`;
+    ? "Jasa Plumbing & Saluran Pipa Bandung 24 Jam | Klinik Pipa"
+    : `Jasa Tukang Pipa & Saluran Air ${areaData.name} 24 Jam | Klinik Pipa`;
 
-  const areaDesc = `Jasa saluran mampet & deteksi pipa bocor 24 jam ${areaData.name} tanpa bongkar! Teknisi tiba 30 mnt bergaransi. Hubungi ☎️ 0898-9890-071.`;
+  const areaDesc = `Layanan perbaikan saluran air & instalasi pipa 24 jam ${areaData.name} tanpa bongkar keramik! Teknisi tiba 30 mnt bergaransi. Hubungi ☎️ 0898-9890-071.`;
 
   return {
     title: {

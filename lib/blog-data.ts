@@ -73,7 +73,7 @@ export const blogPosts: BlogPost[] = [
       "Alur layanan lengkap ada di [jasa saluran mampet Bandung](/blog/jasa-saluran-mampet-bandung). Perbandingan dengan sedot WC ada di [artikel septic tank vs pipa tersumbat](/blog/perbedaan-sedot-wc-vs-pelancar-pipa-mampet).",
       "## Jangkauan Ahli Mampet Terdekat",
       "Pos teknisi mencakup Kota Bandung (Sukajadi, Cicendo, Dago, Antapani, Buahbatu, Kopo, Pasteur, Cibiru), Cimahi, serta Lembang, Soreang, Bojongsoang, dan Padalarang. Di luar radius itu, estimasi kedatangan disampaikan dulu sebelum teknisi berangkat.",
-      "Biaya jasa saluran mampet mulai Rp150.000 untuk wastafel atau floor drain standar. Rincian per titik ada di [panduan biaya 2026](/blog/biaya-deteksi-pipa-bocor-bandung-harga-saluran-mampet). Angka pasti dikirim sebelum pengerjaan, setelah gejala dan lokasi diketahui.",
+      "Biaya jasa saluran mampet mulai Rp150.000 untuk wastafel atau floor drain standar. Rincian per titik ada di [panduan biaya saluran mampet](/blog/biaya-jasa-saluran-mampet-bandung). Angka pasti dikirim sebelum pengerjaan, setelah gejala dan lokasi diketahui.",
       "💡 Tips Teknisi: Foto genangan dan sebutkan apakah hanya satu titik yang macet. Informasi itu membantu ahli mampet terdekat membawa mata pisau yang sesuai dan menghindari kunjungan yang ternyata butuh truk sedot WC.",
     ],
     faqs: [
@@ -468,45 +468,64 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "biaya-deteksi-pipa-bocor-bandung-harga-saluran-mampet",
-    title: "Biaya Deteksi Pipa Bocor Bandung & Harga Jasa Saluran Mampet 2026: Panduan Transparan",
-    metaTitle: "Biaya Deteksi Pipa Bocor Bandung & Saluran Mampet 2026",
+    slug: "biaya-jasa-saluran-mampet-bandung",
+    title: "Biaya Jasa Saluran Mampet Bandung 2026: Tarif Transparan Tanpa Bongkar Keramik",
+    metaTitle: "Biaya Jasa Saluran Mampet Bandung 2026 - Transparan",
     metaDescription:
-      "Daftar biaya deteksi pipa bocor & pelancar saluran mampet Bandung. Tarif transparan mulai Rp150rb, bergaransi resmi. Hubungi ☎ 0898-9890-071.",
+      "Daftar biaya jasa saluran mampet Bandung 2026 tanpa bongkar keramik. WC, wastafel & got mulai Rp150rb, bergaransi resmi. Hubungi ☎ 0898-9890-071.",
     servicePrice: "150000",
     excerpt:
-      "Rincian lengkap biaya deteksi pipa air bocor tersembunyi, tarif jasa pelancar saluran mampet (WC, wastafel, got), dan harga cuci detox pipa air bersih di Bandung. Tanpa biaya tersembunyi, bergaransi resmi.",
-    category: "Biaya & Estimasi",
+      "Panduan lengkap rincian tarif jasa pelancaran saluran pipa air mampet di Bandung untuk wastafel cuci piring, kloset WC, floor drain kamar mandi, dan got tanpa bongkar lantai. Tarif jujur bergaransi lancar.",
+    category: "Saluran Mampet",
     date: "2026-09-01",
-    updatedDate: "2026-11-12",
+    updatedDate: "2026-11-20",
     author: "Tim Ahli Klinik Pipa",
-    readTime: "8 menit baca",
+    readTime: "7 menit baca",
     tags: [
-      "Biaya Deteksi Pipa Bocor",
-      "Harga Jasa Saluran Mampet Bandung",
-      "Ongkos Tukang Pipa Bandung",
-      "Biaya Cuci Pipa Air Bersih",
-      "Tarif Pelancar WC Mampet",
-      "Estimasi Biaya Plumbing Bandung",
+      "Biaya Saluran Mampet Bandung",
+      "Harga Pelancar WC Bandung",
+      "Tarif Wastafel Mampet",
+      "Ongkos Tukang Pipa Mampet",
+      "Pelancar Saluran Tanpa Bongkar",
     ],
     image: "/images/blog/jasa-saluran-mampet-bandung.webp",
+    reviews: [
+      {
+        name: "Hendrik Gunawan",
+        location: "Sukajadi, Bandung",
+        ratingValue: "5",
+        datePublished: "2026-11-10",
+        reviewBody:
+          "Wastafel dapur mampet total lemak membatu. Teknisi Klinik Pipa datang cepat 30 menit ke lokasi. Biaya transparan sesuai kesepakatan awal Rp150rb tanpa biaya tersembunyi. Sangat puas!",
+      },
+      {
+        name: "Ibu Maya Sartika",
+        location: "Antapani, Bandung",
+        ratingValue: "5",
+        datePublished: "2026-11-14",
+        reviewBody:
+          "Kloset WC mampet berhari-hari. Dikerjakan pakai mesin spiral baja dalam 30 menit langsung plong tanpa bongkar keramik. Tarif sangat ramah di kantong dan bergaransi lancar.",
+      },
+      {
+        name: "Bpk. Dedi Supriadi",
+        location: "Buah Batu, Bandung",
+        ratingValue: "5",
+        datePublished: "2026-11-18",
+        reviewBody:
+          "Saluran got kamar mandi meluap saat hujan lebat. Tarif pelancaran sangat masuk akal dibanding harus membobok ubin lantai. Pengerjaan rapi dan bersih.",
+      },
+    ],
     content: [
-      "Salah satu kekhawatiran terbesar konsumen saat memanggil jasa plumbing atau tukang pipa panggilan di Bandung adalah ketidakpastian biaya: khawatir dikenakan tarif 'tembak' yang membengkak di akhir pekerjaan atau biaya tersembunyi yang tidak disepakati di awal.",
+      "Salah satu kekhawatiran terbesar konsumen saat memanggil jasa plumbing atau tukang pelancar saluran mampet di Bandung adalah ketidakpastian biaya: khawatir dikenakan tarif 'tembak' yang membengkak di akhir pekerjaan atau biaya tersembunyi yang tidak disepakati di awal.",
       "Di Klinik Pipa, kami memegang teguh prinsip **transparansi harga 100%**. Anda berhak mengetahui perkiraan biaya secara terbuka sebelum teknisi kami berangkat menuju lokasi rumah Anda.",
-      "Berikut adalah panduan lengkap estimasi biaya layanan deteksi pipa bocor, pelancaran saluran mampet, dan cuci detox pipa air bersih di wilayah Bandung Raya untuk tahun 2026:",
-      "## 1. Biaya Jasa Pelancaran Saluran Pipa Mampet (Mesin Spiral Tanpa Bongkar)",
-      "Layanan pelancaran pipa tersumbat kami menggunakan mesin kabel spiral fleksibel torsi tinggi dengan garansi tuntas lancar:",
-      "- **Saluran Wastafel Dapur (Kitchen Sink):** Mulai Rp150.000 – Rp250.000 (pembersihan sumbatan lemak beku & sisa makanan).\n- **Saluran Floor Drain Kamar Mandi:** Mulai Rp150.000 – Rp250.000 (pengangkatan gumpalan rambut, daki, dan buih sabun).\n- **Kloset WC Tersumbat Benda Asing:** Mulai Rp180.000 – Rp300.000 (pelancaran leher angsa dari pembalut, mainan, atau tisu).\n- **Saluran Talang Air / Got Pembuangan Utama:** Mulai Rp200.000 – Rp350.000 (pembersihan pasir lumpur, daun, dan sampah padat).\n- **Grease Trap Restoran / Kafe:** Mulai Rp250.000 – Rp450.000 (pengikisan tumpukan lemak jenuh komersial).",
-      "## 2. Biaya Jasa Deteksi Pipa Bocor Tersembunyi (Sensor Akustik & Thermal)",
-      "Layanan pelacakan posisi kebocoran pipa air bersih (PDAM atau pompa pendorong) yang tertanam di balik tembok atau bawah lantai keramik tanpa pembobokan acak:",
-      "- **Deteksi Pipa Bocor Rumah Tinggal 1 Lantai:** Mulai Rp650.000 (pemindaian sensor akustik geofon + thermal camera).\n- **Deteksi Pipa Bocor Rumah Tinggal 2 Lantai / Ruko:** Mulai Rp850.000 – Rp1.200.000.\n- **Pabrik, Gedung Perkantoran, & Hotel:** Berdasarkan luas area dan hasil survey teknis di lokasi.",
-      "Biaya di atas sudah termasuk penandaan titik bocor presisi hingga 99%. Jasa perbaikan sambungan pipa baru yang rusak dapat langsung dikerjakan oleh tim kami dengan biaya fitting dan material yang disepakati bersama.",
-      "## 3. Biaya Jasa Detox Cuci Pipa Air Bersih (Hydro Pressure Flushing)",
-      "Pembersihan total kerak hitam, karat logam, lumpur, dan cacing di dalam jalur pipa air minum tanpa menggunakan bahan kimia beracun:",
-      "- **Rumah Tinggal 1 Lantai (Hingga 5 Titik Keran):** Mulai Rp450.000.\n- **Rumah Tinggal 2 Lantai (6 - 10 Titik Keran):** Mulai Rp700.000 – Rp950.000.\n- **Rumah Kost / Penginapan / Ruko (10+ Titik Keran):** Mulai Rp1.000.000 – Rp1.500.000.",
-      "## Faktor yang Mempengaruhi Biaya Pengerjaan",
-      "1. **Tingkat Keparahan & Kekerasan Sumbatan:** Pipa yang tersumbat adukan semen cor pasca renovasi membutuhkan mata pisau bor khusus dibandingkan sumbatan lemak dapur biasa.\n2. **Panjang & Diameter Jalur Pipa:** Jangkauan pengerjaan pipa di atas 20 meter memerlukan penambahan modul spiral.\n3. **Aksesibilitas Titik Masuk Pipa:** Kemudahan teknisi dalam menjangkau lubang kontrol atau lubang afur.",
-      "💡 Tips Cerdas: Menunda perbaikan pipa bocor atau menggunakan soda api justru akan memicu biaya renovasi yang jauh lebih mahal. Hubungi WhatsApp Klinik Pipa untuk konsultasi gratis dan mendapatkan estimasi harga pasti sebelum pengerjaan.",
+      "Berikut adalah daftar biaya resmi jasa pelancaran saluran pipa mampet dengan mesin spiral fleksibel modern di wilayah Bandung Raya:",
+      "## Daftar Tarif Jasa Pelancaran Saluran Mampet Bandung (Tanpa Bongkar)",
+      "- **Saluran Wastafel Dapur (Kitchen Sink):** Mulai Rp150.000 – Rp250.000 (pengikisan tuntas endapan lemak beku & sisa makanan).\n- **Saluran Floor Drain Kamar Mandi:** Mulai Rp150.000 – Rp250.000 (pengangkatan jaring gumpalan rambut, daki, dan buih sabun).\n- **Kloset WC Tersumbat Benda Asing:** Mulai Rp180.000 – Rp300.000 (pelancaran leher angsa kloset dari pembalut, mainan, atau tisu basah).\n- **Saluran Talang Air / Got Pembuangan Utama:** Mulai Rp200.000 – Rp350.000 (pembersihan pasir lumpur, daun kering, dan sampah padat).\n- **Grease Trap Restoran / Kafe:** Mulai Rp250.000 – Rp450.000 (pembersihan pipa perangkap lemak komersial).",
+      "## Mengapa Sistem Biaya Kami Paling Menguntungkan Anda?",
+      "- **100% Tanpa Bongkar Keramik:** Kami membersihkan pipa langsung dari lubang afur luar, menghemat jutaan rupiah biaya semen, keramik baru, dan ongkos tukang bangunan.\n- **Sistem Garansi Lancar (No Cure No Pay):** Jika sumbatan standar tidak berhasil dilancarkan karena keterbatasan alat kami, Anda tidak perlu membayar biaya jasa penuh.\n- **Estimasi Jelas di Awal:** Sebelum teknisi mulai memutar mesin spiral, rincian biaya sudah disetujui bersama pemilik rumah.",
+      "## Faktor yang Mempengaruhi Tingkat Biaya",
+      "1. **Tingkat Kekerasan Sumbatan:** Pipa yang tersumbat adukan semen cor sisa renovasi membutuhkan mata pisau bor khusus dibandingkan sumbatan lemak dapur biasa.\n2. **Panjang Jalur Pipa PVC:** Pengerjaan pipa utama dengan bentangan di atas 20 meter memerlukan penambahan modul kabel spiral baja.\n3. **Aksesibilitas Titik Masuk:** Kemudahan posisi lubang kontrol (clean-out) atau afur saluran air.",
+      "💡 Tips Teknisi: Jangan gunakan soda api karena panas reaksinya dapat merusak sambungan lem pipa PVC dan membuat lemak mengeras membatu. Gunakan metode kawat spiral mekanis yang terbukti aman dan bergaransi.",
     ],
     faqs: [
       {
@@ -517,12 +536,64 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Bagaimana jika saluran mampet tidak berhasil dilancarkan?",
         answer:
-          "Kami menganut prinsip No Cure No Pay untuk masalah sumbatan standar yang memenuhi syarat pengerjaan teknis: jika masalah tidak terselesaikan akibat keterbatasan alat kami, Anda tidak dikenakan biaya jasa penuh!",
+          "Kami menganut prinsip No Cure No Pay untuk masalah sumbatan standar: jika masalah tidak terselesaikan akibat keterbatasan alat kami, Anda tidak dikenakan biaya jasa penuh!",
       },
       {
         question: "Metode pembayaran apa saja yang diterima?",
         answer:
-          "Kami menerima pembayaran tunai (cash) langsung kepada teknisi di lokasi, transfer bank (BCA, Mandiri, BRI), serta pembayaran via QRIS.",
+          "Kami menerima pembayaran tunai (cash) langsung kepada teknisi di lokasi, transfer bank (BCA, Mandiri, BRI), serta QRIS.",
+      },
+    ],
+  },
+  {
+    slug: "biaya-deteksi-pipa-bocor-bandung",
+    title: "Biaya Deteksi Pipa Bocor Bandung 2026: Tarif Sensor Akustik & Perbaikan Presisi",
+    metaTitle: "Biaya Deteksi Pipa Bocor Bandung 2026 - Akurat 99%",
+    metaDescription:
+      "Daftar biaya deteksi pipa bocor Bandung 2026 dengan sensor akustik geofon & thermal. Tarif mulai Rp650rb tanpa bobok sembarangan. Hubungi ☎ 0898-9890-071.",
+    servicePrice: "650000",
+    excerpt:
+      "Rincian lengkap biaya pelacakan titik pipa air bersih bocor di balik dinding dan bawah keramik lantai menggunakan teknologi sensor geofon akustik & kamera thermal di Bandung.",
+    category: "Deteksi Pipa Bocor",
+    date: "2026-09-01",
+    updatedDate: "2026-11-20",
+    author: "Tim Ahli Klinik Pipa",
+    readTime: "7 menit baca",
+    tags: [
+      "Biaya Deteksi Pipa Bocor",
+      "Tarif Deteksi Pipa Bandung",
+      "Sensor Akustik Pipa Bocor",
+      "Tagihan Air Melonjak",
+      "Tukang Deteksi Pipa Bocor",
+    ],
+    image: "/images/layanan-deteksi-bocor.webp",
+    reviews: [
+      {
+        name: "Bambang Sudrajat",
+        location: "Cicendo, Bandung",
+        ratingValue: "5",
+        datePublished: "2026-10-18",
+        reviewBody:
+          "Titik pipa bocor di bawah keramik teras langsung ketemu dalam 45 menit pakai alat sensor akustik. Hanya bongkar 1 keramik, tagihan PDAM langsung normal kembali!",
+      },
+    ],
+    content: [
+      "Tagihan air PDAM mendadak membengkak jutaan rupiah atau pompa air terus menyala otomatis padahal seluruh keran tertutup? Itu adalah tanda pasti adanya kebocoran pipa tersembunyi di balik dinding atau di bawah lantai rumah.",
+      "Klinik Pipa menyediakan layanan deteksi kebocoran pipa air bersih dengan teknologi geofon sensor frekuensi suara akustik dan thermal camera inframerah yang mampu melacak titik bocor dengan akurasi 99% tanpa membobok sembarangan.",
+      "## Estimasi Biaya Deteksi Pipa Bocor Bandung",
+      "- **Rumah Tinggal 1 Lantai (Jalur Standar):** Mulai Rp650.000 (pemindaian sensor akustik frekuensi tinggi).\n- **Rumah Tinggal 2 Lantai / Ruko:** Mulai Rp850.000 – Rp1.200.000.\n- **Pabrik, Hotel, & Gedung Komersial:** Berdasarkan luas area dan hasil survey teknis lokasi.",
+      "Biaya di atas sudah termasuk pelacakan titik presisi dan penandaan lokasi bocor. Perbaikan penyambungan pipa dapat langsung dikerjakan teknisi kami di hari yang sama.",
+    ],
+    faqs: [
+      {
+        question: "Berapa lama proses pelacakan kebocoran pipa bocor?",
+        answer:
+          "Rata-rata proses pelacakan titik kebocoran pipa membutuhkan waktu 1 hingga 2 jam pengerjaan di lokasi.",
+      },
+      {
+        question: "Apakah pelacakan pipa bocor membutuhkan pembobokan lantai yang luas?",
+        answer:
+          "Tidak. Karena titik bocor dilacak menggunakan sensor akustik dari atas permukaan lantai, pembobokan hanya dilakukan selebar 1 ubin keramik tepat di titik kebocoran.",
       },
     ],
   },

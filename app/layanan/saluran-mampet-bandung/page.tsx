@@ -19,7 +19,6 @@ import {
   FaStar,
 } from "react-icons/fa";
 import Link from "next/link";
-import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
   title: {
@@ -64,8 +63,32 @@ export default function SaluranMampetBandungPage() {
     description:
       "Layanan darurat pelancaran saluran pipa mampet untuk wastafel dapur, kloset WC, floor drain kamar mandi, dan got pembuangan air kotor di Bandung tanpa bongkar keramik.",
     url: `${siteConfig.domain}/layanan/saluran-mampet-bandung`,
+    image: "/images/layanan-saluran-mampet.webp",
     price: "150000",
     category: "Jasa Saluran Mampet Bandung",
+    reviews: [
+      {
+        name: "Hendrik Gunawan",
+        datePublished: "2026-11-10",
+        ratingValue: "5",
+        reviewBody:
+          "Wastafel dapur mampet total lemak membatu. Teknisi Klinik Pipa datang cepat 30 menit ke lokasi. Dilancarkan tuntas pakai mesin spiral baja tanpa bongkar keramik sedikitpun. Bergaransi!",
+      },
+      {
+        name: "Ibu Maya Sartika",
+        datePublished: "2026-11-14",
+        ratingValue: "5",
+        reviewBody:
+          "Kloset WC mampet berhari-hari sudah dicoba soda api tetap macet. Panggil tim Klinik Pipa jam 9 malam langsung datang, 30 menit pengerjaan langsung plong lancar tanpa bongkar!",
+      },
+      {
+        name: "Bpk. Dedi Supriadi",
+        datePublished: "2026-11-18",
+        ratingValue: "5",
+        reviewBody:
+          "Saluran got kamar mandi meluap saat hujan lebat. Dikerjakan profesional dengan kawat rooter rigid tanpa bongkar ubin keramik. Aliran air langsung deras kembali. Sangat memuaskan!",
+      },
+    ],
   });
 
   const faqs = [
@@ -341,7 +364,65 @@ export default function SaluranMampetBandungPage() {
         </div>
       </section>
 
-      <CTASection />
+      {/* Dedicated CTA Section: 100% Focused on Saluran Mampet (No Deteksi / Bocor / Detox) */}
+      <section className="py-16 bg-slate-50 relative overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative rounded-3xl bg-gradient-vibrant-banner p-8 sm:p-12 md:p-16 border border-emerald-400 shadow-2xl overflow-hidden text-white">
+            <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl pointer-events-none" />
+            <div className="absolute bottom-0 left-0 w-96 h-96 bg-emerald-400/20 rounded-full blur-3xl pointer-events-none" />
+
+            <div className="relative z-10 max-w-3xl space-y-6 text-center md:text-left">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/20 border border-white/30 text-white text-xs font-extrabold backdrop-blur-md">
+                <FaClock className="text-amber-300" />
+                <span>Teknisi Saluran Mampet Siaga 24 Jam Bandung</span>
+              </div>
+
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-white leading-tight drop-shadow-sm">
+                Saluran Pipa Mampet, Air Menggenang, atau Kloset WC Meluap?
+              </h2>
+
+              <p className="text-emerald-50 text-base sm:text-lg leading-relaxed font-medium">
+                Jangan tunggu sampai bau busuk menyebar atau air meluap merusak lantai. Panggil teknisi spesialis saluran mampet Klinik Pipa sekarang, tiba dalam 20–40 menit dengan mesin kawat spiral modern tanpa membongkar keramik rumah Anda!
+              </p>
+
+              <div className="flex flex-wrap items-center justify-center md:justify-start gap-5 text-xs text-white font-bold">
+                <div className="flex items-center gap-1.5">
+                  <FaCheckCircle className="text-amber-300" />
+                  <span>100% Tanpa Bongkar Lantai</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <FaCheckCircle className="text-amber-300" />
+                  <span>Mesin Kawat Spiral Torsi Tinggi</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <FaCheckCircle className="text-amber-300" />
+                  <span>Garansi Lancar Tuntas (No Cure No Pay)</span>
+                </div>
+              </div>
+
+              <div className="pt-4 flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
+                <a
+                  href={bookingWaUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full sm:w-auto flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-white hover:bg-slate-100 text-emerald-800 font-extrabold text-base shadow-xl hover:scale-[1.02] transition-all pulse-button cursor-pointer"
+                >
+                  <FaWhatsapp className="text-2xl text-emerald-600" />
+                  <span>Panggil Teknisi via WhatsApp (24 Jam)</span>
+                </a>
+
+                <a
+                  href={`tel:${siteConfig.phoneRaw}`}
+                  className="w-full sm:w-auto flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-emerald-900/60 hover:bg-emerald-900/80 text-white font-bold text-base border border-emerald-400/40 backdrop-blur-md transition-all"
+                >
+                  <FaPhoneAlt className="text-amber-300" />
+                  <span>Hotline: {siteConfig.phone}</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

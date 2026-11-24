@@ -276,10 +276,14 @@ export default async function BlogSlugPage({ params }: BlogSlugProps) {
     );
   }
 
-  // Related posts (same category or others, excluding current)
+  // Related posts (strictly prioritize same category to maintain SEO silo relevance)
   const relatedPosts = blogPosts
     .filter((p) => p.slug !== post.slug)
-    .sort((a, b) => (a.category === post.category ? -1 : b.category === post.category ? 1 : 0))
+    .sort((a, b) => {
+      if (a.category === post.category && b.category !== post.category) return -1;
+      if (b.category === post.category && a.category !== post.category) return 1;
+      return 0;
+    })
     .slice(0, 3);
 
   return (
@@ -706,10 +710,16 @@ export default async function BlogSlugPage({ params }: BlogSlugProps) {
           <div className="p-6 rounded-3xl bg-emerald-50 border border-emerald-200 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
               <h3 className="text-lg font-bold text-slate-900">
-                Mengalami Masalah Pipa Bocor, Kotor, atau Mampet di Bandung?
+                {post.category === "Saluran Mampet"
+                  ? "Saluran Air Mampet atau Kloset WC Tersumbat di Bandung?"
+                  : post.category === "Deteksi Pipa Bocor"
+                    ? "Mengalami Masalah Pipa Bocor Tersembunyi di Bandung?"
+                    : "Mengalami Masalah Pipa Bocor, Kotor, atau Mampet di Bandung?"}
               </h3>
               <p className="text-xs text-slate-600 font-medium mt-1">
-                Konsultasikan langsung dengan teknisi Klinik Pipa. Siap datang 24 jam nonstop ke lokasi Anda.
+                {post.category === "Saluran Mampet"
+                  ? "Konsultasikan langsung dengan teknisi spesialis pelancar saluran Klinik Pipa. Siap meluncur 24 jam ke lokasi Anda."
+                  : "Konsultasikan langsung dengan teknisi Klinik Pipa. Siap datang 24 jam nonstop ke lokasi Anda."}
               </p>
             </div>
             <a
