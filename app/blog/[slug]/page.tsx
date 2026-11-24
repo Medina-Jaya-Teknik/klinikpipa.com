@@ -7,6 +7,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQSchema,
   generateHowToSchema,
+  generatePlumberServiceSchema,
   generateProductServiceSchema,
 } from "@/lib/schema";
 import {
@@ -198,13 +199,22 @@ export default async function BlogSlugPage({ params }: BlogSlugProps) {
 
   const jsonLdSchemas: object[] = [articleSchema, breadcrumbSchema];
 
-  // Injeksi Product & Review Schema dengan AggregateRating (4.9 Bintang) untuk Rich Snippet Google SERP
+  // Injeksi Plumber & Product Review Schema dengan AggregateRating (4.9 Bintang) untuk Rich Snippet Google SERP
   if (
     post.servicePrice ||
     post.category === "Saluran Mampet" ||
     post.category === "Deteksi Pipa Bocor" ||
     post.category === "Detox Pipa Kotor"
   ) {
+    jsonLdSchemas.push(
+      generatePlumberServiceSchema({
+        name: post.metaTitle || post.title,
+        description: post.metaDescription || post.excerpt,
+        url: `${siteConfig.domain}/blog/${post.slug}`,
+        image: post.image,
+        reviews: post.reviews,
+      })
+    );
     jsonLdSchemas.push(
       generateProductServiceSchema({
         name: post.metaTitle || post.title,

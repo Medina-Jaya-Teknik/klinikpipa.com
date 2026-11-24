@@ -4,6 +4,7 @@ import {
   generateServiceSchema,
   generateFAQSchema,
   generateBreadcrumbSchema,
+  generatePlumberServiceSchema,
   generateProductServiceSchema,
 } from "@/lib/schema";
 import {
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
     absolute: "Jasa Saluran Mampet Bandung 24 Jam Tanpa Bongkar | Klinik Pipa",
   },
   description:
-    "Jasa saluran mampet Bandung terdekat 24 jam tanpa bongkar keramik. WC, wastafel & got bergaransi tuntas! Hubungi ☎ 0898-9890-071.",
+    "Jasa saluran mampet Bandung terdekat 24 jam tanpa bongkar keramik. WC, wastafel & got bergaransi tuntas! Hubungi ☎️ 0898-9890-071.",
   keywords: [
     "jasa saluran mampet bandung",
     "jasa saluran mampet terdekat",
@@ -57,6 +58,37 @@ export default function SaluranMampetBandungPage() {
     "Layanan darurat pelancaran saluran pipa mampet untuk wastafel dapur, kloset WC, floor drain kamar mandi, dan got pembuangan air kotor di Bandung.",
     `${siteConfig.domain}/layanan/saluran-mampet-bandung`
   );
+
+  const plumberSchema = generatePlumberServiceSchema({
+    name: "Jasa Saluran Mampet Bandung 24 Jam Tanpa Bongkar",
+    description:
+      "Layanan darurat pelancaran saluran pipa mampet untuk wastafel dapur, kloset WC, floor drain kamar mandi, dan got pembuangan air kotor di Bandung tanpa bongkar keramik.",
+    url: `${siteConfig.domain}/layanan/saluran-mampet-bandung`,
+    image: "/images/layanan-saluran-mampet.webp",
+    reviews: [
+      {
+        name: "Hendrik Gunawan",
+        datePublished: "2026-11-10",
+        ratingValue: "5",
+        reviewBody:
+          "Wastafel dapur mampet total lemak membatu. Teknisi Klinik Pipa datang cepat 30 menit ke lokasi. Dilancarkan tuntas pakai mesin spiral baja tanpa bongkar keramik sedikitpun. Bergaransi!",
+      },
+      {
+        name: "Ibu Maya Sartika",
+        datePublished: "2026-11-14",
+        ratingValue: "5",
+        reviewBody:
+          "Kloset WC mampet berhari-hari sudah dicoba soda api tetap macet. Panggil tim Klinik Pipa jam 9 malam langsung datang, 30 menit pengerjaan langsung plong lancar tanpa bongkar!",
+      },
+      {
+        name: "Bpk. Dedi Supriadi",
+        datePublished: "2026-11-18",
+        ratingValue: "5",
+        reviewBody:
+          "Saluran got kamar mandi meluap saat hujan lebat. Dikerjakan profesional dengan kawat rooter rigid tanpa bongkar ubin keramik. Aliran air langsung deras kembali. Sangat memuaskan!",
+      },
+    ],
+  });
 
   const productServiceSchema = generateProductServiceSchema({
     name: "Jasa Saluran Mampet Bandung 24 Jam Tanpa Bongkar",
@@ -161,8 +193,9 @@ export default function SaluranMampetBandungPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify([
-            serviceSchema,
+            plumberSchema,
             productServiceSchema,
+            serviceSchema,
             faqSchema,
             breadcrumbSchema,
           ]),

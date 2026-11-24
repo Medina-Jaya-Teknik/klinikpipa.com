@@ -367,6 +367,98 @@ export interface ReviewData {
   reviewBody: string;
 }
 
+const defaultReviews: ReviewData[] = [
+  {
+    name: "Hendrik Gunawan",
+    datePublished: "2026-11-10",
+    ratingValue: "5",
+    reviewBody:
+      "Wastafel dapur dan pipa pembuangan mampet total lemak membatu. Panggil Klinik Pipa langsung tiba 30 menit ke lokasi. Dilancarkan tuntas pakai mesin kawat spiral baja tanpa bongkar keramik sedikitpun. Bergaransi!",
+  },
+  {
+    name: "Ibu Maya Sartika",
+    datePublished: "2026-11-14",
+    ratingValue: "5",
+    reviewBody:
+      "Kloset WC mampet berhari-hari sudah dicoba soda api tetap macet. Panggil tim Klinik Pipa jam 9 malam langsung datang cepat, 30 menit pengerjaan langsung plong lancar tanpa bongkar!",
+  },
+  {
+    name: "Bpk. Dedi Supriadi",
+    datePublished: "2026-11-18",
+    ratingValue: "5",
+    reviewBody:
+      "Saluran got kamar mandi meluap saat hujan lebat. Dikerjakan profesional dengan kawat rooter rigid tanpa bongkar ubin keramik. Aliran air langsung deras kembali. Sangat memuaskan!",
+  },
+];
+
+export function generatePlumberServiceSchema(data: {
+  name: string;
+  description: string;
+  url: string;
+  image?: string;
+  reviews?: ReviewData[];
+}) {
+  const imageUrl = data.image
+    ? data.image.startsWith("http")
+      ? data.image
+      : `${siteConfig.domain}${data.image}`
+    : `${siteConfig.domain}/images/layanan-saluran-mampet.webp`;
+
+  const reviewsToUse = data.reviews && data.reviews.length > 0 ? data.reviews : defaultReviews;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Plumber",
+    "@id": `${data.url}#plumber`,
+    name: `${siteConfig.name} - ${data.name}`,
+    alternateName: data.name,
+    description: data.description,
+    url: data.url,
+    telephone: siteConfig.phoneRaw,
+    priceRange: siteConfig.priceRange,
+    image: imageUrl,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: siteConfig.address.street,
+      addressLocality: siteConfig.address.city,
+      addressRegion: siteConfig.address.province,
+      postalCode: siteConfig.address.postalCode,
+      addressCountry: siteConfig.address.country,
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: siteConfig.address.geo.latitude,
+      longitude: siteConfig.address.geo.longitude,
+    },
+    areaServed: siteConfig.areas.map((a) => ({
+      "@type": "AdministrativeArea",
+      name: `${a.name}, Bandung`,
+    })),
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: siteConfig.rating.ratingValue,
+      reviewCount: siteConfig.rating.reviewCount,
+      bestRating: siteConfig.rating.bestRating,
+      worstRating: "1",
+    },
+    review: reviewsToUse.map((r) => ({
+      "@type": "Review",
+      author: {
+        "@type": "Person",
+        name: r.name,
+      },
+      datePublished: r.datePublished,
+      reviewRating: {
+        "@type": "Rating",
+        ratingValue: r.ratingValue,
+        bestRating: "5",
+        worstRating: "1",
+      },
+      reviewBody: r.reviewBody,
+    })),
+  };
+}
+
 export function generateProductServiceSchema(data: {
   name: string;
   description: string;
@@ -384,30 +476,6 @@ export function generateProductServiceSchema(data: {
       ? data.image
       : `${siteConfig.domain}${data.image}`
     : `${siteConfig.domain}/images/layanan-deteksi-bocor.webp`;
-
-  const defaultReviews: ReviewData[] = [
-    {
-      name: "Hendrik Gunawan",
-      datePublished: "2026-11-10",
-      ratingValue: "5",
-      reviewBody:
-        "Wastafel dapur dan pipa pembuangan mampet total lemak membatu. Panggil Klinik Pipa langsung tiba 30 menit ke lokasi. Dilancarkan tuntas pakai mesin kawat spiral baja tanpa bongkar keramik sedikitpun. Bergaransi!",
-    },
-    {
-      name: "Ibu Maya Sartika",
-      datePublished: "2026-11-14",
-      ratingValue: "5",
-      reviewBody:
-        "Kloset WC mampet berhari-hari sudah dicoba soda api tetap macet. Panggil tim Klinik Pipa jam 9 malam langsung datang cepat, 30 menit pengerjaan langsung plong lancar tanpa bongkar!",
-    },
-    {
-      name: "Bpk. Dedi Supriadi",
-      datePublished: "2026-11-18",
-      ratingValue: "5",
-      reviewBody:
-        "Saluran got kamar mandi meluap saat hujan lebat. Dikerjakan profesional dengan kawat rooter rigid tanpa bongkar ubin keramik. Aliran air langsung deras kembali. Sangat memuaskan!",
-    },
-  ];
 
   const reviewsToUse = data.reviews && data.reviews.length > 0 ? data.reviews : defaultReviews;
 
