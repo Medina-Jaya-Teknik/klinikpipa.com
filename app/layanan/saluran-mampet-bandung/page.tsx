@@ -4,29 +4,27 @@ import {
   generateServiceSchema,
   generateFAQSchema,
   generateBreadcrumbSchema,
-  generatePlumberServiceSchema,
-  generateProductServiceSchema,
 } from "@/lib/schema";
 import {
   FaCheckCircle,
   FaWhatsapp,
   FaPhoneAlt,
-  FaTools,
   FaShieldAlt,
   FaClock,
   FaExclamationTriangle,
   FaMapMarkerAlt,
   FaArrowRight,
   FaStar,
+  FaBookOpen,
 } from "react-icons/fa";
 import Link from "next/link";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Jasa Saluran Mampet Bandung 24 Jam Tanpa Bongkar | Klinik Pipa",
+    absolute: "Jasa Saluran Mampet Bandung Tanpa Bongkar Klinik Pipa",
   },
   description:
-    "Jasa saluran mampet Bandung terdekat 24 jam tanpa bongkar keramik. WC, wastafel & got bergaransi tuntas! Hubungi ☎️ 0898-9890-071.",
+    "Jasa Saluran Mampet Bandung Tanpa Bongkar keramik untuk WC wastafel floor drain dan got siaga 24 jam mulai Rp150rb di Klinik Pipa ☎️ 0898 9890 071",
   keywords: [
     "jasa saluran mampet bandung",
     "jasa saluran mampet terdekat",
@@ -34,7 +32,7 @@ export const metadata: Metadata = {
     "wc mampet bandung",
     "wastafel mampet bandung",
     "tukang pipa mampet bandung 24 jam",
-    "biaya pelancar saluran mampet",
+    "biaya jasa saluran mampet bandung",
     "saluran air mampet tanpa bongkar",
     "ahli pipa mampet bandung",
   ],
@@ -42,86 +40,52 @@ export const metadata: Metadata = {
     canonical: `${siteConfig.domain}/layanan/saluran-mampet-bandung`,
   },
   openGraph: {
-    title: "Jasa Saluran Mampet Bandung 24 Jam Tanpa Bongkar | Klinik Pipa",
+    title: "Jasa Saluran Mampet Bandung Tanpa Bongkar Klinik Pipa",
     description:
-      "Jasa saluran mampet Bandung terdekat 24 jam tanpa bongkar keramik! WC, wastafel & got tuntas bergaransi. Hubungi ☎️ 0898-9890-071 (Teknisi Siaga).",
+      "Jasa Saluran Mampet Bandung Tanpa Bongkar keramik untuk WC wastafel floor drain dan got siaga 24 jam mulai Rp150rb di Klinik Pipa ☎️ 0898 9890 071",
     url: `${siteConfig.domain}/layanan/saluran-mampet-bandung`,
     siteName: siteConfig.name,
     locale: "id_ID",
     type: "website",
+    images: [
+      {
+        url: `${siteConfig.domain}/images/layanan-saluran-mampet.webp`,
+        width: 1200,
+        height: 675,
+        alt: "Jasa Saluran Mampet Bandung Tanpa Bongkar - Klinik Pipa",
+      },
+    ],
   },
 };
 
 export default function SaluranMampetBandungPage() {
   const serviceSchema = generateServiceSchema(
     "Jasa Saluran Mampet Bandung 24 Jam Tanpa Bongkar",
-    "Layanan darurat pelancaran saluran pipa mampet untuk wastafel dapur, kloset WC, floor drain kamar mandi, dan got pembuangan air kotor di Bandung.",
-    `${siteConfig.domain}/layanan/saluran-mampet-bandung`
+    "Layanan darurat pelancaran saluran pipa mampet untuk wastafel dapur, kloset WC, floor drain kamar mandi, dan got pembuangan air kotor di Bandung tanpa bongkar keramik.",
+    `${siteConfig.domain}/layanan/saluran-mampet-bandung`,
+    [
+      {
+        name: "Pelancaran Wastafel Dapur Mampet Bandung",
+        description: "Pengikisan endapan minyak beku, lemak masakan, dan sisa makanan di pipa wastafel dapur tanpa bongkar keramik.",
+        price: "150000",
+      },
+      {
+        name: "Pelancaran Kloset WC Mampet Bandung",
+        description: "Penanganan sumbatan tisu basah, pembalut, atau benda asing pada leher angsa WC duduk dan jongkok.",
+        price: "180000",
+      },
+      {
+        name: "Pelancaran Floor Drain Kamar Mandi Bandung",
+        description: "Pembersihan gumpalan rambut dan sisa sabun di pipa pembuangan lantai kamar mandi.",
+        price: "150000",
+      },
+      {
+        name: "Pelancaran Pipa Got & Talang Utama Bandung",
+        description: "Pembersihan pasir, lumpur, dan daun di saluran got utama serta grease trap restoran.",
+        price: "200000",
+      },
+    ]
   );
-
-  const plumberSchema = generatePlumberServiceSchema({
-    name: "Jasa Saluran Mampet Bandung 24 Jam Tanpa Bongkar",
-    description:
-      "Layanan darurat pelancaran saluran pipa mampet untuk wastafel dapur, kloset WC, floor drain kamar mandi, dan got pembuangan air kotor di Bandung tanpa bongkar keramik.",
-    url: `${siteConfig.domain}/layanan/saluran-mampet-bandung`,
-    image: "/images/layanan-saluran-mampet.webp",
-    reviews: [
-      {
-        name: "Hendrik Gunawan",
-        datePublished: "2026-11-10",
-        ratingValue: "5",
-        reviewBody:
-          "Wastafel dapur mampet total lemak membatu. Teknisi Klinik Pipa datang cepat 30 menit ke lokasi. Dilancarkan tuntas pakai mesin spiral baja tanpa bongkar keramik sedikitpun. Bergaransi!",
-      },
-      {
-        name: "Ibu Maya Sartika",
-        datePublished: "2026-11-14",
-        ratingValue: "5",
-        reviewBody:
-          "Kloset WC mampet berhari-hari sudah dicoba soda api tetap macet. Panggil tim Klinik Pipa jam 9 malam langsung datang, 30 menit pengerjaan langsung plong lancar tanpa bongkar!",
-      },
-      {
-        name: "Bpk. Dedi Supriadi",
-        datePublished: "2026-11-18",
-        ratingValue: "5",
-        reviewBody:
-          "Saluran got kamar mandi meluap saat hujan lebat. Dikerjakan profesional dengan kawat rooter rigid tanpa bongkar ubin keramik. Aliran air langsung deras kembali. Sangat memuaskan!",
-      },
-    ],
-  });
-
-  const productServiceSchema = generateProductServiceSchema({
-    name: "Jasa Saluran Mampet Bandung 24 Jam Tanpa Bongkar",
-    description:
-      "Layanan darurat pelancaran saluran pipa mampet untuk wastafel dapur, kloset WC, floor drain kamar mandi, dan got pembuangan air kotor di Bandung tanpa bongkar keramik.",
-    url: `${siteConfig.domain}/layanan/saluran-mampet-bandung`,
-    image: "/images/layanan-saluran-mampet.webp",
-    price: "150000",
-    category: "Jasa Saluran Mampet Bandung",
-    reviews: [
-      {
-        name: "Hendrik Gunawan",
-        datePublished: "2026-11-10",
-        ratingValue: "5",
-        reviewBody:
-          "Wastafel dapur mampet total lemak membatu. Teknisi Klinik Pipa datang cepat 30 menit ke lokasi. Dilancarkan tuntas pakai mesin spiral baja tanpa bongkar keramik sedikitpun. Bergaransi!",
-      },
-      {
-        name: "Ibu Maya Sartika",
-        datePublished: "2026-11-14",
-        ratingValue: "5",
-        reviewBody:
-          "Kloset WC mampet berhari-hari sudah dicoba soda api tetap macet. Panggil tim Klinik Pipa jam 9 malam langsung datang, 30 menit pengerjaan langsung plong lancar tanpa bongkar!",
-      },
-      {
-        name: "Bpk. Dedi Supriadi",
-        datePublished: "2026-11-18",
-        ratingValue: "5",
-        reviewBody:
-          "Saluran got kamar mandi meluap saat hujan lebat. Dikerjakan profesional dengan kawat rooter rigid tanpa bongkar ubin keramik. Aliran air langsung deras kembali. Sangat memuaskan!",
-      },
-    ],
-  });
 
   const faqs = [
     {
@@ -187,14 +151,58 @@ export default function SaluranMampetBandungPage() {
     },
   ];
 
+  const workSteps = [
+    {
+      step: "01",
+      title: "Cek Gejala & Konfirmasi Tarif",
+      desc: "Kirim foto genangan atau sebutkan titik yang macet lewat WhatsApp. Teknisi memastikan apakah masalahnya pipa tersumbat atau septic tank penuh, lalu menginfokan estimasi biaya sebelum berangkat.",
+    },
+    {
+      step: "02",
+      title: "Masuk dari Lubang Eksisting",
+      desc: "Kabel spiral baja fleksibel dimasukkan lewat lubang afur wastafel, floor drain kamar mandi, kloset, atau bak kontrol got tanpa membongkar ubin keramik.",
+    },
+    {
+      step: "03",
+      title: "Kikis & Tarik Sumbatan",
+      desc: "Mata pisau khusus lemak, rambut, atau pengait benda asing diputar mengikuti belokan pipa PVC hingga sumbatan hancur atau tertarik keluar.",
+    },
+    {
+      step: "04",
+      title: "Uji Siram Air Deras",
+      desc: "Teknisi mengguyur air berdebit penuh di depan pemilik rumah untuk memastikan aliran benar-benar lancar sebelum pekerjaan ditutup.",
+    },
+  ];
+
+  const relatedGuides = [
+    {
+      title: "Daftar Biaya Jasa Saluran Mampet Bandung 2026",
+      desc: "Rincian tarif per titik untuk wastafel dapur, WC, floor drain, got, dan grease trap.",
+      href: "/blog/biaya-jasa-saluran-mampet-bandung",
+    },
+    {
+      title: "Sedot WC vs Pelancar Pipa Mampet: Mana yang Dibutuhkan?",
+      desc: "Cara membedakan septic tank penuh dengan pipa kloset tersumbat agar tidak salah panggil jasa.",
+      href: "/blog/perbedaan-sedot-wc-vs-pelancar-pipa-mampet",
+    },
+    {
+      title: "Cara Melancarkan Wastafel Dapur Tersumbat Lemak",
+      desc: "Langkah aman pertolongan pertama tanpa soda api sebelum memanggil teknisi mesin spiral.",
+      href: "/blog/cara-mengatasi-wastafel-dapur-mampet-lemak",
+    },
+    {
+      title: "Cara Mengatasi Floor Drain Kamar Mandi Mampet",
+      desc: "Panduan membersihkan rambut dan sisa sabun di saluran lantai kamar mandi.",
+      href: "/blog/cara-mengatasi-saluran-kamar-mandi-mampet-floor-drain",
+    },
+  ];
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify([
-            plumberSchema,
-            productServiceSchema,
             serviceSchema,
             faqSchema,
             breadcrumbSchema,
@@ -326,6 +334,35 @@ export default function SaluranMampetBandungPage() {
         </div>
       </section>
 
+      {/* Work Process Section */}
+      <section className="py-16 bg-slate-50 border-t border-slate-200 text-slate-900">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          <div className="text-center max-w-3xl mx-auto space-y-2">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
+              Alur Pengerjaan Jasa Saluran Mampet Bandung di Lokasi
+            </h2>
+            <p className="text-slate-600 text-xs sm:text-sm">
+              Setiap panggilan darurat dikerjakan secara terukur agar pipa PVC tetap utuh dan lantai rumah tidak perlu dibobok.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {workSteps.map((item) => (
+              <div
+                key={item.step}
+                className="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-2.5"
+              >
+                <span className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-sky-100 text-sky-800 font-black text-xs">
+                  {item.step}
+                </span>
+                <h3 className="text-base font-bold text-slate-900">{item.title}</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Danger of Caustic Soda Warning Card */}
       <section className="py-12 bg-slate-50 border-y border-slate-200">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -368,6 +405,51 @@ export default function SaluranMampetBandungPage() {
                   <FaMapMarkerAlt className="text-sky-600 text-[10px]" />
                   <span>{area.name}</span>
                 </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Supporting Guides & Internal Links Cluster */}
+      <section className="py-14 bg-white border-t border-slate-200 text-slate-900">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div className="space-y-2">
+              <div className="inline-flex items-center gap-2 text-xs font-bold text-sky-700 uppercase tracking-wider">
+                <FaBookOpen />
+                <span>Panduan Saluran Mampet Bandung</span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
+                Baca Panduan Biaya & Penanganan Saluran Mampet
+              </h2>
+            </div>
+            <Link
+              href="/blog"
+              className="text-xs font-bold text-sky-700 hover:text-sky-900 inline-flex items-center gap-1.5"
+            >
+              <span>Lihat semua panduan</span>
+              <FaArrowRight className="text-[10px]" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+            {relatedGuides.map((guide) => (
+              <Link
+                key={guide.href}
+                href={guide.href}
+                className="group p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sky-400 hover:shadow-md transition-all flex flex-col justify-between gap-3"
+              >
+                <div className="space-y-2">
+                  <h3 className="text-sm font-bold text-slate-900 group-hover:text-sky-700 transition-colors">
+                    {guide.title}
+                  </h3>
+                  <p className="text-xs text-slate-600 leading-relaxed">{guide.desc}</p>
+                </div>
+                <span className="text-xs font-bold text-sky-700 inline-flex items-center gap-1">
+                  <span>Baca selengkapnya</span>
+                  <FaArrowRight className="text-[10px]" />
+                </span>
               </Link>
             ))}
           </div>

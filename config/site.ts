@@ -20,9 +20,9 @@ export interface ServiceInfo {
 export const siteConfig = {
   name: "Klinik Pipa",
   legalName: "Klinik Pipa Bandung",
-  tagline: "Solusi pipa bocor, pipa kotor dan pipa mampet",
+  tagline: "Jasa saluran mampet Bandung, deteksi pipa bocor, dan cuci detox pipa",
   description:
-    "Jasa saluran mampet & deteksi pipa bocor 24 jam Bandung tanpa bongkar, teknisi tiba 30 menit bergaransi! Siaga darurat ☎️ 0898-9890-071.",
+    "Klinik Pipa Bandung melayani saluran mampet deteksi pipa bocor dan cuci detox pipa air bersih 24 jam tanpa bongkar keramik hubungi ☎️ 0898 9890 071",
   domain: "https://klinikpipa.com",
   phone: "+62 898-9890-071",
   phoneRaw: "+628989890071",
@@ -49,61 +49,61 @@ export const siteConfig = {
     {
       slug: "bandung",
       name: "Kota Bandung",
-      description: "Pusat layanan deteksi pipa bocor tersembunyi & detox pipa air bersih seluruh wilayah Kota Bandung 24 jam.",
+      description: "Pusat layanan jasa saluran mampet Bandung, deteksi pipa bocor tersembunyi, dan detox pipa air bersih 24 jam.",
       landmark: "Alun-Alun Bandung, Gedung Sate, Pasupati",
     },
     {
       slug: "sukajadi",
       name: "Sukajadi",
-      description: "Deteksi titik kebocoran pipa & pencucian kerak pipa air bersih untuk rumah & usaha area Sukajadi & PVJ.",
+      description: "Jasa saluran mampet, deteksi titik pipa bocor, dan pencucian kerak pipa air untuk rumah serta usaha area Sukajadi & PVJ.",
       landmark: "Paris Van Java, Pasteur, Gunung Batu",
     },
     {
       slug: "cicendo",
       name: "Cicendo",
-      description: "Pos siaga teknisi deteksi pipa bocor akustik & detox pipa kotor tanpa bobok area Cicendo.",
+      description: "Pos siaga teknisi pelancar saluran mampet, deteksi pipa bocor akustik, dan detox pipa kotor tanpa bobok area Cicendo.",
       landmark: "Stasiun Bandung, Rajawali, Pasirkaliki",
     },
     {
       slug: "buah-batu",
       name: "Buah Batu",
-      description: "Jasa deteksi kebocoran pipa air PDAM/pompa & flushing detox pipa kotor area Buah Batu & Batununggal.",
+      description: "Jasa saluran mampet WC/wastafel, deteksi pipa bocor PDAM, dan flushing detox pipa kotor area Buah Batu & Batununggal.",
       landmark: "Passer Kalapa, Batununggal, Terusan Buah Batu",
     },
     {
       slug: "antapani",
       name: "Antapani",
-      description: "Penanganan pipa bocor halus di dinding & cuci kerak pipa air keran tanpa merusak lantai Antapani.",
+      description: "Pelancaran saluran mampet, deteksi pipa bocor halus di dinding, dan cuci kerak pipa air tanpa merusak lantai Antapani.",
       landmark: "Gasibu Antapani, Terusan Jakarta",
     },
     {
       slug: "arcamanik",
       name: "Arcamanik",
-      description: "Spesialis pelacakan titik pipa bocor & detox instalasi pipa air bersih rumah area Arcamanik & Sukamiskin.",
+      description: "Jasa saluran mampet, pelacakan titik pipa bocor, dan detox instalasi pipa air bersih rumah area Arcamanik & Sukamiskin.",
       landmark: "SOR Arcamanik, Pacantel, Cisaranten",
     },
     {
       slug: "dago",
       name: "Dago / Coblong",
-      description: "Deteksi kebocoran pipa & detox instalasi air kosan, resto, & hunian Dago, Dipatiukur & Simpang Dago.",
+      description: "Jasa saluran mampet, deteksi kebocoran pipa, dan detox instalasi air kosan, resto, serta hunian Dago dan Dipatiukur.",
       landmark: "ITB, Simpang Dago, Dago Pakar",
     },
     {
       slug: "cileunyi",
       name: "Cileunyi",
-      description: "Layanan deteksi kebocoran pipa tersembunyi & detox pipa kotor wilayah Cileunyi & Jatinangor.",
+      description: "Layanan pelancar saluran mampet, deteksi kebocoran pipa tersembunyi, dan detox pipa kotor wilayah Cileunyi & Jatinangor.",
       landmark: "Gerbang Tol Cileunyi, Ubertos, Cibiru",
     },
     {
       slug: "ujungberung",
       name: "Ujungberung",
-      description: "Pelacakan pipa bocor tanpa bobok keramik & detox pipa air keran kotor/berbau area Ujungberung.",
+      description: "Jasa saluran mampet tanpa bongkar, pelacakan pipa bocor, dan detox pipa air keran keruh area Ujungberung.",
       landmark: "Alun-Alun Ujungberung, AH Nasution",
     },
     {
       slug: "cimahi",
       name: "Cimahi",
-      description: "Tukang deteksi pipa bocor bergaransi & hydro detox pipa air kotor area Kota Cimahi & sekitarnya.",
+      description: "Jasa saluran mampet bergaransi, deteksi pipa bocor, dan hydro detox pipa air kotor area Kota Cimahi & sekitarnya.",
       landmark: "Alun-Alun Cimahi, Leuwigajah, Cihanjuang",
     },
     {
@@ -157,6 +157,23 @@ export const siteConfig = {
   ] as AreaInfo[],
   services: [
     {
+      id: "pelancaran-saluran-mampet",
+      name: "Jasa Saluran Mampet Bandung",
+      heading: "Jasa Saluran Mampet Bandung 24 Jam",
+      subheading: "Pelancaran WC, Wastafel, & Got Tanpa Bongkar Keramik",
+      shortDesc: "Jasa saluran mampet Bandung terdekat untuk pelancaran wastafel, WC, floor drain, dan got 24 jam tanpa bongkar keramik.",
+      fullDesc:
+        "Jasa saluran mampet Bandung dengan mesin spiral fleksibel untuk mengikis lemak keras, rambut, dan sumbatan benda asing di pipa pembuangan. Pengerjaan dilakukan dari lubang saluran yang sudah ada tanpa membongkar keramik, lalu diuji aliran deras di depan pemilik rumah.",
+      iconName: "FaTools",
+      price: "Mulai Rp150.000",
+      features: [
+        "Mengikis lemak & sumbatan tanpa bongkar keramik",
+        "Mesin Spiral Heavy-Duty mengikuti belokan pipa",
+        "Uji siram air deras bergaransi lancar",
+        "Siap panggil 24 jam di Bandung & Cimahi",
+      ],
+    },
+    {
       id: "deteksi-pipa-bocor",
       name: "Jasa Deteksi Pipa Bocor & Perbaikan",
       heading: "Jasa Deteksi Pipa Bocor Bandung",
@@ -207,25 +224,13 @@ export const siteConfig = {
         "Rekomendasi tindakan perbaikan yang tepat",
       ],
     },
-    {
-      id: "pelancaran-saluran-mampet",
-      name: "Jasa Saluran Mampet Bandung Terdekat",
-      heading: "Jasa Saluran Mampet Bandung 24 Jam",
-      subheading: "Pelancaran WC, Wastafel, & Got Tanpa Bongkar Keramik",
-      shortDesc: "Jasa saluran mampet Bandung terdekat untuk pelancaran wastafel, WC, got, dan pipa pembuangan 24 jam tanpa bongkar keramik.",
-      fullDesc:
-        "Jasa saluran mampet profesional untuk atasi endapan lemak keras, rambut, dan sampah padat di pipa buangan. Mesin spiral fleksibel membersihkan pipa PVC tanpa merusaknya, dengan garansi tuntas lancar.",
-      iconName: "FaTools",
-      price: "Mulai Rp150.000",
-      features: [
-        "Mengikis lemak & sumbatan tanpa bongkar keramik",
-        "Mesin Spiral Heavy-Duty bertenaga tinggi",
-        "Garansi pengerjaan pasti lancar kembali",
-        "Siap panggil 24 jam nonstop",
-      ],
-    },
   ] as ServiceInfo[],
   advantages: [
+    {
+      title: "Mesin Spiral Tanpa Bongkar Keramik",
+      desc: "Jasa saluran mampet Bandung menggunakan kabel spiral baja fleksibel yang masuk lewat afur, floor drain, atau kloset tanpa merusak lantai.",
+      icon: "FaTools",
+    },
     {
       title: "Teknologi Sensor Akustik & Thermal",
       desc: "Menemukan lokasi pasti pipa bocor tersembunyi di bawah lantai atau balik tembok tanpa perlu membongkar seluruh ruangan.",
@@ -235,11 +240,6 @@ export const siteConfig = {
       title: "Pencucian Pipa Hydro Detox Aman",
       desc: "Membersihkan endapan cacing, lumpur, & kerak air tanpa bahan kimia keras yang merusak pipa PVC atau membahayakan kesehatan.",
       icon: "FaBroom",
-    },
-    {
-      title: "Akurasi Tinggi & Tanpa Bobok Acak",
-      desc: "Hanya membongkar titik yang rusak tepat pada sasaran, menghemat biaya perbaikan & pemulihan keramik rumah Anda.",
-      icon: "FaShieldAlt",
     },
     {
       title: "Layanan Siaga 24 Jam Bandung",

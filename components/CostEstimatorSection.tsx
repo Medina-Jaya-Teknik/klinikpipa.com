@@ -26,6 +26,15 @@ interface ProblemOption {
 
 const problemOptions: ProblemOption[] = [
   {
+    id: "saluran-mampet",
+    name: "Jasa Saluran Mampet (WC/Wastafel/Got)",
+    icon: FaTools,
+    desc: "Air kamar mandi menggenang, kloset meluap, atau wastafel penuh lemak.",
+    basePrice: 150000,
+    tool: "Mesin Kawat Spiral Rigid Fleksibel Heavy-Duty",
+    duration: "30 - 60 Menit Lancar Tuntas",
+  },
+  {
     id: "pipa-bocor",
     name: "Deteksi Pipa Bocor Tersembunyi",
     icon: FaSearchLocation,
@@ -42,15 +51,6 @@ const problemOptions: ProblemOption[] = [
     basePrice: 450000,
     tool: "Hydro Pressure Pulsed Flushing (Alami Tanpa Kimia)",
     duration: "1.5 - 3 Jam Pembersihan Menyeluruh",
-  },
-  {
-    id: "saluran-mampet",
-    name: "Saluran Pipa Mampet (WC/Wastafel/Got)",
-    icon: FaTools,
-    desc: "Air kamar mandi menggenang, kloset meluap, atau wastafel penuh lemak.",
-    basePrice: 150000,
-    tool: "Mesin Kawat Spiral Rigid Fleksibel Heavy-Duty",
-    duration: "30 - 60 Menit Lancar Tuntas",
   },
   {
     id: "kamera-endoskop",
@@ -71,7 +71,7 @@ const buildingTypes = [
 ];
 
 export default function CostEstimatorSection() {
-  const [selectedProblem, setSelectedProblem] = useState<string>("pipa-bocor");
+  const [selectedProblem, setSelectedProblem] = useState<string>("saluran-mampet");
   const [selectedBuilding, setSelectedBuilding] = useState<string>("rumah-1");
   const [selectedArea, setSelectedArea] = useState<string>("sukajadi");
 

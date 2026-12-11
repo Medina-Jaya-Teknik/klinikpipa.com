@@ -5,9 +5,11 @@ import { FaPhoneAlt, FaWhatsapp, FaClock } from "react-icons/fa";
 import MapSection from "@/components/MapSection";
 
 export const metadata: Metadata = {
-  title: "Kontak & Alamat Klinik Pipa Bandung",
+  title: {
+    absolute: "Kontak Alamat Klinik Pipa Bandung",
+  },
   description:
-    `Hubungi Klinik Pipa Bandung 24 jam via Telepon ${siteConfig.phone} atau WhatsApp. Solusi pipa bocor, pipa kotor (detox pipa) dan pipa mampet.`,
+    "Kontak Alamat Klinik Pipa Bandung layanan siaga 24 jam untuk saluran mampet deteksi pipa bocor dan cuci detox pipa air hubungi ☎️ 0898 9890 071",
   alternates: {
     canonical: `${siteConfig.domain}/kontak`,
   },

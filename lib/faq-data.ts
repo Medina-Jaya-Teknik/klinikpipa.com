@@ -5,6 +5,11 @@ export interface FAQItem {
 
 export const defaultFaqs: FAQItem[] = [
   {
+    question: "Apakah Klinik Pipa melayani jasa saluran mampet Bandung 24 jam tanpa bongkar?",
+    answer:
+      "Ya. Klinik Pipa melayani jasa saluran mampet Bandung 24 jam untuk WC, wastafel dapur, floor drain kamar mandi, dan got menggunakan mesin kawat spiral fleksibel dari lubang saluran yang sudah ada, sehingga tidak perlu membongkar keramik lantai.",
+  },
+  {
     question: "Bagaimana cara mengetahui kebocoran pipa air di rumah?",
     answer:
       "Tutup semua keran dan isi toren, lalu lihat jarum kecil meteran PDAM. Jika jarum tetap berputar, ada kebocoran setelah meteran. Tanda lain: tagihan melonjak, pompa menyala sendiri, tembok lembab, atau suara desis di malam hari. Klinik Pipa melacak titiknya dengan sensor akustik tanpa membongkar keramik secara acak.",
@@ -12,7 +17,7 @@ export const defaultFaqs: FAQItem[] = [
   {
     question: "Di mana ahli mampet terdekat di Bandung?",
     answer:
-      "Klinik Pipa siaga sebagai ahli mampet terdekat untuk Kota Bandung, Cimahi, dan sekitarnya. Teknisi jasa saluran mampet biasanya tiba dalam 25–45 menit, menangani WC, wastafel, floor drain, dan got tanpa bongkar keramik.",
+      "Klinik Pipa siaga sebagai ahli mampet terdekat untuk Kota Bandung, Cimahi, dan sekitarnya. Teknisi jasa saluran mampet biasanya tiba dalam 25 hingga 45 menit, menangani WC, wastafel, floor drain, dan got tanpa bongkar keramik.",
   },
   {
     question: "Bagaimana cara mendeteksi pipa bocor di dalam dinding tanpa membongkar keramik?",

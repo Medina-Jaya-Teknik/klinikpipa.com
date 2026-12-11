@@ -8,6 +8,11 @@ const nextConfig: NextConfig = {
         destination: "/blog/biaya-jasa-saluran-mampet-bandung",
         permanent: true,
       },
+      {
+        source: "/blog/jasa-saluran-mampet-bandung",
+        destination: "/layanan/saluran-mampet-bandung",
+        permanent: true,
+      },
     ];
   },
   async rewrites() {

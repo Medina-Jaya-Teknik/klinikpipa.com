@@ -1,8 +1,9 @@
 import { siteConfig } from "@/config/site";
-import { FaSearchLocation, FaBroom, FaShieldAlt, FaClock, FaCheck } from "react-icons/fa";
+import { FaSearchLocation, FaBroom, FaShieldAlt, FaClock, FaCheck, FaTools } from "react-icons/fa";
 
 export default function TrustSection() {
   const iconMap: Record<string, React.ReactNode> = {
+    FaTools: <FaTools className="text-2xl text-purple-600" />,
     FaSearchLocation: <FaSearchLocation className="text-2xl text-sky-600" />,
     FaBroom: <FaBroom className="text-2xl text-emerald-600" />,
     FaShieldAlt: <FaShieldAlt className="text-2xl text-purple-600" />,
@@ -10,6 +11,7 @@ export default function TrustSection() {
   };
 
   const bgIconMap: Record<string, string> = {
+    FaTools: "bg-purple-100 border-purple-200",
     FaSearchLocation: "bg-sky-100 border-sky-200",
     FaBroom: "bg-emerald-100 border-emerald-200",
     FaShieldAlt: "bg-purple-100 border-purple-200",
@@ -29,7 +31,7 @@ export default function TrustSection() {
             Mengapa Memilih Layanan Klinik Pipa?
           </h2>
           <p className="text-slate-600 text-base font-normal">
-            Solusi pipa bocor, pipa kotor (detox pipa) dan pipa mampet dengan standar pengerjaan profesional, presisi, dan aman tanpa merusak struktur bangunan Anda.
+            Layanan jasa saluran mampet Bandung, deteksi pipa bocor, dan cuci detox pipa air bersih dengan pengerjaan mekanis yang aman bagi struktur lantai rumah Anda.
           </p>
         </div>
 

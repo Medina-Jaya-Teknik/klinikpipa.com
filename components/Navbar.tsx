@@ -24,9 +24,9 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Beranda", href: "/" },
+    { name: "Saluran Mampet", href: "/layanan/saluran-mampet-bandung" },
     { name: "Layanan", href: "/layanan" },
     { name: "Area Bandung", href: "/#area" },
-    { name: "Tentang Kami", href: "/tentang" },
     { name: "Blog & Tips", href: "/blog" },
     { name: "Kontak", href: "/kontak" },
   ];

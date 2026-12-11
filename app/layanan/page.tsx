@@ -7,10 +7,10 @@ import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Layanan & Biaya Deteksi Pipa Bocor, Detox & Saluran Mampet Bandung | Klinik Pipa",
+    absolute: "Layanan Pipa Bandung Mampet Bocor dan Detox Klinik Pipa",
   },
   description:
-    "Katalog lengkap deteksi pipa bocor akustik, cuci detox & pelancar saluran mampet 24 jam Bandung tanpa bongkar bergaransi. Hubungi ☎️ 0898-9890-071.",
+    "Layanan Pipa Bandung untuk saluran mampet deteksi pipa bocor dan cuci detox pipa air bersih 24 jam tanpa bongkar keramik hubungi ☎️ 0898 9890 071",
   alternates: {
     canonical: `${siteConfig.domain}/layanan`,
   },

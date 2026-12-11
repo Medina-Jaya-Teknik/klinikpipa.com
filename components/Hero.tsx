@@ -1,7 +1,7 @@
 "use client";
 
 import { siteConfig } from "@/config/site";
-import { FaWhatsapp, FaPhoneAlt, FaCheckCircle, FaStar, FaBolt, FaSearchLocation, FaBroom, FaVideo } from "react-icons/fa";
+import { FaWhatsapp, FaPhoneAlt, FaCheckCircle, FaStar, FaBolt, FaSearchLocation, FaBroom, FaTools } from "react-icons/fa";
 import Link from "next/link";
 
 export default function Hero() {
@@ -23,23 +23,35 @@ export default function Hero() {
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 shadow-sm border border-sky-300/60 backdrop-blur-md">
               <span className="flex h-2.5 w-2.5 rounded-full bg-sky-500 animate-ping" />
               <span className="text-xs font-bold text-sky-900 tracking-wide">
-                Jasa Deteksi Pipa Bocor, Detox & Saluran Mampet Bandung (24 Jam)
+                Jasa Saluran Mampet Bandung, Deteksi Pipa Bocor & Detox Pipa (24 Jam)
               </span>
             </div>
 
             {/* Main Headline */}
             <h1 className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.15] text-slate-900">
-              Jasa Saluran Mampet & Pipa Bocor Bandung{" "}
+              Jasa Saluran Mampet Bandung & Pipa Bocor{" "}
               <span className="text-gradient-vibrant">Tanpa Bongkar</span>
             </h1>
 
             {/* Sub-headline Description */}
             <p className="text-slate-700 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-medium leading-relaxed">
-              <strong className="text-slate-900 font-bold">Klinik Pipa</strong> adalah penyedia <strong className="text-purple-800 font-bold">jasa saluran mampet Bandung terdekat</strong> 24 jam dengan mesin spiral modern, deteksi akurat titik <strong className="text-sky-800 font-bold">jasa deteksi pipa bocor Bandung</strong> menggunakan sensor akustik & thermal camera, serta cuci <strong className="text-emerald-700 font-bold">detox pipa air kotor</strong> bergaransi!
+              <strong className="text-slate-900 font-bold">Klinik Pipa</strong> menyediakan{" "}
+              <Link href="/layanan/saluran-mampet-bandung" className="text-purple-800 hover:underline font-bold">
+                jasa saluran mampet Bandung
+              </Link>{" "}
+              24 jam dengan mesin spiral untuk WC, wastafel, floor drain, dan got tanpa membongkar keramik, sekaligus{" "}
+              <Link href="/layanan/deteksi-pipa-bocor-bandung" className="text-sky-800 hover:underline font-bold">
+                deteksi pipa bocor Bandung
+              </Link>{" "}
+              serta cuci <strong className="text-emerald-700 font-bold">detox pipa air bersih</strong>.
             </p>
 
             {/* Trust Badges Pills */}
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-700 font-semibold">
+              <div className="flex items-center gap-2">
+                <FaCheckCircle className="text-purple-600" />
+                <span>Saluran Mampet (Mesin Spiral)</span>
+              </div>
               <div className="flex items-center gap-2">
                 <FaCheckCircle className="text-sky-600" />
                 <span>Pipa Bocor (Deteksi Presisi)</span>
@@ -47,10 +59,6 @@ export default function Hero() {
               <div className="flex items-center gap-2">
                 <FaCheckCircle className="text-emerald-600" />
                 <span>Pipa Kotor (Cuci Detox Pipa)</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <FaCheckCircle className="text-purple-600" />
-                <span>Pipa Mampet (Mesin Spiral)</span>
               </div>
             </div>
 
@@ -111,35 +119,44 @@ export default function Hero() {
 
               {/* Service Capabilities Grid */}
               <div className="space-y-3">
-                <div className="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                <Link
+                  href="/layanan/saluran-mampet-bandung"
+                  className="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white border border-slate-200/80 hover:border-purple-400 shadow-sm transition-colors group"
+                >
+                  <div className="p-2.5 rounded-xl bg-purple-100 text-purple-700 mt-0.5">
+                    <FaTools className="text-lg" />
+                  </div>
+                  <div>
+                    <h4 className="text-xs font-bold text-slate-900 group-hover:text-purple-700 transition-colors">1. Jasa Saluran Mampet Bandung</h4>
+                    <p className="text-[11px] text-slate-600">Pelancaran WC, wastafel, floor drain, dan got mampet memakai mesin kawat spiral tanpa bongkar keramik.</p>
+                  </div>
+                </Link>
+
+                <Link
+                  href="/layanan/deteksi-pipa-bocor-bandung"
+                  className="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white border border-slate-200/80 hover:border-sky-400 shadow-sm transition-colors group"
+                >
                   <div className="p-2.5 rounded-xl bg-sky-100 text-sky-700 mt-0.5">
                     <FaSearchLocation className="text-lg" />
                   </div>
                   <div>
-                    <h4 className="text-xs font-bold text-slate-900">1. Solusi Pipa Bocor</h4>
-                    <p className="text-[11px] text-slate-600">Pelacakan akustik & thermal imaging titik bocor di tembok/lantai tanpa merusak ruangan.</p>
+                    <h4 className="text-xs font-bold text-slate-900 group-hover:text-sky-700 transition-colors">2. Deteksi Pipa Bocor Bandung</h4>
+                    <p className="text-[11px] text-slate-600">Pelacakan akustik dan thermal imaging titik bocor di tembok atau lantai tanpa merusak ruangan.</p>
                   </div>
-                </div>
+                </Link>
 
-                <div className="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                <Link
+                  href="/layanan"
+                  className="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white border border-slate-200/80 hover:border-emerald-400 shadow-sm transition-colors group"
+                >
                   <div className="p-2.5 rounded-xl bg-emerald-100 text-emerald-700 mt-0.5">
                     <FaBroom className="text-lg" />
                   </div>
                   <div>
-                    <h4 className="text-xs font-bold text-slate-900">2. Solusi Pipa Kotor (Detox Pipa)</h4>
-                    <p className="text-[11px] text-slate-600">Pencucian hydro pressure merontokkan kerak hitam, cacing, & bio-film pipa air keran.</p>
+                    <h4 className="text-xs font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">3. Cuci Detox Pipa Air Bersih</h4>
+                    <p className="text-[11px] text-slate-600">Pencucian hydro pressure untuk menguras kerak hitam, lumpur, dan bio-film pipa air keran.</p>
                   </div>
-                </div>
-
-                <div className="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
-                  <div className="p-2.5 rounded-xl bg-purple-100 text-purple-700 mt-0.5">
-                    <FaVideo className="text-lg" />
-                  </div>
-                  <div>
-                    <h4 className="text-xs font-bold text-slate-900">3. Solusi Pipa Mampet</h4>
-                    <p className="text-[11px] text-slate-600">Pelancaran sumbatan WC, wastafel, & got mampet menggunakan kawat spiral fleksibel modern.</p>
-                  </div>
-                </div>
+                </Link>
               </div>
 
               {/* Quick Area Coverage Tags */}
@@ -178,8 +195,8 @@ export default function Hero() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/hero-banner.webp"
-              alt="Jasa Deteksi Pipa Bocor, Detox Pipa & Pelancar Saluran Mampet Bandung - Klinik Pipa 24 Jam"
-              title="Klinik Pipa Bandung - Solusi Pipa Bocor, Pipa Kotor & Pipa Mampet Tanpa Bongkar 24 Jam"
+              alt="Jasa Saluran Mampet Bandung, Deteksi Pipa Bocor & Detox Pipa Air - Klinik Pipa 24 Jam"
+              title="Klinik Pipa - Jasa Saluran Mampet Bandung Tanpa Bongkar 24 Jam"
               loading="eager"
               fetchPriority="high"
               width={1200}

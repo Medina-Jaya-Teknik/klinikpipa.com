@@ -5,6 +5,12 @@ import Link from "next/link";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
+  const serviceHrefMap: Record<string, string> = {
+    "pelancaran-saluran-mampet": "/layanan/saluran-mampet-bandung",
+    "deteksi-pipa-bocor": "/layanan/deteksi-pipa-bocor-bandung",
+    "detox-pipa-kotor": "/layanan",
+    "inspeksi-kamera-pipa": "/layanan",
+  };
 
   return (
     <footer className="bg-slate-900 text-slate-300 border-t border-slate-800 pt-16 pb-12">
@@ -27,7 +33,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-xs text-slate-400 leading-relaxed pr-4 font-medium">
-              Klinik Pipa adalah solusi pipa bocor, pipa kotor (detox pipa) dan pipa mampet 24 jam di Bandung tanpa perlu pembongkaran sembarangan.
+              Klinik Pipa menyediakan jasa saluran mampet Bandung, deteksi pipa bocor, dan cuci detox pipa air bersih 24 jam tanpa bongkar sembarangan.
             </p>
 
             <div className="space-y-2 text-xs text-slate-300 pt-2 font-medium">
@@ -74,7 +80,10 @@ export default function Footer() {
             <ul className="space-y-2.5 text-xs font-semibold">
               {siteConfig.services.map((s) => (
                 <li key={s.id}>
-                  <Link href="/layanan" className="hover:text-emerald-400 transition-colors">
+                  <Link
+                    href={serviceHrefMap[s.id] || "/layanan"}
+                    className="hover:text-emerald-400 transition-colors"
+                  >
                     {s.name}
                   </Link>
                 </li>

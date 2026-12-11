@@ -132,18 +132,20 @@ export function generateLocalBusinessSchema() {
       },
     },
     knowsAbout: [
+      "Jasa Saluran Mampet Bandung",
+      "Pelancaran Saluran Mampet",
+      "Pelancar Kloset WC Mampet",
+      "Wastafel Dapur Mampet",
+      "Rigid Spiral Rooter",
+      "Hydro Jetting",
       "Deteksi Pipa Bocor",
       "Detox Pipa Air Bersih",
-      "Pelancaran Saluran Mampet",
       "Pembersihan Kerak Pipa",
       "Plumbing",
       "Kamera Endoskop Pipa",
-      "Hydro Jetting",
-      "Pelancar Kloset WC Mampet",
       "Acoustic Leak Locator",
       "Thermal Camera Pipe Inspection",
       "Hydro Pressure Flushing",
-      "Rigid Spiral Rooter",
     ],
     potentialAction: {
       "@type": "CommunicateAction",
@@ -221,27 +223,42 @@ export function generateFAQSchema(faqs: { question: string; answer: string }[]) 
   };
 }
 
-export function generateServiceSchema(serviceName?: string, serviceDesc?: string, url?: string) {
+export interface ServiceOfferInput {
+  name: string;
+  description: string;
+  price: string;
+}
+
+export function generateServiceSchema(
+  serviceName?: string,
+  serviceDesc?: string,
+  url?: string,
+  customOffers?: ServiceOfferInput[]
+) {
   const serviceUrl = url || `${siteConfig.domain}/layanan`;
+  const offersList =
+    customOffers && customOffers.length > 0
+      ? customOffers
+      : siteConfig.services.map((svc) => ({
+          name: svc.heading,
+          description: svc.shortDesc,
+          price: svc.price.replace(/[^0-9]/g, "") || "150000",
+        }));
+
+  const numericPrices = offersList
+    .map((o) => Number(o.price.replace(/[^0-9]/g, "")))
+    .filter((n) => !Number.isNaN(n) && n > 0);
+  const lowPrice = numericPrices.length > 0 ? String(Math.min(...numericPrices)) : "150000";
+  const highPrice = numericPrices.length > 0 ? String(Math.max(...numericPrices)) : "850000";
+
   return {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": `${serviceUrl}/#service`,
-    name: serviceName || "Jasa Deteksi Pipa Bocor & Saluran Mampet Bandung",
-    serviceType: serviceName || "Jasa Deteksi Pipa Bocor, Cuci Detox Pipa & Saluran Mampet",
+    name: serviceName || "Jasa Saluran Mampet Bandung & Deteksi Pipa Bocor",
+    serviceType: serviceName || "Jasa Saluran Mampet Bandung, Deteksi Pipa Bocor & Cuci Detox Pipa",
     provider: {
-      "@type": "LocalBusiness",
-      name: siteConfig.name,
-      telephone: siteConfig.phone,
-      url: siteConfig.domain,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: siteConfig.address.street,
-        addressLocality: siteConfig.address.city,
-        addressRegion: siteConfig.address.province,
-        postalCode: siteConfig.address.postalCode,
-        addressCountry: siteConfig.address.country,
-      },
+      "@id": `${siteConfig.domain}/#organization`,
     },
     areaServed: [
       {
@@ -259,17 +276,17 @@ export function generateServiceSchema(serviceName?: string, serviceDesc?: string
     ],
     description:
       serviceDesc ||
-      "Layanan spesialis deteksi pipa bocor tersembunyi akustik & thermal, cuci detox pipa air bersih, dan pelancaran saluran mampet 24 jam tanpa pembongkaran bergaransi di Bandung.",
+      "Jasa saluran mampet Bandung 24 jam tanpa bongkar keramik, deteksi pipa bocor akustik & thermal, serta cuci detox pipa air bersih bergaransi.",
     offers: {
       "@type": "AggregateOffer",
       priceCurrency: "IDR",
-      lowPrice: "150000",
-      highPrice: "850000",
-      offerCount: "4",
-      offers: siteConfig.services.map((svc) => ({
+      lowPrice,
+      highPrice,
+      offerCount: String(offersList.length),
+      offers: offersList.map((svc) => ({
         "@type": "Offer",
-        name: svc.heading,
-        description: svc.shortDesc,
+        name: svc.name,
+        description: svc.description,
         priceCurrency: "IDR",
         price: svc.price.replace(/[^0-9]/g, "") || "150000",
         url: serviceUrl,
@@ -578,45 +595,14 @@ export function generateAreaPageGraphSchema(
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Plumber",
-        "@id": `${pageUrl}/#service`,
-        name: `Jasa Deteksi Pipa Bocor & Detox Pipa di ${areaName} - ${siteConfig.name}`,
-        url: pageUrl,
-        telephone: siteConfig.phone,
-        priceRange: siteConfig.priceRange,
-        description: `Jasa deteksi pipa bocor tersembunyi akustik & detox pencucian pipa kotor di wilayah ${areaName}, Bandung 24 Jam Tanpa Bobok Dinding.`,
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: siteConfig.address.street,
-          addressLocality: areaName,
-          addressRegion: "Jawa Barat",
-          addressCountry: "ID",
-        },
-        geo: {
-          "@type": "GeoCoordinates",
-          latitude: siteConfig.address.geo.latitude,
-          longitude: siteConfig.address.geo.longitude,
-        },
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: siteConfig.rating.ratingValue,
-          reviewCount: siteConfig.rating.reviewCount,
-          bestRating: siteConfig.rating.bestRating,
-          worstRating: "1",
-        },
-      },
-      {
         "@type": "Service",
-        "@id": `${pageUrl}/#service-offered`,
-        name: `Jasa Deteksi Pipa Bocor & Saluran Mampet di ${areaName}`,
-        serviceType: "Jasa Deteksi Pipa Bocor, Cuci Pipa & Saluran Mampet",
-        image: `${siteConfig.domain}/images/layanan-deteksi-bocor.webp`,
-        description: `Layanan deteksi kebocoran pipa air tanpa bongkar dan pelancar saluran mampet 24 jam bergaransi di ${areaName}, Bandung.`,
+        "@id": `${pageUrl}/#service`,
+        name: `Jasa Saluran Mampet & Deteksi Pipa Bocor di ${areaName}`,
+        serviceType: "Jasa Saluran Mampet, Deteksi Pipa Bocor & Cuci Pipa Air Bersih",
+        image: `${siteConfig.domain}/images/layanan-saluran-mampet.webp`,
+        description: `Jasa saluran mampet tanpa bongkar keramik, deteksi kebocoran pipa air, dan cuci detox pipa 24 jam di ${areaName}, Bandung.`,
         provider: {
-          "@type": "LocalBusiness",
-          name: siteConfig.name,
-          telephone: siteConfig.phone,
-          url: siteConfig.domain,
+          "@id": `${siteConfig.domain}/#organization`,
         },
         areaServed: {
           "@type": "City",
@@ -627,13 +613,12 @@ export function generateAreaPageGraphSchema(
           url: pageUrl,
           priceCurrency: "IDR",
           price: "150000",
-          priceValidUntil: "2026-12-31",
           availability: "https://schema.org/InStock",
         },
       },
       generateBreadcrumbSchema([
         { name: "Beranda", url: "/" },
-        { name: "Kota Bandung", url: "/#area" },
+        { name: "Jasa Saluran Mampet Bandung", url: "/layanan/saluran-mampet-bandung" },
         { name: areaName, url: `/kota/${areaSlug}` },
       ]),
       generateFAQSchema(faqs),

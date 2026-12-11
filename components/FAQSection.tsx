@@ -23,10 +23,10 @@ export default function FAQSection({ faqs = defaultFaqs }: { faqs?: FAQItem[] })
             Pertanyaan Populer (FAQ)
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            Pertanyaan Seputar Deteksi Bocor & Detox Pipa
+            Pertanyaan Seputar Saluran Mampet, Pipa Bocor & Detox Pipa
           </h2>
           <p className="text-slate-600 text-sm sm:text-base">
-            Jawaban lengkap mengenai teknologi sensor akustik, metode hydro flushing, keamanan pipa, dan garansi.
+            Jawaban seputar jasa saluran mampet Bandung, deteksi pipa bocor sensor akustik, cuci detox pipa, dan garansi pengerjaan.
           </p>
         </div>
 

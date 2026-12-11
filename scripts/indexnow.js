@@ -13,6 +13,8 @@ async function pushToIndexNow() {
 
   let urls = [
     `https://${HOST}/`,
+    `https://${HOST}/layanan/saluran-mampet-bandung`,
+    `https://${HOST}/layanan/deteksi-pipa-bocor-bandung`,
     `https://${HOST}/layanan`,
     `https://${HOST}/tentang`,
     `https://${HOST}/kontak`,

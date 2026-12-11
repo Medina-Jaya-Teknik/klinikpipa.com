@@ -5,9 +5,11 @@ import { FaShieldAlt, FaUserShield, FaSearchLocation, FaBroom } from "react-icon
 import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
-  title: `Tentang Kami - Profil ${siteConfig.name}`,
+  title: {
+    absolute: "Tentang Kami Profil Klinik Pipa Bandung",
+  },
   description:
-    "Profil Klinik Pipa, solusi pipa bocor, pipa kotor (detox pipa) dan pipa mampet 24 jam tanpa bongkar di Bandung.",
+    "Tentang Kami Profil Klinik Pipa Bandung penyedia layanan pelancaran saluran mampet deteksi pipa bocor dan detox pipa 24 jam hubungi ☎️ 0898 9890 071",
   alternates: {
     canonical: `${siteConfig.domain}/tentang`,
   },

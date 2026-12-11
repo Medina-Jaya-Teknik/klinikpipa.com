@@ -7,8 +7,6 @@ import {
   generateBreadcrumbSchema,
   generateFAQSchema,
   generateHowToSchema,
-  generatePlumberServiceSchema,
-  generateProductServiceSchema,
 } from "@/lib/schema";
 import {
   FaClock,
@@ -58,7 +56,7 @@ export async function generateMetadata({ params }: BlogSlugProps): Promise<Metad
       : `${siteConfig.domain}${post.image}`
     : `${siteConfig.domain}/logo%20landscape.png`;
 
-  const pageTitle = post.metaTitle || `${post.title} - Klinik Pipa Bandung`;
+  const pageTitle = post.metaTitle || `${post.title} Klinik Pipa Bandung`;
   const pageDesc = post.metaDescription || post.excerpt;
 
   return {
@@ -198,35 +196,6 @@ export default async function BlogSlugPage({ params }: BlogSlugProps) {
   ]);
 
   const jsonLdSchemas: object[] = [articleSchema, breadcrumbSchema];
-
-  // Injeksi Plumber & Product Review Schema dengan AggregateRating (4.9 Bintang) untuk Rich Snippet Google SERP
-  if (
-    post.servicePrice ||
-    post.category === "Saluran Mampet" ||
-    post.category === "Deteksi Pipa Bocor" ||
-    post.category === "Detox Pipa Kotor"
-  ) {
-    jsonLdSchemas.push(
-      generatePlumberServiceSchema({
-        name: post.metaTitle || post.title,
-        description: post.metaDescription || post.excerpt,
-        url: `${siteConfig.domain}/blog/${post.slug}`,
-        image: post.image,
-        reviews: post.reviews,
-      })
-    );
-    jsonLdSchemas.push(
-      generateProductServiceSchema({
-        name: post.metaTitle || post.title,
-        description: post.metaDescription || post.excerpt,
-        url: `${siteConfig.domain}/blog/${post.slug}`,
-        image: post.image,
-        price: post.servicePrice || "150000",
-        category: post.category,
-        reviews: post.reviews,
-      })
-    );
-  }
 
   if (post.faqs && post.faqs.length > 0) {
     jsonLdSchemas.push(generateFAQSchema(post.faqs));
@@ -744,17 +713,39 @@ export default async function BlogSlugPage({ params }: BlogSlugProps) {
                   : "Konsultasikan langsung dengan teknisi Klinik Pipa. Siap datang 24 jam nonstop ke lokasi Anda."}
               </p>
             </div>
-            <a
-              href={`https://wa.me/${siteConfig.whatsappNumber}?text=Halo%20Klinik%20Pipa,%20saya%20membaca%20artikel%20${encodeURIComponent(
-                post.title
-              )}%20dan%20ingin%20konsultasi%20layanan.`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-600 text-white font-bold text-xs shadow-md shadow-emerald-600/20 hover:scale-105 transition-all flex-shrink-0"
-            >
-              <FaWhatsapp className="text-base" />
-              <span>Chat WhatsApp Teknisi 24 Jam</span>
-            </a>
+            <div className="flex flex-col sm:flex-row items-center gap-3 flex-shrink-0">
+              <Link
+                href={
+                  post.category === "Deteksi Pipa Bocor"
+                    ? "/layanan/deteksi-pipa-bocor-bandung"
+                    : post.category === "Detox Pipa Kotor"
+                    ? "/layanan"
+                    : "/layanan/saluran-mampet-bandung"
+                }
+                className="flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-slate-100 text-sky-800 border border-sky-200 font-bold text-xs transition-all"
+              >
+                <span>
+                  {post.category === "Deteksi Pipa Bocor"
+                    ? "Lihat Layanan Deteksi Bocor"
+                    : post.category === "Detox Pipa Kotor"
+                    ? "Lihat Layanan Detox Pipa"
+                    : "Lihat Jasa Saluran Mampet Bandung"}
+                </span>
+                <FaArrowRight className="text-[10px]" />
+              </Link>
+
+              <a
+                href={`https://wa.me/${siteConfig.whatsappNumber}?text=Halo%20Klinik%20Pipa,%20saya%20membaca%20artikel%20${encodeURIComponent(
+                  post.title
+                )}%20dan%20ingin%20konsultasi%20layanan.`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-600 text-white font-bold text-xs shadow-md shadow-emerald-600/20 hover:scale-105 transition-all"
+              >
+                <FaWhatsapp className="text-base" />
+                <span>Chat WhatsApp Teknisi 24 Jam</span>
+              </a>
+            </div>
           </div>
 
           {/* Related Articles (Artikel Terkait) */}

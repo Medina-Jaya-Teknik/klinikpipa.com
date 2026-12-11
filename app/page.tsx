@@ -13,13 +13,15 @@ import { generateFAQSchema, generateServiceSchema } from "@/lib/schema";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: `${siteConfig.name} - Jasa Deteksi Pipa Bocor & Saluran Mampet Bandung 24 Jam`,
+  title: {
+    absolute: "Klinik Pipa Bandung Saluran Mampet Deteksi Pipa Bocor",
+  },
   description: siteConfig.description,
   alternates: {
     canonical: siteConfig.domain,
   },
   openGraph: {
-    title: `${siteConfig.name} - Jasa Deteksi Pipa Bocor & Saluran Mampet Bandung 24 Jam`,
+    title: "Klinik Pipa Bandung Saluran Mampet Deteksi Pipa Bocor",
     description: siteConfig.description,
     url: siteConfig.domain,
     siteName: siteConfig.name,
@@ -30,7 +32,7 @@ export const metadata: Metadata = {
         url: `${siteConfig.domain}/logo%20landscape.png`,
         width: 1200,
         height: 630,
-        alt: `${siteConfig.name} - Solusi Pipa Bocor, Detox & Saluran Mampet Bandung`,
+        alt: "Klinik Pipa - Jasa Saluran Mampet Bandung, Deteksi Pipa Bocor & Detox Pipa",
       },
     ],
   },
@@ -39,7 +41,7 @@ export const metadata: Metadata = {
 export default function Home() {
   const faqSchema = generateFAQSchema(defaultFaqs);
   const homeServiceSchema = generateServiceSchema(
-    "Jasa Deteksi Pipa Bocor, Cuci Detox & Saluran Mampet Bandung",
+    "Jasa Saluran Mampet Bandung, Deteksi Pipa Bocor & Cuci Detox Pipa",
     siteConfig.description,
     siteConfig.domain
   );

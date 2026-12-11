@@ -17,10 +17,10 @@ import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Jasa Deteksi Pipa Bocor Bandung Akurat Tanpa Bobok | Klinik Pipa",
+    absolute: "Jasa Deteksi Pipa Bocor Bandung Tanpa Bobok Klinik Pipa",
   },
   description:
-    "Jasa deteksi pipa bocor Bandung akurat 99% sensor akustik & thermal tanpa bobok acak! Solusi tagihan air melonjak. Hubungi ☎️ 0898-9890-071.",
+    "Jasa Deteksi Pipa Bocor Bandung Tanpa Bobok acak memakai sensor akustik dan kamera thermal untuk solusi tagihan air melonjak hubungi ☎️ 0898 9890 071",
   keywords: [
     "jasa deteksi pipa bocor bandung",
     "deteksi pipa bocor bandung",
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
     canonical: `${siteConfig.domain}/layanan/deteksi-pipa-bocor-bandung`,
   },
   openGraph: {
-    title: "Jasa Deteksi Pipa Bocor Bandung Akurat Tanpa Bobok | Klinik Pipa",
+    title: "Jasa Deteksi Pipa Bocor Bandung Tanpa Bobok Klinik Pipa",
     description:
-      "Jasa deteksi pipa bocor Bandung akurat 99% sensor akustik & thermal tanpa bobok acak! Solusi tagihan air melonjak. Hubungi ☎️ 0898-9890-071.",
+      "Jasa Deteksi Pipa Bocor Bandung Tanpa Bobok acak memakai sensor akustik dan kamera thermal untuk solusi tagihan air melonjak hubungi ☎️ 0898 9890 071",
     url: `${siteConfig.domain}/layanan/deteksi-pipa-bocor-bandung`,
     siteName: siteConfig.name,
     locale: "id_ID",

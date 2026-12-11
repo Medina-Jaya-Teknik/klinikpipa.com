@@ -29,9 +29,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "ahli-mampet-terdekat-bandung",
     title: "Ahli Mampet Terdekat Bandung: WC, Wastafel & Got Lancar Tanpa Bongkar",
-    metaTitle: "Ahli Mampet Terdekat Bandung - Siaga 24 Jam",
+    metaTitle: "Ahli Mampet Terdekat Bandung 24 Jam Klinik Pipa",
     metaDescription:
-      "Ahli mampet terdekat Bandung untuk pelancaran WC, wastafel, & got. Pengerjaan cepat tanpa bongkar keramik, bergaransi. Hubungi ☎️ 0898-9890-071.",
+      "Ahli Mampet Terdekat Bandung 24 Jam untuk pelancaran WC wastafel floor drain dan got tanpa bongkar keramik di Klinik Pipa ☎️ 0898 9890 071",
     servicePrice: "150000",
     excerpt:
       "Cara memilih ahli mampet terdekat di Bandung yang datang cepat, memakai mesin spiral, dan tidak membongkar keramik untuk WC, wastafel, floor drain, maupun got.",
@@ -55,7 +55,7 @@ export const blogPosts: BlogPost[] = [
       "## Ahli Mampet Terdekat Itu Bukan Tukang yang Menebak",
       "Banyak panggilan darurat berakhir dengan keramik pecah karena sumbatan ditebak dari genangan di permukaan. Air limbah merambat, jadi titik basah di lantai sering bukan titik macetnya.",
       "Ahli mampet terdekat yang tepat melakukan tiga hal sebelum menyentuh lantai:",
-      "1. **Menanyakan gejala.** Satu kloset saja yang macet biasanya sumbatan pipa. Semua kloset meluap bersamaan, apalagi septic tank belum disedot bertahun-tahun, sering berarti tangki penuh — itu pekerjaan sedot WC, bukan pelancar pipa.\n2. **Masuk lewat lubang yang sudah ada.** Afur wastafel, floor drain, atau leher kloset. Mesin spiral mengikuti belokan pipa tanpa mengangkat keramik.\n3. **Uji air deras di depan pemilik rumah.** Pekerjaan selesai kalau aliran kembali deras, bukan hanya kalau air sempat surut sebentar.",
+      "1. **Menanyakan gejala.** Satu kloset saja yang macet biasanya sumbatan pipa. Semua kloset meluap bersamaan, apalagi septic tank belum disedot bertahun-tahun, sering berarti tangki penuh, dan itu pekerjaan sedot WC, bukan pelancar pipa.\n2. **Masuk lewat lubang yang sudah ada.** Afur wastafel, floor drain, atau leher kloset. Mesin spiral mengikuti belokan pipa tanpa mengangkat keramik.\n3. **Uji air deras di depan pemilik rumah.** Pekerjaan selesai kalau aliran kembali deras, bukan hanya kalau air sempat surut sebentar.",
       "## Kapan Jasa Saluran Mampet Terdekat Perlu Dipanggil",
       "Coba plunger atau bersihkan saringan luar dulu jika genangannya masih dangkal. Panggil jasa saluran mampet terdekat bila salah satu kondisi ini muncul:",
       "- Air kamar mandi menggenang sampai mata kaki meski saringan rambut sudah dibersihkan.\n- Wastafel dapur penuh lemak dan berbau, lalu air hangat serta sabun cuci piring tidak melancarkan.\n- Kloset naik pelan setelah ada benda jatuh: tisu basah, pembalut, mainan, atau kemasan sampo.\n- Got atau talang meluap ke halaman setiap hujan, dengan daun dan pasir menyumbat jalur utama.",
@@ -70,7 +70,7 @@ export const blogPosts: BlogPost[] = [
       "Rambut dan sabun membentuk sumbatan berserat. Setelah spiral, pasang saringan rambut agar helai baru tidak masuk lagi.",
       "### Got dan talang",
       "Pasir, daun, dan plastik di jalur pembuangan utama dibersihkan dari lubang kontrol, bukan dengan membongkar carport.",
-      "Alur layanan lengkap ada di [jasa saluran mampet Bandung](/blog/jasa-saluran-mampet-bandung). Perbandingan dengan sedot WC ada di [artikel septic tank vs pipa tersumbat](/blog/perbedaan-sedot-wc-vs-pelancar-pipa-mampet).",
+      "Alur layanan dan pemesanan lengkap ada di halaman [jasa saluran mampet Bandung](/layanan/saluran-mampet-bandung). Perbandingan dengan sedot WC ada di [artikel septic tank vs pipa tersumbat](/blog/perbedaan-sedot-wc-vs-pelancar-pipa-mampet).",
       "## Jangkauan Ahli Mampet Terdekat",
       "Pos teknisi mencakup Kota Bandung (Sukajadi, Cicendo, Dago, Antapani, Buahbatu, Kopo, Pasteur, Cibiru), Cimahi, serta Lembang, Soreang, Bojongsoang, dan Padalarang. Di luar radius itu, estimasi kedatangan disampaikan dulu sebelum teknisi berangkat.",
       "Biaya jasa saluran mampet mulai Rp150.000 untuk wastafel atau floor drain standar. Rincian per titik ada di [panduan biaya saluran mampet](/blog/biaya-jasa-saluran-mampet-bandung). Angka pasti dikirim sebelum pengerjaan, setelah gejala dan lokasi diketahui.",
@@ -97,9 +97,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "tanda-pipa-air-bocor-tersembunyi-dinding",
     title: "Cara Mengetahui Kebocoran Pipa Air di Rumah: 7 Tanda & Tes Meteran",
-    metaTitle: "Cara Mengetahui Kebocoran Pipa Air di Rumah",
+    metaTitle: "Cara Mengetahui Kebocoran Pipa Air di Rumah Klinik Pipa",
     metaDescription:
-      "Cara mengetahui kebocoran pipa air di rumah lewat tes meteran PDAM. Pelacakan akurat sensor akustik tanpa bobok. Hubungi ☎️ 0898-9890-071.",
+      "Cara Mengetahui Kebocoran Pipa Air di Rumah lewat tes meteran PDAM dan pelacakan sensor akustik tanpa bobok di Klinik Pipa hubungi ☎️ 0898 9890 071",
     servicePrice: "650000",
     excerpt:
       "Kenali gejala kebocoran pipa air PDAM atau pompa tersembunyi di balik tembok beton dan bawah keramik lantai, cara uji meteran air mandiri, serta solusi pelacakan sensor akustik presisi.",
@@ -161,9 +161,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "apa-itu-detox-pipa-air-bersih-bandung",
     title: "Apa Itu Detox Pipa Air Bersih? Solusi Air Keran Kuning, Keruh & Berbau Besi",
-    metaTitle: "Apa Itu Detox Pipa Air? Solusi Air Keran Kuning & Keruh",
+    metaTitle: "Apa Itu Detox Pipa Air Solusi Air Keran Kuning Keruh",
     metaDescription:
-      "Solusi air keran kuning, keruh, & berbau karat. Cuci pipa Hydro Pressure Flushing tanpa bahan kimia, garansi air jernih. Hubungi ☎️ 0898-9890-071.",
+      "Apa Itu Detox Pipa Air solusi air keran kuning keruh dan bau karat memakai metode hydro pressure flushing tanpa bahan kimia hubungi ☎️ 0898 9890 071",
     servicePrice: "450000",
     excerpt:
       "Pelajari metode pencucian pipa air minum & keran rumah menggunakan teknologi Hydro Pressure Flushing untuk menguras kerak hitam, endapan karat, dan cacing tanpa bahan kimia beracun.",
@@ -219,9 +219,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "keunggulan-mesin-spiral-rigid-pelancarkan-saluran",
     title: "Teknologi Kamera Endoskop & Mesin Spiral Rigid: Pelancar Saluran Mampet Tanpa Rusak Pipa",
-    metaTitle: "Mesin Spiral Rigid & Endoskop: Pelancar Saluran Mampet",
+    metaTitle: "Mesin Spiral Rigid Endoskop Pelancar Saluran Mampet",
     metaDescription:
-      "Pelancar saluran mampet modern dengan mesin spiral baja & kamera endoskop HD. Aman tanpa merusak pipa PVC, bergaransi. Hubungi ☎️ 0898-9890-071.",
+      "Mesin Spiral Rigid Endoskop Pelancar Saluran Mampet tanpa membongkar keramik lantai dan aman untuk pipa PVC rumah di Bandung hubungi ☎️ 0898 9890 071",
     servicePrice: "150000",
     excerpt:
       "Mengapa penggunaan soda api sangat berbahaya bagi pipa PVC rumah? Pelajari kombinasi inspeksi visual kamera endoskop HD dan mesin kabel spiral rigid bertenaga tinggi untuk melancarkan saluran mampet tanpa bongkar keramik.",
@@ -253,7 +253,7 @@ export const blogPosts: BlogPost[] = [
       "### 2. Mesin Spiral Rooter Ridgid Fleksibel (Drain Cleaning Machine)",
       "Mesin spiral rooter adalah alat mekanik bertenaga dinamo putar torsi tinggi dengan kawat baja berulir khusus yang memiliki kelenturan tinggi:",
       "- **Menembus Seluruh Sudut Belokan:** Kawat baja fleksibel mampu meliuk melewati beberapa sambungan elbow 90 derajat tanpa tersangkut.\n- **Mata Pisau Pemotong Variatif (Cutter Heads):** Dilengkapi dengan aneka kepala pisau seperti grease cutter (untuk memecah lemak beku), bulb auger (untuk menarik rambut dan kain), serta root cutter (pemotong akar pohon).\n- **Aman Bagi Dinding Dalam PVC:** Desain ulir lentur bekerja dengan membersihkan bagian tengah pipa tanpa mengikis atau melukai struktur internal PVC.",
-      "💡 Tips Teknisi: Jika saluran wastafel atau floor drain Anda mampet, hindari menuangkan bahan kimia keras. Cukup gunakan suction plunger manual ringan untuk langkah awal. Jika tidak kunjung lancar, segera panggil teknisi spesialis mesin spiral agar pipa tetap aman utuh.",
+      "💡 Tips Teknisi: Jika saluran wastafel atau floor drain Anda mampet, hindari menuangkan bahan kimia keras. Cukup gunakan suction plunger manual ringan untuk langkah awal. Jika tidak kunjung lancar, pesan layanan [jasa saluran mampet Bandung](/layanan/saluran-mampet-bandung) dengan mesin spiral agar pipa tetap aman utuh.",
     ],
     faqs: [
       {
@@ -274,98 +274,11 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "jasa-saluran-mampet-bandung",
-    title: "Jasa Saluran Mampet Bandung 24 Jam - Solusi Pipa WC, Wastafel & Got Tersumbat",
-    metaTitle: "Jasa Saluran Mampet Bandung 24 Jam - Tanpa Bongkar",
-    metaDescription:
-      "Jasa saluran mampet Bandung terdekat 24 jam tanpa bongkar. WC, wastafel & got bergaransi! Respon cepat 30 mnt, hubungi ☎️ 0898-9890-071.",
-    servicePrice: "150000",
-    excerpt:
-      "Layanan profesional pelancaran saluran pipa mampet 24 jam di Bandung untuk WC tersumbat, wastafel dapur penuh lemak, floor drain kamar mandi, dan pipa got pembuangan air kotor tanpa bongkar keramik, garansi 100% lancar.",
-    category: "Saluran Mampet",
-    date: "2026-08-21",
-    updatedDate: "2026-11-25",
-    author: "Tim Ahli Klinik Pipa",
-    readTime: "9 menit baca",
-    tags: [
-      "Jasa Saluran Mampet Bandung",
-      "Pelancar WC Mampet Bandung",
-      "Tukang Pipa Mampet 24 Jam",
-      "Wastafel Dapur Mampet",
-      "Pelancar Pipa Tanpa Bongkar",
-      "Water Jetting Bandung",
-      "Rooter Pipa Bandung",
-    ],
-    image: "/images/blog/jasa-saluran-mampet-bandung.webp",
-    reviews: [
-      {
-        name: "Hendrik Gunawan",
-        location: "Sukajadi, Bandung",
-        ratingValue: "5",
-        datePublished: "2026-11-10",
-        reviewBody:
-          "Wastafel dapur dan pipa pembuangan mampet total lemak membatu. Panggil Klinik Pipa langsung tiba 30 menit ke lokasi. Dilancarkan tuntas pakai mesin kawat spiral baja tanpa bongkar keramik sedikitpun. Bergaransi!",
-      },
-      {
-        name: "Ibu Maya Sartika",
-        location: "Antapani, Bandung",
-        ratingValue: "5",
-        datePublished: "2026-11-14",
-        reviewBody:
-          "Kloset WC mampet berhari-hari sudah dicoba soda api tetap macet. Panggil tim Klinik Pipa jam 9 malam langsung datang cepat, 30 menit pengerjaan langsung plong lancar tanpa bongkar!",
-      },
-      {
-        name: "Bpk. Dedi Supriadi",
-        location: "Buah Batu, Bandung",
-        ratingValue: "5",
-        datePublished: "2026-11-18",
-        reviewBody:
-          "Saluran got kamar mandi meluap saat hujan lebat. Dikerjakan profesional dengan kawat rooter rigid tanpa bongkar ubin keramik. Aliran air langsung deras kembali. Sangat memuaskan!",
-      },
-    ],
-    content: [
-      "Saluran pembuangan air mampet adalah salah satu situasi darurat paling menyebalkan yang bisa dialami oleh pemilik rumah, pengelola kafe, restoran, indekos, maupun gedung perkantoran di Bandung.",
-      "Bayangkan: cucian piring menumpuk karena wastafel dapur meluap, air kamar mandi menggenang setinggi mata kaki saat mandi terburu-buru sebelum berangkat kerja, atau kloset WC tidak bisa disiram saat ada tamu berkunjung. Situasi ini bukan hanya mengganggu kenyamanan, tetapi juga menyebarkan bau busuk dan mengundang kecoa serta kuman penyakit.",
-      "Klinik Pipa hadir sebagai penyedia **Jasa Saluran Mampet Bandung 24 Jam Nonstop** dengan teknologi kawat spiral fleksibel dan water jetting bertekanan tinggi yang terbukti melancarkan sumbatan paling membandel sekalipun tanpa perlu membongkar lantai keramik rumah Anda!",
-      "## Jasa Saluran Mampet Terdekat Saat WC atau Wastafel Darurat",
-      "Jasa saluran mampet terdekat berarti teknisi berangkat dari pos di dalam kota, bukan dari luar daerah. Untuk Bandung dan Cimahi, kedatangan biasanya 25–45 menit. Hubungi lewat [halaman layanan](/layanan) atau WhatsApp agar estimasi biaya disampaikan sebelum pengerjaan dimulai.",
-      "## 5 Jenis Saluran Mampet yang Paling Sering Kami Tangani",
-      "1. **Saluran Wastafel Dapur (Kitchen Sink) Penuh Lemak Membatu**\nSisa minyak goreng, kuah gulai, mentega, dan santan yang tercuci di wastafel akan mengalir ke pipa pembuangan. Di dalam pipa yang bersuhu lebih dingin, lemak ini membeku, menempel lapis demi lapis, dan mengeras seperti lilin batu kapur hingga menyumbat total jalur air.",
-      "2. **Kloset WC Tersumbat Benda Asing**\nTisu basah yang tidak hancur oleh air, pembalut wanita, cotton bud pembersih telinga, bungkus shampo, atau mainan anak yang tidak sengaja terjatuh ke dalam mangkuk kloset dan tersangkut di leher angsa (trap kloset).",
-      "3. **Floor Drain Kamar Mandi Tersumbat Gumpalan Rambut & Busa Sabun**\nRambut rontok yang hanyut setiap hari tersangkut pada jeruji afur dan sambungan fitting pipa. Gumpalan rambut ini bertindak seperti jaring perangkap yang menangkap endapan daki, sabun mandi, dan pasta gigi, membentuk sumbatan berserat yang liat dan membusuk.",
-      "4. **Saluran Talang Air Hujan & Got Pembuangan Utama**\nDaun kering yang membusuk, pasir lumpur sisa hujan lebat, dan sampah plastik yang terbawa air menyumbat jalur pembuangan got utama rumah menuju saluran selokan jalan raya.",
-      "5. **Grease Trap Restoran & Rumah Makan**\nBagi pemilik usaha kuliner di Bandung (Dago, Riau, Braga, Sukajadi, dll), grease trap yang jenuh akan membuat pipa pembuangan utama mampet total, menimbulkan bau tak sedap yang dapat mengusir pelanggan restoran Anda.",
-      "## Wilayah Operasional Teknisi Saluran Mampet Bandung 24 Jam",
-      "Kami menyiagakan pos armada teknisi dengan peralatan lengkap di berbagai penjuru Bandung Raya:",
-      "- **Bandung Kota:** Sukajadi, Cicendo, Dago, Coblong, Pasteur, Cidadap, Antapani, Arcamanik, Buahbatu, Batununggal, Lengkong, Kopo, Babakan Ciparay, Cibiru, Gedebage.\n- **Kota Cimahi:** Cimahi Utara, Cimahi Tengah, Cimahi Selatan, Cihanjuang, Baros, Leuwigajah.\n- **Kabupaten Bandung & Bandung Barat:** Lembang, Setiabudi Atas, Padalarang, Kota Baru Parahyangan, Bojongsoang, Soreang, Banjaran, Dayeuhkolot, Rancaekek.",
-      "## Mengapa Ribuan Warga Bandung Memilih Klinik Pipa?",
-      "- **100% Pengerjaan Tanpa Bongkar Keramik:** Kami membersihkan pipa dari afur luar, menghemat biaya renovasi semen dan keramik hingga jutaan rupiah.\n- **Respon Cepat Siaga 24/7:** Tim teknisi siap diberangkatkan dalam 30 menit setelah panggilan darurat Anda masuk, baik siang, malam, maupun hari libur.\n- **Garansi Tuntas Lancar:** Pengerjaan baru dinyatakan selesai setelah diuji coba bersama pemilik rumah dengan gelontoran air berdebit penuh.\n- **Tarif Jujur & Transparan:** Estimasi biaya disampaikan di awal sebelum teknisi mulai bekerja, tanpa ada biaya tersembunyi yang menjebak.",
-      "💡 Tips Teknisi: Pasang saringan kawat halus (hair catcher) pada lubang floor drain kamar mandi dan jangan pernah membuang minyak jelantah sisa menggoreng langsung ke bak wastafel dapur.",
-    ],
-    faqs: [
-      {
-        question: "Berapa lama estimasi teknisi saluran mampet tiba di lokasi saya?",
-        answer:
-          "Untuk wilayah dalam Kota Bandung dan Cimahi, teknisi kami rata-rata tiba di lokasi dalam 25 hingga 45 menit tergantung kondisi lalu lintas.",
-      },
-      {
-        question: "Berapa lama proses pengerjaan pelancaran pipa saluran mampet?",
-        answer:
-          "Sebagian besar sumbatan standar (wastafel, WC, kamar mandi) berhasil dilancarkan tuntas dalam waktu 30 hingga 60 menit pengerjaan.",
-      },
-      {
-        question: "Bagaimana sistem garansi layanan saluran mampet di Klinik Pipa?",
-        answer:
-          "Kami memberikan garansi pengerjaan. Jika dalam masa garansi saluran yang sama mengalami mampet kembali tanpa adanya benda asing baru yang masuk, teknisi kami akan datang melakukan pelancaran ulang secara gratis!",
-      },
-    ],
-  },
-  {
     slug: "jasa-detox-pipa-kotor-bandung",
     title: "Jasa Detox Pipa Kotor Bandung - Cuci Pipa Air Bersih Bebas Kerak & Cacing",
-    metaTitle: "Jasa Detox Pipa Kotor Bandung - Bebas Kerak & Cacing",
+    metaTitle: "Jasa Detox Pipa Kotor Bandung Bebas Kerak Klinik Pipa",
     metaDescription:
-      "Jasa detox pipa kotor Bandung metode cuci pipa air bersih alami tanpa kimia. Rontokkan kerak hitam & cacing pipa. Hubungi ☎️ 0898-9890-071.",
+      "Jasa Detox Pipa Kotor Bandung bebas kerak hitam karat dan cacing memakai cuci pipa air bersih alami tanpa kimia di Klinik Pipa ☎️ 0898 9890 071",
     servicePrice: "450000",
     excerpt:
       "Layanan jasa cuci detox pipa air bersih kotor di Bandung menggunakan teknologi Hydro Pressure Flushing alami tanpa zat kimia. Menghilangkan kerak hitam, bau karat, dan cacing keran bergaransi.",
@@ -443,9 +356,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "jasa-deteksi-pipa-bocor-bandung",
     title: "Jasa Deteksi Pipa Bocor Bandung - Pelacakan Sensor Akustik & Thermal Tanpa Bobok",
-    metaTitle: "Jasa Deteksi Pipa Bocor Bandung - Tanpa Bobok & Garansi",
+    metaTitle: "Panduan Deteksi Pipa Bocor Bandung Sensor Akustik",
     metaDescription:
-      "Jasa deteksi pipa bocor Bandung tanpa bobok dinding. Akurasi 99% sensor geofon akustik & thermal, respon cepat 24 jam. Hubungi ☎️ 0898-9890-071.",
+      "Panduan Deteksi Pipa Bocor Bandung memakai sensor akustik geofon dan kamera thermal tanpa bobok dinding sembarangan siaga 24 jam ☎️ 0898 9890 071",
     servicePrice: "650000",
     excerpt:
       "Layanan jasa deteksi lokasi pipa air bocor tersembunyi di dalam tembok atau bawah lantai di Bandung menggunakan teknologi sensor geofon akustik & thermal imaging camera presisi tinggi bergaransi.",
@@ -522,15 +435,15 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "biaya-jasa-saluran-mampet-bandung",
     title: "Biaya Jasa Saluran Mampet Bandung 2026: Tarif Transparan Tanpa Bongkar Keramik",
-    metaTitle: "Biaya Jasa Saluran Mampet Bandung 2026 - Transparan",
+    metaTitle: "Biaya Jasa Saluran Mampet Bandung 2026 Klinik Pipa",
     metaDescription:
-      "Daftar biaya jasa saluran mampet Bandung 2026 tanpa bongkar keramik. WC, wastafel & got mulai Rp150rb, bergaransi resmi. Hubungi ☎️ 0898-9890-071.",
+      "Biaya Jasa Saluran Mampet Bandung 2026 tanpa bongkar keramik wastafel dan floor drain mulai Rp150rb WC Rp180rb got Rp200rb hubungi ☎️ 0898 9890 071",
     servicePrice: "150000",
     excerpt:
-      "Panduan lengkap rincian tarif jasa pelancaran saluran pipa air mampet di Bandung untuk wastafel cuci piring, kloset WC, floor drain kamar mandi, dan got tanpa bongkar lantai. Tarif jujur bergaransi lancar.",
+      "Rincian biaya jasa pelancaran saluran mampet di Bandung untuk wastafel dapur, kloset WC, floor drain kamar mandi, dan got tanpa bongkar keramik.",
     category: "Saluran Mampet",
     date: "2026-09-01",
-    updatedDate: "2026-11-25",
+    updatedDate: "2026-12-11",
     author: "Tim Ahli Klinik Pipa",
     readTime: "7 menit baca",
     tags: [
@@ -568,9 +481,9 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     content: [
-      "Salah satu kekhawatiran terbesar konsumen saat memanggil jasa plumbing atau tukang pelancar saluran mampet di Bandung adalah ketidakpastian biaya: khawatir dikenakan tarif 'tembak' yang membengkak di akhir pekerjaan atau biaya tersembunyi yang tidak disepakati di awal.",
-      "Di Klinik Pipa, kami memegang teguh prinsip **transparansi harga 100%**. Anda berhak mengetahui perkiraan biaya secara terbuka sebelum teknisi kami berangkat menuju lokasi rumah Anda.",
-      "Berikut adalah daftar biaya resmi jasa pelancaran saluran pipa mampet dengan mesin spiral fleksibel modern di wilayah Bandung Raya:",
+      "Biaya layanan [jasa saluran mampet Bandung](/layanan/saluran-mampet-bandung) di Klinik Pipa mulai dari Rp150.000 untuk wastafel dapur atau floor drain kamar mandi, Rp180.000 untuk kloset WC, dan Rp200.000 untuk saluran got utama tanpa membongkar keramik.",
+      "Banyak pemilik rumah ragu memanggil teknisi karena khawatir terkena tarif yang berubah di akhir pengerjaan. Di Klinik Pipa, estimasi biaya disampaikan di awal setelah Anda menjelaskan titik sumbatan dan lokasi rumah di Bandung Raya.",
+      "Berikut rincian tarif resmi pelancaran saluran mampet dengan mesin spiral fleksibel:",
       "## Daftar Tarif Jasa Pelancaran Saluran Mampet Bandung (Tanpa Bongkar)",
       "- **Saluran Wastafel Dapur (Kitchen Sink):** Mulai Rp150.000 – Rp250.000 (pengikisan tuntas endapan lemak beku & sisa makanan).\n- **Saluran Floor Drain Kamar Mandi:** Mulai Rp150.000 – Rp250.000 (pengangkatan jaring gumpalan rambut, daki, dan buih sabun).\n- **Kloset WC Tersumbat Benda Asing:** Mulai Rp180.000 – Rp300.000 (pelancaran leher angsa kloset dari pembalut, mainan, atau tisu basah).\n- **Saluran Talang Air / Got Pembuangan Utama:** Mulai Rp200.000 – Rp350.000 (pembersihan pasir lumpur, daun kering, dan sampah padat).\n- **Grease Trap Restoran / Kafe:** Mulai Rp250.000 – Rp450.000 (pembersihan pipa perangkap lemak komersial).",
       "## Mengapa Sistem Biaya Kami Paling Menguntungkan Anda?",
@@ -600,9 +513,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "biaya-deteksi-pipa-bocor-bandung",
     title: "Biaya Deteksi Pipa Bocor Bandung 2026: Tarif Sensor Akustik & Perbaikan Presisi",
-    metaTitle: "Biaya Deteksi Pipa Bocor Bandung 2026 - Akurat 99%",
+    metaTitle: "Biaya Deteksi Pipa Bocor Bandung 2026 Klinik Pipa",
     metaDescription:
-      "Daftar biaya deteksi pipa bocor Bandung 2026 dengan sensor akustik geofon & thermal. Tarif mulai Rp650rb tanpa bobok sembarangan. Hubungi ☎️ 0898-9890-071.",
+      "Biaya Deteksi Pipa Bocor Bandung 2026 memakai sensor akustik geofon dan kamera thermal mulai Rp650rb tanpa bobok acak hubungi ☎️ 0898 9890 071",
     servicePrice: "650000",
     excerpt:
       "Rincian lengkap biaya pelacakan titik pipa air bersih bocor di balik dinding dan bawah keramik lantai menggunakan teknologi sensor geofon akustik & kamera thermal di Bandung.",
@@ -652,9 +565,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "cara-mengatasi-saluran-kamar-mandi-mampet-floor-drain",
     title: "Cara Mengatasi Saluran Kamar Mandi & Floor Drain Mampet Tersumbat Rambut dan Sabun",
-    metaTitle: "Cara Mengatasi Saluran Kamar Mandi Mampet Tersumbat",
+    metaTitle: "Cara Mengatasi Saluran Kamar Mandi Mampet Klinik Pipa",
     metaDescription:
-      "Cara praktis mengatasi saluran kamar mandi & floor drain mampet tersumbat rambut dan sabun. Teknisi siaga 24 jam. Hubungi ☎️ 0898-9890-071.",
+      "Cara Mengatasi Saluran Kamar Mandi Mampet dan floor drain tersumbat rambut serta sabun secara aman dengan bantuan teknisi 24 jam ☎️ 0898 9890 071",
     servicePrice: "150000",
     excerpt:
       "Panduan praktis langkah demi langkah mengatasi saluran pembuangan air kamar mandi yang menggenang dan berbau akibat tumpukan rambut rontok, daki, dan sisa sabun mandi secara aman.",
@@ -689,7 +602,7 @@ export const blogPosts: BlogPost[] = [
       "- Tuangkan 1 cangkir bubuk baking soda (soda kue) kering ke dalam lubang pembuangan.\n- Susul dengan menuangkan 1 cangkir cuka dapur putih (white vinegar).\n- Reaksi berbusa alami (baking soda + asam cuka) akan memecah lapisan lemak sabun yang mengikat rambut.\n- Diamkan selama 30 menit, kemudian bilas dengan seember air panas kuku (bukan air mendidih 100°C agar lem sambungan PVC tidak rapuh).",
       "## Kapan Anda Harus Memanggil Jasa Mesin Spiral Profesional?",
       "Jika keempat langkah di atas sudah dicoba namun air tetap menggenang, ini menandakan bahwa sumbatan berada jauh di dalam jalur pipa horizontal utama (3 hingga 15 meter di bawah lantai), atau terdapat endapan semen sisa renovasi yang mengeras.",
-      "Pada tahap ini, hanya mesin kawat spiral rooter bertenaga tinggi yang mampu menjangkau dan menghancurkan sumbatan tersebut tanpa membongkar keramik lantai kamar mandi Anda.",
+      "Pada tahap ini, gunakan layanan [jasa saluran mampet Bandung](/layanan/saluran-mampet-bandung) dengan mesin kawat spiral rooter agar sumbatan tuntas tanpa membongkar keramik lantai kamar mandi Anda.",
       "💡 Tips Pencegahan: Pasang saringan silikon tambahan (hair catcher mesh) di atas floor drain kamar mandi. Bersihkan saringan ini setiap 2 atau 3 hari sekali agar helai rambut tidak pernah masuk ke dalam jalur pipa.",
     ],
     faqs: [
@@ -713,9 +626,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "perbedaan-sedot-wc-vs-pelancar-pipa-mampet",
     title: "Perbedaan Sedot WC vs Jasa Pelancar Saluran WC Mampet: Mana yang Anda Butuhkan?",
-    metaTitle: "Sedot WC vs Pelancar Pipa Mampet: Mana Yang Anda Butuh?",
+    metaTitle: "Perbedaan Sedot WC dan Pelancar Saluran Mampet",
     metaDescription:
-      "Kloset WC mampet? Kenali perbedaan septic tank penuh vs pipa tersumbat agar tepat penanganan dan hemat biaya. Hubungi ☎️ 0898-9890-071.",
+      "Perbedaan Sedot WC dan Pelancar Saluran Mampet untuk mengenali septic tank penuh atau pipa tersumbat agar hemat biaya di Bandung ☎️ 0898 9890 071",
     servicePrice: "180000",
     excerpt:
       "Banyak orang salah memanggil jasa saat kloset WC tidak bisa disiram. Pahami perbedaan mendasar antara tangki septic tank penuh vs saluran pipa kloset tersumbat agar tidak buang-buang uang.",
@@ -746,7 +659,7 @@ export const blogPosts: BlogPost[] = [
       "## Tabel Panduan Cepat: Sedot WC vs Jasa Pelancar Pipa Mampet",
       "| Indikator Gejala | Butuh Jasa Sedot WC Truk | Butuh Jasa Pelancar Pipa Mampet |\n|---|---|---|\n| Terjadinya Masalah | Lambat bertahap selama berminggu-minggu | Terjadi mendadak setelah ada pemakaian |\n| Jumlah Kloset Terdampak | Semua kloset di lantai bawah meluap | Hanya 1 kloset tertentu yang macet |\n| Riwayat Penyedotan | Belum pernah disedot > 3 tahun | Baru disedot tapi masih meluap |\n| Alat yang Digunakan | Truk tangki selang hisap vakum besar | Mesin kawat spiral mekanik (rooter) |\n| Biaya Rata-Rata | Rp400.000 - Rp800.000 / rit tangki | Rp150.000 - Rp300.000 / pengerjaan |",
       "## Bagaimana Klinik Pipa Menangani Kloset WC Mampet Tanpa Rusak Keramik?",
-      "Jika masalah Anda adalah pipa kloset tersumbat benda padat, tim teknisi Klinik Pipa menggunakan mesin spiral khusus sanitasi (closet auger) dengan kepala pengait berulir:",
+      "Jika masalah Anda adalah pipa kloset tersumbat benda padat, tim teknisi [jasa saluran mampet Bandung](/layanan/saluran-mampet-bandung) di Klinik Pipa menggunakan mesin spiral khusus sanitasi (closet auger) dengan kepala pengait berulir:",
       "- Alat masuk meliuk melewati leher angsa porselen tanpa menggores atau memecahkan mangkuk kloset.\n- Mengait dan menarik keluar benda asing (tisu basah, pembalut, kain) keluar dari pipa.\n- Mengikis kerak tinja keras yang menempel di belokan elbow pipa bawah lantai.\n- Mengembalikan kelancaran gelontoran air kloset seperti kondisi baru dalam waktu kurang dari 45 menit pengerjaan.",
       "💡 Tips Teknisi: Jangan pernah membuang tisu basah atau pembalut ke dalam mangkuk kloset meskipun ada tulisan 'flushable' pada kemasan, karena serat sintetis tisu basah tidak larut dalam air dan menjadi pemicu 80% kloset mampet di Indonesia.",
     ],
@@ -766,9 +679,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "cara-mengatasi-wastafel-dapur-mampet-lemak",
     title: "Cara Melancarkan Wastafel Dapur Tersumbat Lemak Beku Membandel Tanpa Merusak Pipa",
-    metaTitle: "Cara Melancarkan Wastafel Dapur Mampet Lemak Beku",
+    metaTitle: "Cara Melancarkan Wastafel Dapur Mampet Lemak Klinik Pipa",
     metaDescription:
-      "Cara mengatasi wastafel dapur mampet lemak beku tanpa bahan kimia keras. Mesin spiral siap atasi pipa macet 24 jam. Hubungi ☎️ 0898-9890-071.",
+      "Cara Melancarkan Wastafel Dapur Mampet Lemak beku tanpa soda api agar pipa PVC tetap aman layanan mesin spiral 24 jam Bandung ☎️ 0898 9890 071",
     servicePrice: "150000",
     excerpt:
       "Trik jitu melancarkan wastafel cuci piring (kitchen sink) yang mampet total akibat kerak lemak minyak beku. Cara mencairkan lemak tanpa soda api dan perawatan pipa dapur jangka panjang.",
@@ -797,7 +710,7 @@ export const blogPosts: BlogPost[] = [
       "### 2. Bersihkan Tabung Perangkap Bau di Bawah Wastafel (Bottle Trap / P-Trap)",
       "- Taruh ember penampung di bawah wastafel dapur Anda.\n- Putar ulir tabung perangkap berbentuk botol (bottle trap) di bawah pipa wastafel berlawanan arah jarum jam.\n- Bersihkan endapan lemak putih berbau busuk dan sisa tulang kecil yang tertahan di dasar mangkuk perangkap.\n- Pasang kembali dengan memastikan karet seal (O-ring) terpasang rapat agar tidak terjadi kebocoran air di bawah kolong wastafel.",
       "## Jangan Pernah Gunakan Soda Api untuk Lemak Wastafel!",
-      "Peringatan: Bahaya Menggunakan Soda Api Pada Wastafel Dapur!\nMenuangkan soda api ke dalam wastafel dapur yang penuh lemak adalah kesalahan fatal. Lemak masakan yang bereaksi dengan soda api akan mengalami proses penyabunan (saponifikasi), mengubah lemak menjadi sabun keras padat sekeras batu kapur yang mustahil dihancurkan dengan air panas biasa. Akibatnya, satu-satunya cara adalah membobok seluruh lantai dapur untuk mengganti pipa baru!",
+      "Peringatan: Bahaya Menggunakan Soda Api Pada Wastafel Dapur!\nMenuangkan soda api ke dalam wastafel dapur yang penuh lemak adalah kesalahan fatal. Lemak masakan yang bereaksi dengan soda api akan mengalami proses penyabunan (saponifikasi), mengubah lemak menjadi sabun keras padat sekeras batu kapur yang mustahil dihancurkan dengan air panas biasa. Bila langkah mandiri di atas belum berhasil, gunakan layanan [jasa saluran mampet Bandung](/layanan/saluran-mampet-bandung) dengan mesin spiral mekanis agar lantai dapur tidak perlu dibobok.",
       "## Penanganan Spesialis Klinik Pipa dengan Mesin Spiral Grease-Cutter",
       "Jika sumbatan lemak sudah membatu di kedalaman 3 hingga 10 meter di bawah lantai dapur, teknisi Klinik Pipa melancarkannya menggunakan mesin spiral elektrik dengan mata pisau khusus pemotong lemak (grease cutter head):",
       "- Mata pisau berputar dengan kecepatan 400 RPM, mengikis tumpukan kerak lemak dari dinding pipa PVC hingga bersih melingkar.\n- Lemak yang terpotong dihancurkan menjadi serpihan halus yang langsung hanyut terbawa gelontoran air menuju selokan got luar.\n- Saluran dapur Anda kembali lancar 100% tanpa risiko pipa bocor atau rusak.",

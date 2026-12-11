@@ -24,8 +24,8 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.domain),
   title: {
-    default: `${siteConfig.name} - Jasa Deteksi Pipa Bocor & Saluran Mampet Bandung 24 Jam`,
-    template: `%s | ${siteConfig.name}`,
+    default: "Klinik Pipa Bandung Saluran Mampet Deteksi Pipa Bocor",
+    template: `%s ${siteConfig.name}`,
   },
   description: siteConfig.description,
   category: "Plumbing Service",
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
   },
   manifest: "/site.webmanifest",
   openGraph: {
-    title: `${siteConfig.name} - ${siteConfig.tagline}`,
+    title: "Klinik Pipa Bandung Saluran Mampet Deteksi Pipa Bocor",
     description: siteConfig.description,
     url: siteConfig.domain,
     siteName: siteConfig.name,
@@ -92,13 +92,13 @@ export const metadata: Metadata = {
         url: `${siteConfig.domain}/logo%20landscape.png`,
         width: 1200,
         height: 630,
-        alt: `${siteConfig.name} - ${siteConfig.tagline}`,
+        alt: "Klinik Pipa - Jasa Saluran Mampet Bandung & Deteksi Pipa Bocor",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: siteConfig.name,
+    title: "Klinik Pipa Bandung Saluran Mampet Deteksi Pipa Bocor",
     description: siteConfig.description,
     images: [`${siteConfig.domain}/logo%20landscape.png`],
   },

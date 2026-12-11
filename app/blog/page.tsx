@@ -8,10 +8,10 @@ import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Blog & Tips Pipa Bocor Saluran Mampet Bandung",
+    absolute: "Blog Panduan Perawatan Pipa Bandung Klinik Pipa",
   },
   description:
-    "Tips & solusi pipa bocor, cuci detox & saluran mampet 24 jam Bandung. Panduan praktis teknisi bergaransi. Hubungi ☎️ 0898-9890-071.",
+    "Blog Panduan Perawatan Pipa Bandung berisi tips mengatasi saluran mampet ciri pipa bocor dan cuci pipa air bersih hubungi ☎️ 0898 9890 071",
   alternates: {
     canonical: `${siteConfig.domain}/blog`,
   },
