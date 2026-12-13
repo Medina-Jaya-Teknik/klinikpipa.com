@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: BlogSlugProps): Promise<Metad
       : `${siteConfig.domain}${post.image}`
     : `${siteConfig.domain}/logo%20landscape.png`;
 
-  const pageTitle = post.metaTitle || `${post.title} Klinik Pipa Bandung`;
+  const pageTitle = post.metaTitle || `${post.title} | ${siteConfig.name}`;
   const pageDesc = post.metaDescription || post.excerpt;
 
   return {
@@ -72,6 +72,8 @@ export async function generateMetadata({ params }: BlogSlugProps): Promise<Metad
       title: pageTitle,
       description: pageDesc,
       url: `${siteConfig.domain}/blog/${post.slug}`,
+      siteName: siteConfig.name,
+      locale: "id_ID",
       type: "article",
       publishedTime: post.date,
       modifiedTime: post.updatedDate || post.date,

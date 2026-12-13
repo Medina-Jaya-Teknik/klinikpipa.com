@@ -32,22 +32,24 @@ export default function Footer() {
               />
             </Link>
 
-            <p className="text-xs text-slate-400 leading-relaxed pr-4 font-medium">
-              Klinik Pipa menyediakan jasa saluran mampet Bandung, deteksi pipa bocor, dan cuci detox pipa air bersih 24 jam tanpa bongkar sembarangan.
-            </p>
+            <div data-nosnippet="" className="space-y-4">
+              <p className="text-xs text-slate-400 leading-relaxed pr-4 font-medium">
+                Klinik Pipa menyediakan jasa saluran mampet Bandung, deteksi pipa bocor, dan cuci detox pipa air bersih 24 jam tanpa bongkar keramik.
+              </p>
 
-            <div className="space-y-2 text-xs text-slate-300 pt-2 font-medium">
-              <div className="flex items-start gap-2.5">
-                <FaMapMarkerAlt className="text-emerald-400 mt-0.5 flex-shrink-0" />
-                <span>{siteConfig.address.street}, {siteConfig.address.city}</span>
-              </div>
-              <div className="flex items-center gap-2.5">
-                <FaPhoneAlt className="text-sky-400 flex-shrink-0" />
-                <span>Hotline: {siteConfig.phone}</span>
-              </div>
-              <div className="flex items-center gap-2.5">
-                <FaWhatsapp className="text-emerald-400 flex-shrink-0" />
-                <span>WhatsApp 24 Jam: +{siteConfig.whatsappNumber}</span>
+              <div className="space-y-2 text-xs text-slate-300 pt-2 font-medium">
+                <div className="flex items-start gap-2.5">
+                  <FaMapMarkerAlt className="text-emerald-400 mt-0.5 flex-shrink-0" />
+                  <span>{siteConfig.address.street}, {siteConfig.address.city}</span>
+                </div>
+                <div className="flex items-center gap-2.5">
+                  <FaPhoneAlt className="text-sky-400 flex-shrink-0" />
+                  <span>Hotline: {siteConfig.phone}</span>
+                </div>
+                <div className="flex items-center gap-2.5">
+                  <FaWhatsapp className="text-emerald-400 flex-shrink-0" />
+                  <span>WhatsApp 24 Jam: +{siteConfig.whatsappNumber}</span>
+                </div>
               </div>
             </div>
           </div>

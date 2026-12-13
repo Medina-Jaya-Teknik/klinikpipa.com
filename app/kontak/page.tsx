@@ -6,12 +6,36 @@ import MapSection from "@/components/MapSection";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Kontak Alamat Klinik Pipa Bandung",
+    absolute: "Kontak & Alamat Pos Teknisi Bandung | Klinik Pipa",
   },
   description:
-    "Kontak Alamat Klinik Pipa Bandung layanan siaga 24 jam untuk saluran mampet deteksi pipa bocor dan cuci detox pipa air hubungi ☎️ 0898 9890 071",
+    "Hubungi Klinik Pipa Bandung 24 jam di 0898-9890-071 atau kunjungi pos kami di Sukajadi, Bandung untuk layanan saluran mampet, deteksi bocor, dan cuci pipa.",
   alternates: {
     canonical: `${siteConfig.domain}/kontak`,
+  },
+  openGraph: {
+    title: "Kontak & Alamat Pos Teknisi Bandung | Klinik Pipa",
+    description:
+      "Hubungi Klinik Pipa Bandung 24 jam di 0898-9890-071 atau kunjungi pos kami di Sukajadi, Bandung untuk layanan saluran mampet, deteksi bocor, dan cuci pipa.",
+    url: `${siteConfig.domain}/kontak`,
+    siteName: siteConfig.name,
+    locale: "id_ID",
+    type: "website",
+    images: [
+      {
+        url: `${siteConfig.domain}/logo%20landscape.png`,
+        width: 1200,
+        height: 630,
+        alt: "Kontak & Alamat Klinik Pipa Bandung",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Kontak & Alamat Pos Teknisi Bandung | Klinik Pipa",
+    description:
+      "Hubungi Klinik Pipa Bandung 24 jam di 0898-9890-071 atau kunjungi pos kami di Sukajadi, Bandung untuk layanan saluran mampet, deteksi bocor, dan cuci pipa.",
+    images: [`${siteConfig.domain}/logo%20landscape.png`],
   },
 };
 

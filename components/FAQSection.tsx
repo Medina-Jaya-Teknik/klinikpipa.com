@@ -6,7 +6,17 @@ import { FaChevronDown, FaQuestionCircle } from "react-icons/fa";
 import { defaultFaqs, type FAQItem } from "@/lib/faq-data";
 export type { FAQItem };
 
-export default function FAQSection({ faqs = defaultFaqs }: { faqs?: FAQItem[] }) {
+interface FAQSectionProps {
+  faqs?: FAQItem[];
+  heading?: string;
+  subtitle?: string;
+}
+
+export default function FAQSection({
+  faqs = defaultFaqs,
+  heading = "Pertanyaan Seputar Saluran Mampet, Pipa Bocor & Detox Pipa",
+  subtitle = "Jawaban seputar jasa saluran mampet Bandung, deteksi pipa bocor sensor akustik, cuci detox pipa, dan garansi pengerjaan.",
+}: FAQSectionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   const toggleAccordion = (idx: number) => {
@@ -23,10 +33,10 @@ export default function FAQSection({ faqs = defaultFaqs }: { faqs?: FAQItem[] })
             Pertanyaan Populer (FAQ)
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            Pertanyaan Seputar Saluran Mampet, Pipa Bocor & Detox Pipa
+            {heading}
           </h2>
           <p className="text-slate-600 text-sm sm:text-base">
-            Jawaban seputar jasa saluran mampet Bandung, deteksi pipa bocor sensor akustik, cuci detox pipa, dan garansi pengerjaan.
+            {subtitle}
           </p>
         </div>
 

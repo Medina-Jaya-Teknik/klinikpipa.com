@@ -2,7 +2,17 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { siteConfig } from "@/config/site";
 import { generateAreaPageGraphSchema } from "@/lib/schema";
-import { FaMapMarkerAlt, FaWhatsapp, FaPhoneAlt, FaSearchLocation, FaBroom, FaTools } from "react-icons/fa";
+import {
+  FaMapMarkerAlt,
+  FaWhatsapp,
+  FaPhoneAlt,
+  FaSearchLocation,
+  FaBroom,
+  FaTools,
+  FaCheckCircle,
+  FaClock,
+  FaChevronRight,
+} from "react-icons/fa";
 import Link from "next/link";
 import FAQSection from "@/components/FAQSection";
 import CTASection from "@/components/CTASection";
@@ -29,40 +39,48 @@ export async function generateMetadata({ params }: AreaPageProps): Promise<Metad
     };
   }
 
-  const areaNameClean = areaData.name.replace(/\s*\/\s*/g, " dan ");
-
-  const areaTitle = areaData.slug === "bandung"
-    ? "Area Layanan Saluran Mampet Kota Bandung Klinik Pipa"
-    : `Jasa Saluran Mampet ${areaNameClean} Bandung Klinik Pipa`;
-
-  const areaDesc =
-    areaData.slug === "bandung"
-      ? "Area Layanan Saluran Mampet Kota Bandung deteksi pipa bocor dan cuci detox pipa air bersih 24 jam di seluruh kecamatan hubungi ☎️ 0898 9890 071"
-      : `Jasa Saluran Mampet ${areaNameClean} Bandung tanpa bongkar keramik deteksi pipa bocor dan cuci pipa 24 jam tiba cepat hubungi ☎️ 0898 9890 071`;
+  const pageUrl = `${siteConfig.domain}/kota/${areaData.slug}`;
+  const ogImageUrl = `${siteConfig.domain}/images/layanan-saluran-mampet.webp`;
+  const lowerName = areaData.displayName.toLowerCase();
 
   return {
     title: {
-      absolute: areaTitle,
+      absolute: areaData.metaTitle,
     },
-    description: areaDesc,
+    description: areaData.metaDescription,
     keywords: [
-      `jasa saluran mampet ${areaData.name.toLowerCase()}`,
-      `deteksi pipa bocor ${areaData.name.toLowerCase()}`,
-      `pelancar wc mampet ${areaData.name.toLowerCase()}`,
-      `detox pipa ${areaData.name.toLowerCase()}`,
-      `cuci pipa air bersih ${areaData.name.toLowerCase()}`,
-      `tukang pipa bocor ${areaData.name.toLowerCase()}`,
-      `biaya deteksi pipa bocor ${areaData.name.toLowerCase()}`,
-      `saluran wastafel mampet ${areaData.name.toLowerCase()}`,
+      `jasa saluran mampet ${lowerName}`,
+      `deteksi pipa bocor ${lowerName}`,
+      `pelancar wc mampet ${lowerName}`,
+      `cuci detox pipa ${lowerName}`,
+      `saluran wastafel mampet ${lowerName}`,
+      `tukang pipa ${lowerName}`,
+      ...areaData.subAreas.slice(0, 4).map((sub) => `saluran mampet ${sub.toLowerCase()}`),
     ],
     alternates: {
-      canonical: `${siteConfig.domain}/kota/${areaData.slug}`,
+      canonical: pageUrl,
     },
     openGraph: {
-      title: areaTitle,
-      description: areaDesc,
-      url: `${siteConfig.domain}/kota/${areaData.slug}`,
+      title: areaData.metaTitle,
+      description: areaData.metaDescription,
+      url: pageUrl,
+      siteName: siteConfig.name,
+      locale: "id_ID",
       type: "website",
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 675,
+          alt: `Jasa Saluran Mampet ${areaData.displayName} - ${siteConfig.name}`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: areaData.metaTitle,
+      description: areaData.metaDescription,
+      images: [ogImageUrl],
     },
   };
 }
@@ -75,27 +93,52 @@ export default async function AreaPage({ params }: AreaPageProps) {
     notFound();
   }
 
+  const isBandungHub = areaData.slug === "bandung";
+  const locationBadge = isBandungHub
+    ? `Cakupan Wilayah: ${areaData.displayName}, ${areaData.region}`
+    : `Area Layanan: ${areaData.displayName}, ${areaData.region}`;
+
   const areaFaqs = [
     {
-      question: `Apakah Klinik Pipa melayani jasa saluran mampet di area ${areaData.name} tanpa bongkar keramik?`,
-      answer: `Ya. Teknisi kami menangani WC mampet, wastafel dapur penuh lemak, floor drain kamar mandi, dan got tersumbat di wilayah ${areaData.name} memakai mesin kawat spiral fleksibel tanpa membongkar keramik lantai.`,
+      question: `Apakah Klinik Pipa melayani jasa saluran mampet di ${areaData.displayName} tanpa bongkar keramik?`,
+      answer: `Ya. Teknisi kami melancarkan WC mampet, wastafel dapur penuh lemak, floor drain kamar mandi, dan saluran got di ${areaData.displayName} menggunakan mesin kabel spiral fleksibel tanpa membongkar lantai keramik.`,
     },
     {
-      question: `Berapa lama estimasi teknisi tiba di area ${areaData.name}?`,
-      answer: `Untuk wilayah ${areaData.name} dan sekitarnya, pos teknisi terdekat kami dapat tiba di lokasi Anda dalam waktu 20 hingga 40 menit setelah pemesanan dikonfirmasi.`,
+      question: `Berapa lama estimasi teknisi tiba di wilayah ${areaData.displayName}?`,
+      answer: `Untuk panggilan di sekitar ${areaData.displayName} (${areaData.landmark}), estimasi teknisi tiba di lokasi adalah ${areaData.arrivalTime} setelah jadwal dikonfirmasi via WhatsApp.`,
     },
     {
-      question: `Apakah pengerjaan deteksi pipa bocor di ${areaData.name} bergaransi akurat?`,
-      answer: `Ya. Pemindaian titik bocor menggunakan sensor akustik dan thermal camera terjamin presisi hingga 99% tanpa membongkar ruangan secara sembarangan.`,
+      question: `Berapa tarif jasa saluran mampet dan deteksi pipa bocor di ${areaData.displayName}?`,
+      answer: `Tarif pelancaran wastafel atau floor drain mampet mulai Rp150.000, kloset WC mulai Rp180.000, cuci detox pipa air bersih mulai Rp450.000, dan deteksi pipa bocor sensor akustik mulai Rp650.000. Estimasi biaya disampaikan di awal sebelum pengerjaan dimulai.`,
     },
     {
-      question: `Bagaimana metode detox pipa air bersih untuk rumah di ${areaData.name}?`,
-      answer: `Kami menggunakan dorongan tekanan Hydro Flushing tanpa kimia untuk menguras habis kerak kotoran, lumpur, dan cacing di sepanjang jalur pipa keran Anda.`,
+      question: `Apakah pengerjaan deteksi pipa bocor dan cuci pipa di ${areaData.displayName} aman untuk instalasi rumah?`,
+      answer: `Ya. Pelacakan kebocoran memakai sensor akustik dan kamera thermal tanpa pembobokan acak, sedangkan cuci detox pipa menggunakan dorongan air dan udara bertekanan (hydro flushing) tanpa bahan kimia keras sehingga aman bagi pipa PVC.`,
     },
   ];
 
-  const graphSchema = generateAreaPageGraphSchema(areaData.name, areaData.slug, areaFaqs);
-  const waUrl = `https://wa.me/${siteConfig.whatsappNumber}?text=Halo%20Klinik%20Pipa,%20saya%20butuh%20solusi%20pipa%20bocor,%20pipa%20kotor,%20atau%20pipa%20mampet%20di%20area%20${encodeURIComponent(areaData.name)}.`;
+  const graphSchema = generateAreaPageGraphSchema(
+    {
+      displayName: areaData.displayName,
+      slug: areaData.slug,
+      region: areaData.region,
+      description: areaData.description,
+      subAreas: areaData.subAreas,
+    },
+    areaFaqs
+  );
+
+  const waUrl = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(
+    `Halo Klinik Pipa, saya butuh layanan saluran mampet, deteksi pipa bocor, atau cuci pipa di area ${areaData.displayName}.`
+  )}`;
+
+  const tariffRows = [
+    { item: "Pelancaran Wastafel Dapur / Floor Drain", price: "Mulai Rp150.000", method: "Mesin Spiral Fleksibel" },
+    { item: "Pelancaran Kloset WC Duduk / Jongkok", price: "Mulai Rp180.000", method: "Auger Kloset & Spiral" },
+    { item: "Pelancaran Pipa Got / Talang Utama", price: "Mulai Rp200.000", method: "Mesin Spiral Torsi Tinggi" },
+    { item: "Cuci Detox Pipa Air Bersih (Hydro Flushing)", price: "Mulai Rp450.000", method: "Tekanan Air Tanpa Kimia" },
+    { item: "Deteksi Titik Pipa Bocor Tersembunyi", price: "Mulai Rp650.000", method: "Sensor Akustik & Thermal" },
+  ];
 
   return (
     <>
@@ -105,22 +148,62 @@ export default async function AreaPage({ params }: AreaPageProps) {
       />
 
       {/* Hero Header Area */}
-      <section className="pt-32 pb-16 bg-gradient-hero-bright text-slate-900 border-b border-slate-200">
+      <section className="pt-28 sm:pt-32 pb-16 bg-gradient-hero-bright text-slate-900 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-center lg:text-left">
+          {/* Visible Breadcrumb (Matches BreadcrumbList JSON-LD) */}
+          <nav
+            aria-label="Breadcrumb"
+            className="flex flex-wrap items-center justify-center lg:justify-start gap-2 text-xs font-semibold text-slate-600"
+          >
+            <Link href="/" className="hover:text-sky-700 transition-colors">
+              Beranda
+            </Link>
+            <FaChevronRight className="text-[10px] text-slate-400" />
+            <Link href="/#area" className="hover:text-sky-700 transition-colors">
+              Area Layanan
+            </Link>
+            <FaChevronRight className="text-[10px] text-slate-400" />
+            <span className="text-slate-900 font-bold" aria-current="page">
+              {areaData.displayName}
+            </span>
+          </nav>
 
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-100 border border-sky-300 text-sky-900 text-xs font-bold">
             <FaMapMarkerAlt />
-            <span>Pos Layanan Prioritas: {areaData.name}, Bandung</span>
+            <span>{locationBadge}</span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-slate-900">
-            Jasa Saluran Mampet, Pipa Bocor & Detox Pipa di{" "}
-            <span className="text-gradient-vibrant">{areaData.name}</span>
+            {isBandungHub ? (
+              <>
+                Cakupan Layanan Saluran Mampet{" "}
+                <span className="text-gradient-vibrant">{areaData.displayName}</span> 24 Jam
+              </>
+            ) : (
+              <>
+                Jasa Saluran Mampet{" "}
+                <span className="text-gradient-vibrant">{areaData.displayName}</span> Tanpa Bongkar
+              </>
+            )}
           </h1>
 
-          <p className="text-slate-700 text-base sm:text-lg max-w-3xl leading-relaxed font-medium">
-            {areaData.description || `Layanan jasa saluran mampet, deteksi pipa bocor tersembunyi, dan cuci detox pipa air bersih di wilayah ${areaData.name}.`} Pengerjaan dengan mesin spiral, sensor akustik, dan hydro flushing tanpa bobok sembarangan.
+          <p className="text-slate-700 text-base sm:text-lg max-w-3xl mx-auto lg:mx-0 leading-relaxed font-medium">
+            {areaData.description} Teknisi kami siaga 24 jam dengan estimasi tiba{" "}
+            <strong className="text-slate-900">{areaData.arrivalTime}</strong>, membawa mesin spiral fleksibel, sensor akustik, dan alat hydro flushing.
           </p>
+
+          {/* Operational Facts */}
+          <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1">
+            <span className="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-slate-800 text-xs font-bold shadow-xs inline-flex items-center gap-2">
+              <FaCheckCircle className="text-emerald-600" /> Tanpa Bongkar Keramik
+            </span>
+            <span className="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-slate-800 text-xs font-bold shadow-xs inline-flex items-center gap-2">
+              <FaClock className="text-sky-600" /> Estimasi Tiba {areaData.arrivalTime}
+            </span>
+            <span className="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-slate-800 text-xs font-bold shadow-xs inline-flex items-center gap-2">
+              <FaTools className="text-amber-600" /> Mulai Rp150.000
+            </span>
+          </div>
 
           {/* Action buttons */}
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
@@ -131,7 +214,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
               className="w-full sm:w-auto flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-base shadow-xl shadow-emerald-600/30 pulse-button"
             >
               <FaWhatsapp className="text-2xl" />
-              <span>Pesan Teknisi Area {areaData.name}</span>
+              <span>Pesan Teknisi Area {areaData.displayName}</span>
             </a>
 
             <a
@@ -142,122 +225,247 @@ export default async function AreaPage({ params }: AreaPageProps) {
               <span>Hotline: {siteConfig.phone}</span>
             </a>
           </div>
-
         </div>
       </section>
 
-      {/* Special Area Content */}
+      {/* Main Area Services & Local Coverage */}
       <section className="py-16 bg-white text-slate-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="p-6 rounded-3xl bg-slate-50 border border-slate-200 space-y-3">
-              <div className="w-12 h-12 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center">
-                <FaTools className="text-2xl" />
-              </div>
-              <h3 className="text-lg font-bold text-slate-900">Jasa Saluran Mampet</h3>
-              <p className="text-xs text-slate-600 leading-relaxed font-medium">
-                Pelancaran WC, wastafel dapur, floor drain kamar mandi, dan got tersumbat di wilayah {areaData.name} memakai mesin spiral tanpa bongkar keramik.
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+          {/* Services Available in Area */}
+          <div className="space-y-6">
+            <div className="max-w-3xl space-y-2">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
+                Layanan Pipa yang Tersedia di {areaData.displayName}
+              </h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Satu armada teknisi kami membawa peralatan lengkap untuk menangani saluran pembuangan mampet, pelacakan pipa bocor, hingga pengurasan kerak pipa air bersih.
               </p>
             </div>
 
-            <div className="p-6 rounded-3xl bg-slate-50 border border-slate-200 space-y-3">
-              <div className="w-12 h-12 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center">
-                <FaSearchLocation className="text-2xl" />
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div className="p-6 rounded-3xl bg-slate-50 border border-slate-200 space-y-3 flex flex-col justify-between">
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between">
+                    <div className="w-12 h-12 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center">
+                      <FaTools className="text-2xl" />
+                    </div>
+                    <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">
+                      Mulai Rp150.000
+                    </span>
+                  </div>
+                  <h3 className="text-lg font-bold text-slate-900">
+                    Saluran Mampet {areaData.displayName}
+                  </h3>
+                  <p className="text-xs text-slate-600 leading-relaxed font-medium">
+                    Pelancaran WC duduk/jongkok, wastafel dapur penuh lemak, floor drain kamar mandi, dan got tersumbat di {areaData.displayName} memakai mesin kawat spiral tanpa membongkar keramik.
+                  </p>
+                </div>
+                <Link
+                  href="/layanan/saluran-mampet-bandung"
+                  className="pt-2 text-xs font-bold text-sky-700 hover:text-sky-900 inline-flex items-center gap-1"
+                >
+                  <span>Detail metode saluran mampet</span>
+                  <FaChevronRight className="text-[10px]" />
+                </Link>
               </div>
-              <h3 className="text-lg font-bold text-slate-900">Deteksi Bocor Akurat</h3>
-              <p className="text-xs text-slate-600 leading-relaxed font-medium">
-                Melacak posisi pasti kebocoran pipa air PDAM/pompa tersembunyi di tembok atau lantai wilayah {areaData.name}.
-              </p>
-            </div>
 
-            <div className="p-6 rounded-3xl bg-slate-50 border border-slate-200 space-y-3">
-              <div className="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center">
-                <FaBroom className="text-2xl" />
+              <div className="p-6 rounded-3xl bg-slate-50 border border-slate-200 space-y-3 flex flex-col justify-between">
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between">
+                    <div className="w-12 h-12 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center">
+                      <FaSearchLocation className="text-2xl" />
+                    </div>
+                    <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200">
+                      Mulai Rp650.000
+                    </span>
+                  </div>
+                  <h3 className="text-lg font-bold text-slate-900">
+                    Deteksi Pipa Bocor {areaData.displayName}
+                  </h3>
+                  <p className="text-xs text-slate-600 leading-relaxed font-medium">
+                    Pelacakan posisi pasti kebocoran pipa air PDAM atau pompa pendorong di balik tembok dan bawah lantai wilayah {areaData.displayName} memakai sensor akustik geofon dan kamera thermal.
+                  </p>
+                </div>
+                <Link
+                  href="/layanan/deteksi-pipa-bocor-bandung"
+                  className="pt-2 text-xs font-bold text-sky-700 hover:text-sky-900 inline-flex items-center gap-1"
+                >
+                  <span>Detail metode deteksi bocor</span>
+                  <FaChevronRight className="text-[10px]" />
+                </Link>
               </div>
-              <h3 className="text-lg font-bold text-slate-900">Hydro Detox Pipa</h3>
-              <p className="text-xs text-slate-600 leading-relaxed font-medium">
-                Menguras kotoran cacing, kerak hitam, dan lumut air keran tanpa bahan kimia berbahaya di {areaData.name}.
-              </p>
+
+              <div className="p-6 rounded-3xl bg-slate-50 border border-slate-200 space-y-3 flex flex-col justify-between">
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between">
+                    <div className="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                      <FaBroom className="text-2xl" />
+                    </div>
+                    <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">
+                      Mulai Rp450.000
+                    </span>
+                  </div>
+                  <h3 className="text-lg font-bold text-slate-900">
+                    Cuci Detox Pipa {areaData.displayName}
+                  </h3>
+                  <p className="text-xs text-slate-600 leading-relaxed font-medium">
+                    Menguras kerak kapur, endapan lumpur, lumut, dan cacing di jalur pipa air bersih rumah wilayah {areaData.displayName} memakai hydro pressure flushing tanpa bahan kimia keras.
+                  </p>
+                </div>
+                <Link
+                  href="/layanan"
+                  className="pt-2 text-xs font-bold text-sky-700 hover:text-sky-900 inline-flex items-center gap-1"
+                >
+                  <span>Lihat semua layanan pipa</span>
+                  <FaChevronRight className="text-[10px]" />
+                </Link>
+              </div>
             </div>
           </div>
 
-          {/* Landmark Coverage Callout */}
-          {areaData.landmark && (
-            <div className="p-5 rounded-2xl bg-sky-50 border border-sky-200 flex items-start gap-3 text-xs text-sky-950 font-medium">
-              <FaMapMarkerAlt className="text-sky-600 text-base mt-0.5 flex-shrink-0" />
-              <div>
-                <strong className="block text-sky-900 font-bold mb-1">
-                  Jangkauan Titik Layanan Sekitar {areaData.name}:
-                </strong>
-                Melayani perumahan, indekos, kafe, ruko, restoran, dan kantor di sekitar area {areaData.landmark} dan sekitarnya. Armada teknisi kami siap diberangkatkan 24 jam nonstop dengan respon cepat 20–40 menit!
+          {/* Local Context & Sub-Area Coverage */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="lg:col-span-7 p-6 sm:p-8 rounded-3xl bg-sky-50/70 border border-sky-200 space-y-5">
+              <div className="space-y-2">
+                <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
+                  Jangkauan Kawasan & Karakter Penanganan di {areaData.displayName}
+                </h2>
+                <p className="text-sm text-slate-700 leading-relaxed">
+                  {areaData.localNotes}
+                </p>
+              </div>
+
+              <div className="space-y-2.5">
+                <h3 className="text-xs font-bold uppercase tracking-wider text-sky-900">
+                  Titik & Kawasan Prioritas yang Dilayani:
+                </h3>
+                <div className="flex flex-wrap gap-2">
+                  {areaData.subAreas.map((sub) => (
+                    <span
+                      key={sub}
+                      className="px-3 py-1.5 rounded-xl bg-white border border-sky-200 text-xs font-semibold text-slate-800"
+                    >
+                      {sub}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <p className="text-xs text-sky-950 font-medium pt-1">
+                <strong>Patokan sekitar:</strong> {areaData.landmark}. Estimasi kedatangan teknisi{" "}
+                <strong>{areaData.arrivalTime}</strong> sesuai kondisi lalu lintas.
+              </p>
+            </div>
+
+            {/* Transparent Price Table */}
+            <div className="lg:col-span-5 p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-200 space-y-4">
+              <div className="space-y-1">
+                <h2 className="text-xl font-extrabold text-slate-900">
+                  Estimasi Biaya di {areaData.displayName}
+                </h2>
+                <p className="text-xs text-slate-600">
+                  Tarif transparan disampaikan sebelum teknisi bekerja di lokasi.
+                </p>
+              </div>
+
+              <div className="divide-y divide-slate-200 border-t border-slate-200">
+                {tariffRows.map((row) => (
+                  <div key={row.item} className="py-3 flex items-start justify-between gap-3">
+                    <div>
+                      <h3 className="text-xs font-bold text-slate-900">{row.item}</h3>
+                      <p className="text-[11px] text-slate-500">{row.method}</p>
+                    </div>
+                    <span className="text-xs font-extrabold text-emerald-700 whitespace-nowrap">
+                      {row.price}
+                    </span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="pt-2">
+                <Link
+                  href="/blog/biaya-jasa-saluran-mampet-bandung"
+                  className="text-xs font-bold text-sky-700 hover:text-sky-900 inline-flex items-center gap-1"
+                >
+                  <span>Baca rincian lengkap biaya saluran mampet</span>
+                  <FaChevronRight className="text-[10px]" />
+                </Link>
               </div>
             </div>
-          )}
+          </div>
 
-          {/* Quick Services Link Cards */}
-          <div className="p-6 rounded-3xl bg-slate-900 text-white space-y-4">
-            <h3 className="text-sm font-bold text-emerald-400 uppercase tracking-wider">
-              Layanan Spesialis Tersedia di Area {areaData.name}:
-            </h3>
+          {/* Pillar Services Internal Links */}
+          <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 text-white space-y-4">
+            <h2 className="text-base sm:text-lg font-bold text-emerald-400">
+              Panduan & Halaman Layanan Utama Klinik Pipa
+            </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
               <Link
                 href="/layanan/saluran-mampet-bandung"
-                className="p-3.5 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition-all block"
+                className="p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition-all block space-y-1"
               >
-                <strong className="block text-white font-bold">Jasa Saluran Mampet Bandung</strong>
-                <span className="text-slate-400">Pelancaran WC, wastafel & got tanpa bongkar.</span>
+                <strong className="block text-white font-bold">Pelancaran Saluran Mampet</strong>
+                <span className="text-slate-300">Detail alat mesin spiral untuk WC, wastafel, dan got.</span>
               </Link>
               <Link
                 href="/layanan/deteksi-pipa-bocor-bandung"
-                className="p-3.5 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition-all block"
+                className="p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition-all block space-y-1"
               >
-                <strong className="block text-white font-bold">Deteksi Pipa Bocor</strong>
-                <span className="text-slate-400">Sensor akustik & thermal tanpa bobok acak.</span>
+                <strong className="block text-white font-bold">Deteksi Pipa Bocor Akustik</strong>
+                <span className="text-slate-300">Pelacakan titik bocor geofon dan kamera thermal.</span>
               </Link>
               <Link
                 href="/layanan"
-                className="p-3.5 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition-all block"
+                className="p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition-all block space-y-1"
               >
-                <strong className="block text-white font-bold">Cuci Detox Pipa</strong>
-                <span className="text-slate-400">Kuras kerak, lumpur & cacing air keran.</span>
+                <strong className="block text-white font-bold">Cuci Detox & Kamera Pipa</strong>
+                <span className="text-slate-300">Hydro flushing pipa air bersih dan endoskop HD.</span>
               </Link>
               <Link
-                href="/layanan"
-                className="p-3.5 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition-all block"
+                href="/kontak"
+                className="p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition-all block space-y-1"
               >
-                <strong className="block text-white font-bold">Kamera Endoskop HD</strong>
-                <span className="text-slate-400">Inspeksi visual riil dalam saluran pipa.</span>
+                <strong className="block text-white font-bold">Kontak & Lokasi Pos Teknisi</strong>
+                <span className="text-slate-300">Hotline 24 jam dan peta jangkauan Bandung Raya.</span>
               </Link>
             </div>
           </div>
 
           {/* Area Navigation Links */}
-          <div className="pt-8 border-t border-slate-200">
-            <h3 className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-4">
-              Jelajahi Area Pelayanan Lain di Bandung:
-            </h3>
+          <div className="pt-8 border-t border-slate-200 space-y-4">
+            <h2 className="text-sm font-bold text-slate-700">
+              Area Pelayanan Lain di Bandung Raya & Cimahi:
+            </h2>
             <div className="flex flex-wrap gap-2">
               {siteConfig.areas.map((otherArea) => (
                 <Link
                   key={otherArea.slug}
                   href={`/kota/${otherArea.slug}`}
-                  className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold border transition-all ${otherArea.slug === areaData.slug
+                  className={`px-3.5 py-2 rounded-xl text-xs font-semibold border transition-all ${
+                    otherArea.slug === areaData.slug
                       ? "bg-emerald-600 text-white border-emerald-600 shadow-sm"
                       : "bg-slate-100 hover:bg-sky-100 text-slate-700 hover:text-sky-800 border-slate-200"
-                    }`}
+                  }`}
                 >
-                  {otherArea.name}
+                  {otherArea.displayName}
                 </Link>
               ))}
             </div>
           </div>
-
         </div>
       </section>
 
-      <FAQSection faqs={areaFaqs} />
-      <CTASection />
+      <FAQSection
+        faqs={areaFaqs}
+        heading={`Pertanyaan Umum Layanan Pipa di ${areaData.displayName}`}
+        subtitle={`Informasi estimasi waktu tiba, tarif, dan metode pengerjaan tanpa bongkar untuk wilayah ${areaData.displayName} (${areaData.region}).`}
+      />
+      <CTASection
+        badgeText={`Teknisi Siaga 24 Jam Area ${areaData.displayName}`}
+        heading={`Saluran Mampet atau Pipa Bocor di ${areaData.displayName}?`}
+        description={`Tim Klinik Pipa siap meluncur ke ${areaData.displayName} dan sekitarnya dengan estimasi tiba ${areaData.arrivalTime}. Pengerjaan rapi tanpa bongkar keramik dan bergaransi lancar.`}
+        waMessage={`Halo Klinik Pipa, saya butuh layanan saluran mampet atau deteksi pipa bocor di area ${areaData.displayName}.`}
+      />
     </>
   );
 }

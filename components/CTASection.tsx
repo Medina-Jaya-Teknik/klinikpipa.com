@@ -1,8 +1,20 @@
 import { siteConfig } from "@/config/site";
 import { FaWhatsapp, FaPhoneAlt, FaClock, FaCheckCircle } from "react-icons/fa";
 
-export default function CTASection() {
-  const waUrl = `https://wa.me/${siteConfig.whatsappNumber}?text=Halo%20Klinik%20Pipa,%20saya%20butuh%20solusi%20pipa%20bocor,%20pipa%20kotor,%20atau%20pipa%20mampet.`;
+interface CTASectionProps {
+  badgeText?: string;
+  heading?: string;
+  description?: string;
+  waMessage?: string;
+}
+
+export default function CTASection({
+  badgeText = "Respon Cepat 24 Jam Bandung",
+  heading = "Mengalami Masalah Pipa Bocor, Pipa Kotor, atau Pipa Mampet?",
+  description = "Jangan biarkan masalah pipa merusak bangunan atau mengganggu aktivitas rumah tangga. Teknisi Klinik Pipa siap meluncur ke lokasi Anda 24 jam dengan peralatan modern tanpa bongkar keramik.",
+  waMessage = "Halo Klinik Pipa, saya butuh solusi pipa bocor, pipa kotor, atau pipa mampet.",
+}: CTASectionProps) {
+  const waUrl = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(waMessage)}`;
 
   return (
     <section className="py-16 bg-slate-50 relative overflow-hidden">
@@ -18,15 +30,15 @@ export default function CTASection() {
             
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/20 border border-white/30 text-white text-xs font-extrabold backdrop-blur-md">
               <FaClock className="text-amber-300" />
-              <span>Respon Cepat 24 Jam Bandung</span>
+              <span>{badgeText}</span>
             </div>
 
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-white leading-tight drop-shadow-sm">
-              Mengalami Masalah Pipa Bocor, Pipa Kotor, atau Pipa Mampet?
+              {heading}
             </h2>
 
             <p className="text-emerald-50 text-base sm:text-lg leading-relaxed font-medium">
-              Jangan biarkan masalah pipa merusak bangunan atau mengganggu kesehatan keluarga. Teknisi Klinik Pipa siap meluncur ke lokasi Anda 24 jam dengan peralatan modern tanpa bongkar sembarangan!
+              {description}
             </p>
 
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-5 text-xs text-white font-bold">

@@ -7,12 +7,36 @@ import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Layanan Pipa Bandung Mampet Bocor dan Detox Klinik Pipa",
+    absolute: "Layanan Pipa Mampet, Bocor & Detox Bandung | Klinik Pipa",
   },
   description:
-    "Layanan Pipa Bandung untuk saluran mampet deteksi pipa bocor dan cuci detox pipa air bersih 24 jam tanpa bongkar keramik hubungi ☎️ 0898 9890 071",
+    "Layanan lengkap Klinik Pipa Bandung: pelancaran saluran mampet mulai Rp150rb, cuci detox pipa Rp450rb, dan deteksi pipa bocor Rp650rb. Siaga 24 jam.",
   alternates: {
     canonical: `${siteConfig.domain}/layanan`,
+  },
+  openGraph: {
+    title: "Layanan Pipa Mampet, Bocor & Detox Bandung | Klinik Pipa",
+    description:
+      "Layanan lengkap Klinik Pipa Bandung: pelancaran saluran mampet mulai Rp150rb, cuci detox pipa Rp450rb, dan deteksi pipa bocor Rp650rb. Siaga 24 jam.",
+    url: `${siteConfig.domain}/layanan`,
+    siteName: siteConfig.name,
+    locale: "id_ID",
+    type: "website",
+    images: [
+      {
+        url: `${siteConfig.domain}/images/hero-banner.webp`,
+        width: 1200,
+        height: 514,
+        alt: "Layanan Spesialis Klinik Pipa Bandung",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Layanan Pipa Mampet, Bocor & Detox Bandung | Klinik Pipa",
+    description:
+      "Layanan lengkap Klinik Pipa Bandung: pelancaran saluran mampet mulai Rp150rb, cuci detox pipa Rp450rb, dan deteksi pipa bocor Rp650rb. Siaga 24 jam.",
+    images: [`${siteConfig.domain}/images/hero-banner.webp`],
   },
 };
 

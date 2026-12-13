@@ -29,9 +29,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "ahli-mampet-terdekat-bandung",
     title: "Ahli Mampet Terdekat Bandung: WC, Wastafel & Got Lancar Tanpa Bongkar",
-    metaTitle: "Ahli Mampet Terdekat Bandung 24 Jam Klinik Pipa",
+    metaTitle: "Ahli Mampet Terdekat Bandung 24 Jam | Klinik Pipa",
     metaDescription:
-      "Ahli Mampet Terdekat Bandung 24 Jam untuk pelancaran WC wastafel floor drain dan got tanpa bongkar keramik di Klinik Pipa ☎️ 0898 9890 071",
+      "Butuh ahli mampet terdekat di Bandung? Kami tangani WC, wastafel dapur, floor drain, dan got tanpa bongkar keramik mulai Rp150rb. WA 0898-9890-071.",
     servicePrice: "150000",
     excerpt:
       "Cara memilih ahli mampet terdekat di Bandung yang datang cepat, memakai mesin spiral, dan tidak membongkar keramik untuk WC, wastafel, floor drain, maupun got.",
@@ -97,9 +97,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "tanda-pipa-air-bocor-tersembunyi-dinding",
     title: "Cara Mengetahui Kebocoran Pipa Air di Rumah: 7 Tanda & Tes Meteran",
-    metaTitle: "Cara Mengetahui Kebocoran Pipa Air di Rumah Klinik Pipa",
+    metaTitle: "Cara Mengetahui Kebocoran Pipa Air di Rumah | Klinik Pipa",
     metaDescription:
-      "Cara Mengetahui Kebocoran Pipa Air di Rumah lewat tes meteran PDAM dan pelacakan sensor akustik tanpa bobok di Klinik Pipa hubungi ☎️ 0898 9890 071",
+      "Panduan cek kebocoran pipa air di rumah lewat tes meteran PDAM dan ciri tembok rembes, plus solusi pelacakan sensor akustik tanpa bobok acak.",
     servicePrice: "650000",
     excerpt:
       "Kenali gejala kebocoran pipa air PDAM atau pompa tersembunyi di balik tembok beton dan bawah keramik lantai, cara uji meteran air mandiri, serta solusi pelacakan sensor akustik presisi.",
@@ -161,9 +161,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "apa-itu-detox-pipa-air-bersih-bandung",
     title: "Apa Itu Detox Pipa Air Bersih? Solusi Air Keran Kuning, Keruh & Berbau Besi",
-    metaTitle: "Apa Itu Detox Pipa Air Solusi Air Keran Kuning Keruh",
+    metaTitle: "Apa Itu Detox Pipa Air? Solusi Air Keruh | Klinik Pipa",
     metaDescription:
-      "Apa Itu Detox Pipa Air solusi air keran kuning keruh dan bau karat memakai metode hydro pressure flushing tanpa bahan kimia hubungi ☎️ 0898 9890 071",
+      "Air keran kuning, keruh, atau berbau karat? Pelajari cara kerja cuci detox pipa air bersih dengan metode hydro flushing tanpa bahan kimia berbahaya.",
     servicePrice: "450000",
     excerpt:
       "Pelajari metode pencucian pipa air minum & keran rumah menggunakan teknologi Hydro Pressure Flushing untuk menguras kerak hitam, endapan karat, dan cacing tanpa bahan kimia beracun.",
@@ -219,9 +219,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "keunggulan-mesin-spiral-rigid-pelancarkan-saluran",
     title: "Teknologi Kamera Endoskop & Mesin Spiral Rigid: Pelancar Saluran Mampet Tanpa Rusak Pipa",
-    metaTitle: "Mesin Spiral Rigid Endoskop Pelancar Saluran Mampet",
+    metaTitle: "Mesin Spiral & Endoskop Saluran Mampet | Klinik Pipa",
     metaDescription:
-      "Mesin Spiral Rigid Endoskop Pelancar Saluran Mampet tanpa membongkar keramik lantai dan aman untuk pipa PVC rumah di Bandung hubungi ☎️ 0898 9890 071",
+      "Mengenal keunggulan mesin kawat spiral fleksibel dan kamera endoskop HD untuk melancarkan pipa mampet secara aman tanpa membongkar lantai keramik.",
     servicePrice: "150000",
     excerpt:
       "Mengapa penggunaan soda api sangat berbahaya bagi pipa PVC rumah? Pelajari kombinasi inspeksi visual kamera endoskop HD dan mesin kabel spiral rigid bertenaga tinggi untuk melancarkan saluran mampet tanpa bongkar keramik.",
@@ -276,9 +276,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "jasa-detox-pipa-kotor-bandung",
     title: "Jasa Detox Pipa Kotor Bandung - Cuci Pipa Air Bersih Bebas Kerak & Cacing",
-    metaTitle: "Jasa Detox Pipa Kotor Bandung Bebas Kerak Klinik Pipa",
+    metaTitle: "Jasa Detox Pipa Kotor Bandung Tanpa Kimia | Klinik Pipa",
     metaDescription:
-      "Jasa Detox Pipa Kotor Bandung bebas kerak hitam karat dan cacing memakai cuci pipa air bersih alami tanpa kimia di Klinik Pipa ☎️ 0898 9890 071",
+      "Jasa cuci detox pipa air bersih di Bandung untuk menguras kerak hitam, karat, lumpur, dan cacing tanpa kimia. Mulai Rp450rb, air kembali jernih.",
     servicePrice: "450000",
     excerpt:
       "Layanan jasa cuci detox pipa air bersih kotor di Bandung menggunakan teknologi Hydro Pressure Flushing alami tanpa zat kimia. Menghilangkan kerak hitam, bau karat, dan cacing keran bergaransi.",
@@ -356,9 +356,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "jasa-deteksi-pipa-bocor-bandung",
     title: "Jasa Deteksi Pipa Bocor Bandung - Pelacakan Sensor Akustik & Thermal Tanpa Bobok",
-    metaTitle: "Panduan Deteksi Pipa Bocor Bandung Sensor Akustik",
+    metaTitle: "Panduan Deteksi Pipa Bocor Sensor Akustik | Klinik Pipa",
     metaDescription:
-      "Panduan Deteksi Pipa Bocor Bandung memakai sensor akustik geofon dan kamera thermal tanpa bobok dinding sembarangan siaga 24 jam ☎️ 0898 9890 071",
+      "Cara kerja deteksi pipa bocor di bawah lantai dan tembok memakai sensor akustik geofon serta kamera thermal agar pembongkaran tetap minimal.",
     servicePrice: "650000",
     excerpt:
       "Layanan jasa deteksi lokasi pipa air bocor tersembunyi di dalam tembok atau bawah lantai di Bandung menggunakan teknologi sensor geofon akustik & thermal imaging camera presisi tinggi bergaransi.",
@@ -435,9 +435,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "biaya-jasa-saluran-mampet-bandung",
     title: "Biaya Jasa Saluran Mampet Bandung 2026: Tarif Transparan Tanpa Bongkar Keramik",
-    metaTitle: "Biaya Jasa Saluran Mampet Bandung 2026 Klinik Pipa",
+    metaTitle: "Biaya Jasa Saluran Mampet Bandung 2026 | Klinik Pipa",
     metaDescription:
-      "Biaya Jasa Saluran Mampet Bandung 2026 tanpa bongkar keramik wastafel dan floor drain mulai Rp150rb WC Rp180rb got Rp200rb hubungi ☎️ 0898 9890 071",
+      "Rincian biaya jasa saluran mampet Bandung 2026 tanpa bongkar keramik: wastafel & floor drain mulai Rp150rb, WC Rp180rb, got Rp200rb. WA 0898-9890-071.",
     servicePrice: "150000",
     excerpt:
       "Rincian biaya jasa pelancaran saluran mampet di Bandung untuk wastafel dapur, kloset WC, floor drain kamar mandi, dan got tanpa bongkar keramik.",
@@ -513,9 +513,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "biaya-deteksi-pipa-bocor-bandung",
     title: "Biaya Deteksi Pipa Bocor Bandung 2026: Tarif Sensor Akustik & Perbaikan Presisi",
-    metaTitle: "Biaya Deteksi Pipa Bocor Bandung 2026 Klinik Pipa",
+    metaTitle: "Biaya Deteksi Pipa Bocor Bandung 2026 | Klinik Pipa",
     metaDescription:
-      "Biaya Deteksi Pipa Bocor Bandung 2026 memakai sensor akustik geofon dan kamera thermal mulai Rp650rb tanpa bobok acak hubungi ☎️ 0898 9890 071",
+      "Estimasi biaya jasa deteksi pipa bocor Bandung 2026 memakai sensor akustik geofon dan kamera thermal mulai Rp650rb tanpa bobok acak. WA 0898-9890-071.",
     servicePrice: "650000",
     excerpt:
       "Rincian lengkap biaya pelacakan titik pipa air bersih bocor di balik dinding dan bawah keramik lantai menggunakan teknologi sensor geofon akustik & kamera thermal di Bandung.",
@@ -565,9 +565,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "cara-mengatasi-saluran-kamar-mandi-mampet-floor-drain",
     title: "Cara Mengatasi Saluran Kamar Mandi & Floor Drain Mampet Tersumbat Rambut dan Sabun",
-    metaTitle: "Cara Mengatasi Saluran Kamar Mandi Mampet Klinik Pipa",
+    metaTitle: "Cara Mengatasi Saluran Kamar Mandi Mampet | Klinik Pipa",
     metaDescription:
-      "Cara Mengatasi Saluran Kamar Mandi Mampet dan floor drain tersumbat rambut serta sabun secara aman dengan bantuan teknisi 24 jam ☎️ 0898 9890 071",
+      "Langkah aman melancarkan floor drain kamar mandi yang tersumbat rambut dan sisa sabun tanpa merusak pipa PVC, plus kapan perlu memanggil teknisi.",
     servicePrice: "150000",
     excerpt:
       "Panduan praktis langkah demi langkah mengatasi saluran pembuangan air kamar mandi yang menggenang dan berbau akibat tumpukan rambut rontok, daki, dan sisa sabun mandi secara aman.",
@@ -626,9 +626,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "perbedaan-sedot-wc-vs-pelancar-pipa-mampet",
     title: "Perbedaan Sedot WC vs Jasa Pelancar Saluran WC Mampet: Mana yang Anda Butuhkan?",
-    metaTitle: "Perbedaan Sedot WC dan Pelancar Saluran Mampet",
+    metaTitle: "Perbedaan Sedot WC & Pelancar Pipa Mampet | Klinik Pipa",
     metaDescription:
-      "Perbedaan Sedot WC dan Pelancar Saluran Mampet untuk mengenali septic tank penuh atau pipa tersumbat agar hemat biaya di Bandung ☎️ 0898 9890 071",
+      "Jangan salah panggil jasa! Kenali beda gejala septic tank penuh dengan pipa WC tersumbat agar penanganan cepat tepat sasaran dan lebih hemat biaya.",
     servicePrice: "180000",
     excerpt:
       "Banyak orang salah memanggil jasa saat kloset WC tidak bisa disiram. Pahami perbedaan mendasar antara tangki septic tank penuh vs saluran pipa kloset tersumbat agar tidak buang-buang uang.",
@@ -679,9 +679,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "cara-mengatasi-wastafel-dapur-mampet-lemak",
     title: "Cara Melancarkan Wastafel Dapur Tersumbat Lemak Beku Membandel Tanpa Merusak Pipa",
-    metaTitle: "Cara Melancarkan Wastafel Dapur Mampet Lemak Klinik Pipa",
+    metaTitle: "Cara Mengatasi Wastafel Dapur Mampet Lemak | Klinik Pipa",
     metaDescription:
-      "Cara Melancarkan Wastafel Dapur Mampet Lemak beku tanpa soda api agar pipa PVC tetap aman layanan mesin spiral 24 jam Bandung ☎️ 0898 9890 071",
+      "Panduan aman melancarkan wastafel dapur yang tersumbat minyak beku dan lemak masakan tanpa soda api agar pipa PVC tetap utuh dan tidak bocor.",
     servicePrice: "150000",
     excerpt:
       "Trik jitu melancarkan wastafel cuci piring (kitchen sink) yang mampet total akibat kerak lemak minyak beku. Cara mencairkan lemak tanpa soda api dan perawatan pipa dapur jangka panjang.",

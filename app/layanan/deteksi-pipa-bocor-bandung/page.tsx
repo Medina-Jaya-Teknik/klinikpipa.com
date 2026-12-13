@@ -17,10 +17,10 @@ import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Jasa Deteksi Pipa Bocor Bandung Tanpa Bobok Klinik Pipa",
+    absolute: "Jasa Deteksi Pipa Bocor Bandung Akurat | Klinik Pipa",
   },
   description:
-    "Jasa Deteksi Pipa Bocor Bandung Tanpa Bobok acak memakai sensor akustik dan kamera thermal untuk solusi tagihan air melonjak hubungi ☎️ 0898 9890 071",
+    "Jasa deteksi pipa bocor Bandung tanpa bobok acak memakai sensor akustik dan kamera thermal. Solusi tagihan PDAM naik, mulai Rp650rb. WA 0898-9890-071.",
   keywords: [
     "jasa deteksi pipa bocor bandung",
     "deteksi pipa bocor bandung",
@@ -35,13 +35,28 @@ export const metadata: Metadata = {
     canonical: `${siteConfig.domain}/layanan/deteksi-pipa-bocor-bandung`,
   },
   openGraph: {
-    title: "Jasa Deteksi Pipa Bocor Bandung Tanpa Bobok Klinik Pipa",
+    title: "Jasa Deteksi Pipa Bocor Bandung Akurat | Klinik Pipa",
     description:
-      "Jasa Deteksi Pipa Bocor Bandung Tanpa Bobok acak memakai sensor akustik dan kamera thermal untuk solusi tagihan air melonjak hubungi ☎️ 0898 9890 071",
+      "Jasa deteksi pipa bocor Bandung tanpa bobok acak memakai sensor akustik dan kamera thermal. Solusi tagihan PDAM naik, mulai Rp650rb. WA 0898-9890-071.",
     url: `${siteConfig.domain}/layanan/deteksi-pipa-bocor-bandung`,
     siteName: siteConfig.name,
     locale: "id_ID",
     type: "website",
+    images: [
+      {
+        url: `${siteConfig.domain}/images/layanan-deteksi-bocor.webp`,
+        width: 1200,
+        height: 675,
+        alt: "Jasa Deteksi Pipa Bocor Bandung Akurat - Klinik Pipa",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Jasa Deteksi Pipa Bocor Bandung Akurat | Klinik Pipa",
+    description:
+      "Jasa deteksi pipa bocor Bandung tanpa bobok acak memakai sensor akustik dan kamera thermal. Solusi tagihan PDAM naik, mulai Rp650rb. WA 0898-9890-071.",
+    images: [`${siteConfig.domain}/images/layanan-deteksi-bocor.webp`],
   },
 };
 

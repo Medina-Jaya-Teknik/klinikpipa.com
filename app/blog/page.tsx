@@ -8,12 +8,36 @@ import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Blog Panduan Perawatan Pipa Bandung Klinik Pipa",
+    absolute: "Blog & Panduan Perawatan Pipa Bandung | Klinik Pipa",
   },
   description:
-    "Blog Panduan Perawatan Pipa Bandung berisi tips mengatasi saluran mampet ciri pipa bocor dan cuci pipa air bersih hubungi ☎️ 0898 9890 071",
+    "Panduan praktis mengatasi saluran mampet tanpa soda api, tanda kebocoran pipa air PDAM, daftar biaya jasa, dan tips cuci pipa air bersih dari Klinik Pipa.",
   alternates: {
     canonical: `${siteConfig.domain}/blog`,
+  },
+  openGraph: {
+    title: "Blog & Panduan Perawatan Pipa Bandung | Klinik Pipa",
+    description:
+      "Panduan praktis mengatasi saluran mampet tanpa soda api, tanda kebocoran pipa air PDAM, daftar biaya jasa, dan tips cuci pipa air bersih dari Klinik Pipa.",
+    url: `${siteConfig.domain}/blog`,
+    siteName: siteConfig.name,
+    locale: "id_ID",
+    type: "website",
+    images: [
+      {
+        url: `${siteConfig.domain}/logo%20landscape.png`,
+        width: 1200,
+        height: 630,
+        alt: "Blog & Panduan Perawatan Pipa Klinik Pipa",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Blog & Panduan Perawatan Pipa Bandung | Klinik Pipa",
+    description:
+      "Panduan praktis mengatasi saluran mampet tanpa soda api, tanda kebocoran pipa air PDAM, daftar biaya jasa, dan tips cuci pipa air bersih dari Klinik Pipa.",
+    images: [`${siteConfig.domain}/logo%20landscape.png`],
   },
 };
 

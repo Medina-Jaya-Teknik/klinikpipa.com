@@ -21,10 +21,10 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Jasa Saluran Mampet Bandung Tanpa Bongkar Klinik Pipa",
+    absolute: "Jasa Saluran Mampet Bandung Tanpa Bongkar | Klinik Pipa",
   },
   description:
-    "Jasa Saluran Mampet Bandung Tanpa Bongkar keramik untuk WC wastafel floor drain dan got siaga 24 jam mulai Rp150rb di Klinik Pipa ☎️ 0898 9890 071",
+    "Jasa saluran mampet Bandung 24 jam tanpa bongkar keramik untuk WC, wastafel dapur, floor drain, dan got. Mulai Rp150rb, bergaransi lancar. WA 0898-9890-071.",
   keywords: [
     "jasa saluran mampet bandung",
     "jasa saluran mampet terdekat",
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
     canonical: `${siteConfig.domain}/layanan/saluran-mampet-bandung`,
   },
   openGraph: {
-    title: "Jasa Saluran Mampet Bandung Tanpa Bongkar Klinik Pipa",
+    title: "Jasa Saluran Mampet Bandung Tanpa Bongkar | Klinik Pipa",
     description:
-      "Jasa Saluran Mampet Bandung Tanpa Bongkar keramik untuk WC wastafel floor drain dan got siaga 24 jam mulai Rp150rb di Klinik Pipa ☎️ 0898 9890 071",
+      "Jasa saluran mampet Bandung 24 jam tanpa bongkar keramik untuk WC, wastafel dapur, floor drain, dan got. Mulai Rp150rb, bergaransi lancar. WA 0898-9890-071.",
     url: `${siteConfig.domain}/layanan/saluran-mampet-bandung`,
     siteName: siteConfig.name,
     locale: "id_ID",
@@ -55,6 +55,13 @@ export const metadata: Metadata = {
         alt: "Jasa Saluran Mampet Bandung Tanpa Bongkar - Klinik Pipa",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Jasa Saluran Mampet Bandung Tanpa Bongkar | Klinik Pipa",
+    description:
+      "Jasa saluran mampet Bandung 24 jam tanpa bongkar keramik untuk WC, wastafel dapur, floor drain, dan got. Mulai Rp150rb, bergaransi lancar. WA 0898-9890-071.",
+    images: [`${siteConfig.domain}/images/layanan-saluran-mampet.webp`],
   },
 };
 

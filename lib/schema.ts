@@ -3,7 +3,7 @@ import { siteConfig } from "@/config/site";
 export function generateLocalBusinessSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "Plumber", "ProfessionalService", "HomeAndConstructionBusiness"],
+    "@type": "Plumber",
     "@id": `${siteConfig.domain}/#organization`,
     name: siteConfig.name,
     legalName: siteConfig.legalName,
@@ -171,11 +171,10 @@ export function generateLocalBusinessSchema() {
     },
     areaServed: siteConfig.areas.map((a) => ({
       "@type": "AdministrativeArea",
-      name: `${a.name}, Bandung`,
+      name: a.slug === "bandung" ? "Kota Bandung, Jawa Barat" : `${a.displayName}, ${a.region}`,
     })),
     sameAs: [
       `https://wa.me/${siteConfig.whatsappNumber}`,
-      siteConfig.domain,
     ],
   };
 }
@@ -187,6 +186,7 @@ export function generateWebSiteSchema() {
     "@id": `${siteConfig.domain}/#website`,
     url: siteConfig.domain,
     name: siteConfig.name,
+    alternateName: [siteConfig.legalName, "klinikpipa.com"],
     description: siteConfig.description,
     inLanguage: "id-ID",
     publisher: {
@@ -449,7 +449,7 @@ export function generatePlumberServiceSchema(data: {
     },
     areaServed: siteConfig.areas.map((a) => ({
       "@type": "AdministrativeArea",
-      name: `${a.name}, Bandung`,
+      name: a.slug === "bandung" ? "Kota Bandung, Jawa Barat" : `${a.displayName}, ${a.region}`,
     })),
     aggregateRating: {
       "@type": "AggregateRating",
@@ -586,40 +586,60 @@ export function generateProductServiceSchema(data: {
 }
 
 export function generateAreaPageGraphSchema(
-  areaName: string,
-  areaSlug: string,
+  area: {
+    displayName: string;
+    slug: string;
+    region: string;
+    description: string;
+    subAreas?: string[];
+  },
   faqs: { question: string; answer: string }[]
 ) {
-  const pageUrl = `${siteConfig.domain}/kota/${areaSlug}`;
+  const pageUrl = `${siteConfig.domain}/kota/${area.slug}`;
+  const locationLabel =
+    area.slug === "bandung" ? area.displayName : `${area.displayName}, ${area.region}`;
+
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Service",
         "@id": `${pageUrl}/#service`,
-        name: `Jasa Saluran Mampet & Deteksi Pipa Bocor di ${areaName}`,
-        serviceType: "Jasa Saluran Mampet, Deteksi Pipa Bocor & Cuci Pipa Air Bersih",
+        name: `Jasa Saluran Mampet & Deteksi Pipa Bocor di ${area.displayName}`,
+        serviceType: "Jasa Saluran Mampet, Deteksi Pipa Bocor & Cuci Detox Pipa",
         image: `${siteConfig.domain}/images/layanan-saluran-mampet.webp`,
-        description: `Jasa saluran mampet tanpa bongkar keramik, deteksi kebocoran pipa air, dan cuci detox pipa 24 jam di ${areaName}, Bandung.`,
+        description: area.description,
         provider: {
           "@id": `${siteConfig.domain}/#organization`,
         },
-        areaServed: {
-          "@type": "City",
-          name: areaName,
-        },
+        areaServed: [
+          {
+            "@type": "AdministrativeArea",
+            name: locationLabel,
+            containedInPlace: {
+              "@type": "AdministrativeArea",
+              name: area.region,
+            },
+          },
+          ...(area.subAreas || []).map((sub) => ({
+            "@type": "Place",
+            name: sub,
+          })),
+        ],
         offers: {
-          "@type": "Offer",
+          "@type": "AggregateOffer",
           url: pageUrl,
           priceCurrency: "IDR",
-          price: "150000",
+          lowPrice: "150000",
+          highPrice: "850000",
+          offerCount: "3",
           availability: "https://schema.org/InStock",
         },
       },
       generateBreadcrumbSchema([
         { name: "Beranda", url: "/" },
-        { name: "Jasa Saluran Mampet Bandung", url: "/layanan/saluran-mampet-bandung" },
-        { name: areaName, url: `/kota/${areaSlug}` },
+        { name: "Area Layanan", url: "/#area" },
+        { name: area.displayName, url: `/kota/${area.slug}` },
       ]),
       generateFAQSchema(faqs),
     ],

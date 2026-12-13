@@ -1,8 +1,15 @@
 export interface AreaInfo {
   slug: string;
   name: string;
-  description?: string;
-  landmark?: string;
+  displayName: string;
+  region: string;
+  arrivalTime: string;
+  metaTitle: string;
+  metaDescription: string;
+  description: string;
+  localNotes: string;
+  landmark: string;
+  subAreas: string[];
 }
 
 export interface ServiceInfo {
@@ -22,7 +29,7 @@ export const siteConfig = {
   legalName: "Klinik Pipa Bandung",
   tagline: "Jasa saluran mampet Bandung, deteksi pipa bocor, dan cuci detox pipa",
   description:
-    "Klinik Pipa Bandung melayani saluran mampet deteksi pipa bocor dan cuci detox pipa air bersih 24 jam tanpa bongkar keramik hubungi ☎️ 0898 9890 071",
+    "Jasa saluran mampet Bandung, deteksi pipa bocor, dan cuci detox pipa 24 jam tanpa bongkar keramik. Tarif mulai Rp150rb, bergaransi. WA 0898-9890-071.",
   domain: "https://klinikpipa.com",
   phone: "+62 898-9890-071",
   phoneRaw: "+628989890071",
@@ -49,110 +56,299 @@ export const siteConfig = {
     {
       slug: "bandung",
       name: "Kota Bandung",
-      description: "Pusat layanan jasa saluran mampet Bandung, deteksi pipa bocor tersembunyi, dan detox pipa air bersih 24 jam.",
-      landmark: "Alun-Alun Bandung, Gedung Sate, Pasupati",
+      displayName: "Kota Bandung",
+      region: "Jawa Barat",
+      arrivalTime: "20-40 menit",
+      metaTitle: "Cakupan Layanan Pipa Kota Bandung 24 Jam | Klinik Pipa",
+      metaDescription:
+        "Daftar kecamatan layanan saluran mampet, deteksi pipa bocor, dan cuci detox pipa di Kota Bandung 24 jam tanpa bongkar. Mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Pusat pos layanan saluran mampet, deteksi pipa bocor tersembunyi, dan cuci detox pipa air bersih 24 jam untuk seluruh kecamatan di Kota Bandung.",
+      localNotes:
+        "Dari rumah tinggal di kawasan pusat kota hingga ruko, kafe, dan perkantoran, instalasi pipa lama maupun baru di Kota Bandung sering mengalami sumbatan lemak dapur, endapan kerak PDAM, serta kebocoran halus di balik keramik. Armada teknisi kami berangkat dari pos Sukajadi sehingga menjangkau Bandung Utara, Tengah, Timur, Barat, dan Selatan dengan cepat.",
+      landmark: "Alun-Alun Bandung, Gedung Sate, Jalan Braga, Pasupati",
+      subAreas: ["Bandung Wetan", "Sumur Bandung", "Lengkong", "Regol", "Cibeunying", "Sukajadi", "Cicendo", "Antapani"],
     },
     {
       slug: "sukajadi",
       name: "Sukajadi",
-      description: "Jasa saluran mampet, deteksi titik pipa bocor, dan pencucian kerak pipa air untuk rumah serta usaha area Sukajadi & PVJ.",
-      landmark: "Paris Van Java, Pasteur, Gunung Batu",
+      displayName: "Sukajadi",
+      region: "Kota Bandung",
+      arrivalTime: "15-30 menit",
+      metaTitle: "Jasa Saluran Mampet Sukajadi Bandung | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Sukajadi, PVJ, dan Pasteur tanpa bongkar keramik. Tangani WC, wastafel, dan pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Jasa saluran mampet, deteksi titik pipa bocor, dan pencucian kerak pipa air untuk hunian, kafe, dan usaha di sekitar Sukajadi dan PVJ.",
+      localNotes:
+        "Karena pos utama Klinik Pipa berada di Kelurahan Sukabungah, Kecamatan Sukajadi, panggilan darurat di sekitar Jalan Sukajadi, Cipedes, dan Pasteur bisa langsung ditangani dalam hitungan belasan menit. Kasus yang paling sering kami selesaikan di area ini meliputi lemak dapur restoran, kloset kosan tersumbat, dan pipa PDAM bocor di bawah lantai garasi.",
+      landmark: "Paris Van Java (PVJ), Jalan Sukajadi, Pasteur, Gunung Batu",
+      subAreas: ["Sukabungah", "Cipedes", "Pasteur", "Sukagalih", "Sukawarna", "Sekitar PVJ"],
     },
     {
       slug: "cicendo",
       name: "Cicendo",
-      description: "Pos siaga teknisi pelancar saluran mampet, deteksi pipa bocor akustik, dan detox pipa kotor tanpa bobok area Cicendo.",
-      landmark: "Stasiun Bandung, Rajawali, Pasirkaliki",
+      displayName: "Cicendo",
+      region: "Kota Bandung",
+      arrivalTime: "20-35 menit",
+      metaTitle: "Jasa Saluran Mampet Cicendo Bandung | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Cicendo, Pasirkaliki, dan Rajawali tanpa bongkar keramik. Tangani WC, wastafel, dan pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Pos siaga teknisi pelancar saluran mampet, deteksi pipa bocor akustik, dan cuci detox pipa kotor tanpa bobok untuk area Cicendo dan Pasirkaliki.",
+      localNotes:
+        "Kawasan Cicendo didominasi rumah lawas, hotel, ruko kuliner, dan perkantoran sekitar Pasirkaliki dan Stasiun Bandung. Banyak instalasi pipa di sini memiliki jalur belokan sempit yang rawan mampet jika dipaksa soda api. Kami memakai kabel spiral fleksibel dan kamera endoskop agar saluran lancar tanpa merusak lantai bangunan.",
+      landmark: "Stasiun Bandung, Istana Plaza, Pasirkaliki, Jalan Rajawali",
+      subAreas: ["Arjuna", "Husen Sastranegara", "Pajajaran", "Pamoyanan", "Pasirkaliki", "Sukaraja"],
     },
     {
       slug: "buah-batu",
       name: "Buah Batu",
-      description: "Jasa saluran mampet WC/wastafel, deteksi pipa bocor PDAM, dan flushing detox pipa kotor area Buah Batu & Batununggal.",
-      landmark: "Passer Kalapa, Batununggal, Terusan Buah Batu",
+      displayName: "Buah Batu",
+      region: "Kota Bandung",
+      arrivalTime: "25-40 menit",
+      metaTitle: "Jasa Saluran Mampet Buah Batu Bandung | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Buah Batu & Margacinta tanpa bongkar keramik. Tangani WC, wastafel dapur, got, dan pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Jasa saluran mampet WC dan wastafel, deteksi pipa bocor PDAM, serta cuci detox pipa kotor untuk perumahan dan ruko di Buah Batu.",
+      localNotes:
+        "Area Buah Batu, Margacinta, hingga Terusan Buah Batu memiliki banyak kompleks perumahan padat dan deretan usaha kuliner. Endapan minyak goreng di pipa wastafel serta saluran got halaman yang penuh pasir saat musim hujan menjadi keluhan rutin yang kami tuntaskan menggunakan mesin spiral torsi tinggi.",
+      landmark: "Jalan Buah Batu, Margacinta, Terusan Buah Batu, Sekejati",
+      subAreas: ["Cijawura", "Jatisari", "Margasari", "Sekejati", "Margacinta", "Terusan Buah Batu"],
     },
     {
       slug: "antapani",
       name: "Antapani",
-      description: "Pelancaran saluran mampet, deteksi pipa bocor halus di dinding, dan cuci kerak pipa air tanpa merusak lantai Antapani.",
-      landmark: "Gasibu Antapani, Terusan Jakarta",
+      displayName: "Antapani",
+      region: "Kota Bandung",
+      arrivalTime: "25-40 menit",
+      metaTitle: "Jasa Saluran Mampet Antapani Bandung | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Antapani & Terusan Jakarta tanpa bongkar keramik. Pelancaran WC, wastafel, got, dan pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Pelancaran saluran mampet, deteksi pipa bocor halus di dinding, dan cuci kerak pipa air tanpa merusak keramik lantai di kawasan Antapani.",
+      localNotes:
+        "Perumahan di Antapani banyak menggunakan instalasi pipa tanam di bawah lantai keramik dan tembok bersama. Saat muncul rembesan dinding atau tagihan air melonjak, sensor akustik geofon kami melacak titik bocor secara presisi sehingga perbaikan tidak perlu membongkar seluruh ruangan.",
+      landmark: "Terusan Jakarta, Gasibu Mini Antapani, Terminal Antapani",
+      subAreas: ["Antapani Kidul", "Antapani Kulon", "Antapani Tengah", "Antapani Wetan", "Terusan Jakarta", "Cicadas"],
     },
     {
       slug: "arcamanik",
       name: "Arcamanik",
-      description: "Jasa saluran mampet, pelacakan titik pipa bocor, dan detox instalasi pipa air bersih rumah area Arcamanik & Sukamiskin.",
-      landmark: "SOR Arcamanik, Pacantel, Cisaranten",
+      displayName: "Arcamanik",
+      region: "Kota Bandung",
+      arrivalTime: "25-45 menit",
+      metaTitle: "Jasa Saluran Mampet Arcamanik Bandung | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Arcamanik & Sukamiskin tanpa bongkar keramik. Tangani WC, wastafel, got, dan pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Jasa saluran mampet, pelacakan titik pipa bocor, dan cuci detox instalasi pipa air bersih untuk rumah tinggal di Arcamanik dan Sukamiskin.",
+      localNotes:
+        "Banyak rumah di Arcamanik dan Cisaranten menggunakan air tanah (jet pump/submersible) yang cenderung meninggalkan kerak kuning dan lumpur halus di dalam jalur pipa keran. Selain pelancaran saluran buangan mampet, layanan hydro detox pipa kami sering dipanggil untuk mengembalikan kejernihan dan debit air rumah.",
+      landmark: "SOR Arcamanik, Jalan Pacuan Kuda, Sukamiskin, Cisaranten",
+      subAreas: ["Cisaranten Bina Harapan", "Cisaranten Endah", "Cisaranten Kulon", "Sukamiskin", "Arcamanik Endah"],
     },
     {
       slug: "dago",
       name: "Dago / Coblong",
-      description: "Jasa saluran mampet, deteksi kebocoran pipa, dan detox instalasi air kosan, resto, serta hunian Dago dan Dipatiukur.",
-      landmark: "ITB, Simpang Dago, Dago Pakar",
+      displayName: "Dago & Coblong",
+      region: "Kota Bandung",
+      arrivalTime: "20-35 menit",
+      metaTitle: "Jasa Saluran Mampet Dago & Coblong | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Dago, Coblong, dan Dipatiukur tanpa bongkar keramik. Siap layani kosan, resto, dan rumah 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Jasa saluran mampet, deteksi kebocoran pipa, dan detox instalasi air untuk kosan, kafe, vila, serta hunian di Dago, Coblong, dan Dipatiukur.",
+      localNotes:
+        "Tingginya aktivitas indekos mahasiswa, kafe, dan restoran di sekitar ITB, Dipatiukur, dan Dago Atas membuat saluran floor drain kamar mandi dan grease trap dapur cepat tersumbat rambut serta lemak. Tim kami siap dipanggil malam hari maupun dini hari agar operasional usaha dan penghuni kos tidak terganggu.",
+      landmark: "ITB, Simpang Dago, Dipatiukur, Dago Pakar",
+      subAreas: ["Cipaganti", "Dago", "Lebak Gede", "Lebak Siliwangi", "Sadang Serang", "Sekeloa", "Dago Pakar"],
     },
     {
       slug: "cileunyi",
       name: "Cileunyi",
-      description: "Layanan pelancar saluran mampet, deteksi kebocoran pipa tersembunyi, dan detox pipa kotor wilayah Cileunyi & Jatinangor.",
-      landmark: "Gerbang Tol Cileunyi, Ubertos, Cibiru",
+      displayName: "Cileunyi & Jatinangor",
+      region: "Kabupaten Bandung",
+      arrivalTime: "35-55 menit",
+      metaTitle: "Jasa Saluran Mampet Cileunyi & Jatinangor | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Cileunyi & Jatinangor tanpa bongkar keramik. Tangani WC, wastafel kosan, got, dan pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Layanan pelancar saluran mampet, deteksi kebocoran pipa tersembunyi, dan cuci detox pipa kotor untuk rumah dan kosan di Cileunyi serta Jatinangor.",
+      localNotes:
+        "Wilayah Cileunyi, Cinunuk, hingga kawasan kampus Jatinangor dipenuhi rumah klaster dan bangunan indekos bertingkat. Kami menangani sumbatan pipa vertikal antar lantai, kloset mampet benda asing, hingga pelacakan pipa pompa air yang bocor di bawah halaman rumah.",
+      landmark: "Gerbang Tol Cileunyi, Cinunuk, Kawasan Kampus Jatinangor",
+      subAreas: ["Cileunyi Kulon", "Cileunyi Wetan", "Cinunuk", "Cibiru Hilir", "Cimekar", "Jatinangor"],
     },
     {
       slug: "ujungberung",
       name: "Ujungberung",
-      description: "Jasa saluran mampet tanpa bongkar, pelacakan pipa bocor, dan detox pipa air keran keruh area Ujungberung.",
-      landmark: "Alun-Alun Ujungberung, AH Nasution",
+      displayName: "Ujungberung",
+      region: "Kota Bandung",
+      arrivalTime: "30-45 menit",
+      metaTitle: "Jasa Saluran Mampet Ujungberung Bandung | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Ujungberung & AH Nasution tanpa bongkar keramik. Pelancaran WC, wastafel, dan deteksi pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Jasa saluran mampet tanpa bongkar keramik, pelacakan pipa bocor, dan cuci detox pipa air keran keruh di kawasan Ujungberung dan AH Nasution.",
+      localNotes:
+        "Rumah dan pertokoan di sepanjang Jalan AH Nasution hingga kaki perbukitan Ujungberung kerap menghadapi saluran got penuh endapan pasir serta pipa air bersih yang berkerak lumpur. Mesin spiral dan hydro pressure flushing kami membersihkan pipa hingga tuntas tanpa merusak struktur rumah.",
+      landmark: "Alun-Alun Ujungberung, Jalan AH Nasution, Ubertos",
+      subAreas: ["Cigending", "Pasanggrahan", "Pasirendah", "Pasirjati", "Pasirwangi", "Sindangjaya"],
     },
     {
       slug: "cimahi",
       name: "Cimahi",
-      description: "Jasa saluran mampet bergaransi, deteksi pipa bocor, dan hydro detox pipa air kotor area Kota Cimahi & sekitarnya.",
-      landmark: "Alun-Alun Cimahi, Leuwigajah, Cihanjuang",
+      displayName: "Kota Cimahi",
+      region: "Kota Cimahi",
+      arrivalTime: "25-40 menit",
+      metaTitle: "Jasa Saluran Mampet Cimahi 24 Jam | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Kota Cimahi tanpa bongkar keramik. Melayani Cimahi Utara, Tengah, dan Selatan untuk WC, wastafel, serta pipa bocor. WA 0898-9890-071.",
+      description:
+        "Jasa saluran mampet bergaransi, deteksi pipa bocor sensor akustik, dan cuci detox pipa air bersih untuk rumah serta ruko di seluruh Kota Cimahi.",
+      localNotes:
+        "Berbatasan langsung dengan pos utama kami di Bandung Barat Daya/Sukajadi, akses teknisi ke Cimahi Utara, Cimahi Tengah, dan Cimahi Selatan sangat cepat. Kami rutin menangani wastafel penuh lemak, kloset mampet, serta kebocoran pipa air PDAM di perumahan Cihanjuang, Baros, hingga Leuwigajah.",
+      landmark: "Alun-Alun Cimahi, Baros, Leuwigajah, Cihanjuang",
+      subAreas: ["Cimahi Utara", "Cimahi Tengah", "Cimahi Selatan", "Cihanjuang", "Baros", "Leuwigajah", "Cibabat"],
     },
     {
       slug: "kopo",
       name: "Kopo / Babakan Ciparay",
-      description: "Layanan darurat deteksi pipa bocor bawah keramik & pelancaran saluran mampet area Kopo, Margahayu & sekitarnya 24 jam.",
-      landmark: "Miko Mall, Kopo Sayati, Terusan Kopo, Pasar Caringin",
+      displayName: "Kopo & Margahayu",
+      region: "Kota & Kab. Bandung",
+      arrivalTime: "25-45 menit",
+      metaTitle: "Jasa Saluran Mampet Kopo & Margahayu | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Kopo, Babakan Ciparay, dan Margahayu tanpa bongkar keramik. Tangani WC, wastafel, dan pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Layanan pelancaran saluran mampet dan deteksi pipa bocor bawah keramik 24 jam untuk perumahan, ruko, dan pabrik di Kopo serta Margahayu.",
+      localNotes:
+        "Kawasan Kopo, Taman Kopo Indah (TKI), Babakan Ciparay, hingga Kopo Sayati memiliki banyak perumahan klaster, gudang, dan usaha kuliner. Tim kami terbiasa melancarkan saluran buangan dapur, got utama, serta melacak pipa bocor tersembunyi tanpa membobok halaman atau lantai keramik secara acak.",
+      landmark: "Miko Mall, Taman Kopo Indah, Kopo Sayati, Pasar Caringin",
+      subAreas: ["Babakan Ciparay", "Kopo", "Taman Kopo Indah", "Margahayu", "Kopo Sayati", "Sukamenak"],
     },
     {
       slug: "lembang",
       name: "Lembang / Bandung Barat",
-      description: "Jasa deteksi pipa air bocor villa & hunian serta detox kerak pipa air dingin/panas area Lembang & Maribaya.",
-      landmark: "Floating Market, Alun-Alun Lembang, Setiabudi Atas, Maribaya",
+      displayName: "Lembang",
+      region: "Kabupaten Bandung Barat",
+      arrivalTime: "30-50 menit",
+      metaTitle: "Jasa Saluran Mampet Lembang 24 Jam | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Lembang, Setiabudi Atas, dan Maribaya tanpa bongkar keramik. Tangani WC, pipa bocor vila, dan cuci pipa mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Jasa saluran mampet, deteksi pipa bocor vila dan hunian, serta cuci detox kerak pipa air dingin dan panas di Lembang serta Maribaya.",
+      localNotes:
+        "Suhu dingin di Lembang membuat minyak dan lemak dapur lebih cepat membeku di dalam pipa pembuangan rumah, kafe, dan vila. Selain pelancaran saluran mampet, kami juga menangani deteksi bocor pada jalur pipa air panas water heater serta pengurasan kerak pipa air pegunungan.",
+      landmark: "Alun-Alun Lembang, Floating Market, Setiabudi Atas, Maribaya",
+      subAreas: ["Lembang", "Cikole", "Kayuambon", "Jayagiri", "Gudangkahuripan", "Maribaya", "Cikahuripan"],
     },
     {
       slug: "soreang",
       name: "Soreang / Bandung Selatan",
-      description: "Spesialis deteksi kebocoran pipa air PDAM & pelancar saluran mampet tanpa bongkar di Soreang, Banjaran & Katapang.",
-      landmark: "Stadion Si Jalak Harupat, Komplek Pemda Soreang, Tol Soroja",
+      displayName: "Soreang & Katapang",
+      region: "Kabupaten Bandung",
+      arrivalTime: "35-55 menit",
+      metaTitle: "Jasa Saluran Mampet Soreang & Katapang | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Soreang, Katapang, dan Banjaran tanpa bongkar keramik. Tangani WC, wastafel, got, dan pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Spesialis pelancaran saluran mampet tanpa bongkar keramik, deteksi pipa bocor PDAM, dan cuci detox pipa di Soreang, Katapang, dan Banjaran.",
+      localNotes:
+        "Akses Tol Soroja memungkinkan teknisi kami menjangkau Soreang, Katapang, dan Gading Tutuka dengan lebih cepat. Kami melayani pelancaran saluran rumah subsidi maupun klaster, pembersihan got mampet, serta deteksi kebocoran pipa pompa air yang membuat mesin sering hidup-mati sendiri.",
+      landmark: "Komplek Pemda Soreang, Tol Soroja, Stadion Si Jalak Harupat",
+      subAreas: ["Soreang", "Pamekaran", "Sadu", "Gading Tutuka", "Katapang", "Banjaran"],
     },
     {
       slug: "bojongsoang",
       name: "Bojongsoang / Dayeuhkolot",
-      description: "Penanganan saluran mampet kosan/rumah tinggal & deteksi pipa bocor pompa air wilayah Bojongsoang & Baleendah.",
+      displayName: "Bojongsoang & Dayeuhkolot",
+      region: "Kabupaten Bandung",
+      arrivalTime: "30-45 menit",
+      metaTitle: "Jasa Saluran Mampet Bojongsoang | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Bojongsoang, Dayeuhkolot, dan Baleendah tanpa bongkar keramik. Tangani WC, kosan, dan pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Penanganan saluran mampet untuk kosan dan rumah tinggal, deteksi pipa bocor pompa air, serta cuci pipa di Bojongsoang dan Dayeuhkolot.",
+      localNotes:
+        "Sekitar Telkom University, Podomoro Park, dan Dayeuhkolot memiliki kepadatan kos-kosan dan perumahan baru yang tinggi. Masalah WC mampet, saluran kamar mandi lambat surut, hingga pipa air bersih yang keruh dapat kami selesaikan tanpa merusak lantai keramik.",
       landmark: "Telkom University, Buah Batu Square, Podomoro Park",
+      subAreas: ["Bojongsoang", "Lengkong", "Cipagalo", "Buahbatu", "Dayeuhkolot", "Baleendah"],
     },
     {
       slug: "batununggal",
       name: "Batununggal / Mengger",
-      description: "Layanan profesional deteksi pipa bocor akustik, detox pipa keran berbau & pelancaran wastafel mampet Batununggal.",
-      landmark: "Komplek Batununggal Indah, Soekarno Hatta, Mengger",
+      displayName: "Batununggal & Mengger",
+      region: "Kota Bandung",
+      arrivalTime: "25-40 menit",
+      metaTitle: "Jasa Saluran Mampet Batununggal | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Batununggal & Mengger tanpa bongkar keramik. Tangani WC, wastafel, floor drain, dan pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Layanan pelancaran saluran mampet, deteksi pipa bocor akustik, dan cuci detox pipa air keran berbau untuk hunian di Batununggal dan Mengger.",
+      localNotes:
+        "Hunian besar di Komplek Batununggal Indah dan kawasan Soekarno Hatta membutuhkan pengerjaan yang rapi tanpa membongkar lantai granit atau marmer. Mesin spiral fleksibel dan detektor akustik kami bekerja presisi sehingga rumah tetap bersih dan utuh.",
+      landmark: "Komplek Batununggal Indah, Jalan Soekarno Hatta, Mengger",
+      subAreas: ["Batununggal Indah", "Binong", "Cibangkong", "Gumuruh", "Kacapiring", "Mengger"],
     },
     {
       slug: "pasteur",
       name: "Pasteur / Sukasari",
-      description: "Pos reaksi cepat teknisi pelancar pipa mampet restoran/hotel & deteksi kebocoran pipa tanpa bobok area Pasteur.",
-      landmark: "Gerbang Tol Pasteur, Setrasari, Surya Sumantri, Maranatha",
+      displayName: "Pasteur & Sukasari",
+      region: "Kota Bandung",
+      arrivalTime: "15-30 menit",
+      metaTitle: "Jasa Saluran Mampet Pasteur & Sukasari | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Pasteur, Setrasari, dan Sukasari tanpa bongkar keramik. Siap layani rumah, hotel, dan resto 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Pos reaksi cepat teknisi pelancar saluran mampet untuk rumah, hotel, dan restoran serta deteksi kebocoran pipa tanpa bobok di Pasteur dan Sukasari.",
+      localNotes:
+        "Lokasi Pasteur, Setrasari, dan Surya Sumantri sangat dekat dari markas teknisi kami di Sukajadi. Baik untuk kebutuhan rumah tangga maupun panggilan darurat hotel, klinik, dan kafe di sekitar Kampus Maranatha, tim kami bisa segera meluncur 24 jam.",
+      landmark: "Gerbang Tol Pasteur, Setrasari Mall, Jalan Surya Sumantri, Maranatha",
+      subAreas: ["Pasteur", "Setrasari", "Sukasari", "Sarijadi", "Gegerkalong", "Isola", "Surya Sumantri"],
     },
     {
       slug: "cibiru",
       name: "Cibiru / Gedebage",
-      description: "Jasa pelancar saluran got mampet, cuci pipa air bersih & deteksi pipa bocor area Cibiru, Panyileukan & Gedebage.",
-      landmark: "Bundaran Cibiru, UIN Sunan Gunung Djati, Stadion GBLA, Summarecon",
+      displayName: "Cibiru & Gedebage",
+      region: "Kota Bandung",
+      arrivalTime: "30-50 menit",
+      metaTitle: "Jasa Saluran Mampet Cibiru & Gedebage | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Cibiru, Panyileukan, dan Gedebage tanpa bongkar keramik. Tangani WC, wastafel, dan pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Jasa pelancar saluran got dan wastafel mampet, cuci detox pipa air bersih, serta deteksi pipa bocor di Cibiru, Panyileukan, dan Gedebage.",
+      localNotes:
+        "Pertumbuhan klaster modern di Gedebage, Summarecon Bandung, hingga perumahan padat di Panyileukan dan Cibiru menuntut penanganan pipa yang aman bagi instalasi baru maupun lama. Kami siap menangani saluran dapur, kamar mandi, bak kontrol got, hingga kebocoran pipa tanam.",
+      landmark: "Bundaran Cibiru, UIN Sunan Gunung Djati, Stadion GBLA, Summarecon Bandung",
+      subAreas: ["Cibiru", "Cipadung", "Palasari", "Pasirbiru", "Panyileukan", "Gedebage", "Summarecon Bandung"],
     },
     {
       slug: "padalarang",
       name: "Padalarang / KBP",
-      description: "Layanan deteksi pipa bocor tersembunyi & pembersihan saluran pembuangan mampet area Padalarang & Kota Baru Parahyangan.",
-      landmark: "Stasiun Whoosh Padalarang, Kota Baru Parahyangan, Tagog Padalarang",
+      displayName: "Padalarang & KBP",
+      region: "Kabupaten Bandung Barat",
+      arrivalTime: "30-50 menit",
+      metaTitle: "Jasa Saluran Mampet Padalarang & KBP | Klinik Pipa",
+      metaDescription:
+        "Jasa saluran mampet Padalarang & Kota Baru Parahyangan tanpa bongkar keramik. Tangani WC, wastafel, dan pipa bocor 24 jam mulai Rp150rb. WA 0898-9890-071.",
+      description:
+        "Jasa saluran mampet tanpa bongkar keramik, deteksi pipa bocor sensor akustik, dan cuci detox pipa air bersih untuk rumah serta ruko di Padalarang dan Kota Baru Parahyangan.",
+      localNotes:
+        "Kawasan Kota Baru Parahyangan (KBP), Tagog Padalarang, Cimareme, hingga sekitar Stasiun Whoosh Padalarang didominasi hunian klaster modern dan area komersial yang keramiknya sangat disayangkan jika harus dibobok saat pipa bermasalah. Selain sumbatan lemak wastafel dan WC, wilayah Padalarang juga kerap mengalami penumpukan kerak kapur di pipa air bersih. Teknisi kami meluncur cepat via akses Tol Padalarang dan jalur Cimahi membawa mesin spiral, sensor akustik, dan alat hydro flushing.",
+      landmark: "Kota Baru Parahyangan (KBP), Stasiun Whoosh Padalarang, IKEA KBP, Tagog Padalarang",
+      subAreas: [
+        "Kota Baru Parahyangan (KBP)",
+        "Tagog Padalarang",
+        "Kertamulya",
+        "Kertajaya",
+        "Ciburuy",
+        "Cimareme",
+        "Ngamprah",
+        "Cipendeuy",
+      ],
     },
   ] as AreaInfo[],
   services: [

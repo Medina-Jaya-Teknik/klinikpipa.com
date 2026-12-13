@@ -9,19 +9,19 @@ import { defaultFaqs } from "@/lib/faq-data";
 import BlogPreviewSection from "@/components/BlogPreviewSection";
 import MapSection from "@/components/MapSection";
 import CTASection from "@/components/CTASection";
-import { generateFAQSchema, generateServiceSchema } from "@/lib/schema";
+import { generateFAQSchema, generateServiceSchema, generateWebSiteSchema } from "@/lib/schema";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Klinik Pipa Bandung Saluran Mampet Deteksi Pipa Bocor",
+    absolute: "Jasa Saluran Mampet Bandung & Pipa Bocor | Klinik Pipa",
   },
   description: siteConfig.description,
   alternates: {
     canonical: siteConfig.domain,
   },
   openGraph: {
-    title: "Klinik Pipa Bandung Saluran Mampet Deteksi Pipa Bocor",
+    title: "Jasa Saluran Mampet Bandung & Pipa Bocor | Klinik Pipa",
     description: siteConfig.description,
     url: siteConfig.domain,
     siteName: siteConfig.name,
@@ -36,9 +36,16 @@ export const metadata: Metadata = {
       },
     ],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Jasa Saluran Mampet Bandung & Pipa Bocor | Klinik Pipa",
+    description: siteConfig.description,
+    images: [`${siteConfig.domain}/logo%20landscape.png`],
+  },
 };
 
 export default function Home() {
+  const webSiteSchema = generateWebSiteSchema();
   const faqSchema = generateFAQSchema(defaultFaqs);
   const homeServiceSchema = generateServiceSchema(
     "Jasa Saluran Mampet Bandung, Deteksi Pipa Bocor & Cuci Detox Pipa",
@@ -48,11 +55,11 @@ export default function Home() {
 
   return (
     <>
-      {/* Homepage FAQ & Comprehensive Service Schema for Google Search Rich Snippets */}
+      {/* Homepage WebSite (Google Site Name), FAQ & Service Schema */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify([faqSchema, homeServiceSchema]),
+          __html: JSON.stringify([webSiteSchema, faqSchema, homeServiceSchema]),
         }}
       />
       <Hero />

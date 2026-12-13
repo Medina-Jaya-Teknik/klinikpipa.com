@@ -6,12 +6,36 @@ import CTASection from "@/components/CTASection";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Tentang Kami Profil Klinik Pipa Bandung",
+    absolute: "Tentang Klinik Pipa Bandung | Teknisi Pipa 24 Jam",
   },
   description:
-    "Tentang Kami Profil Klinik Pipa Bandung penyedia layanan pelancaran saluran mampet deteksi pipa bocor dan detox pipa 24 jam hubungi ☎️ 0898 9890 071",
+    "Profil Klinik Pipa Bandung, spesialis pelancaran saluran mampet, deteksi pipa bocor sensor akustik, dan cuci detox pipa air bersih 24 jam tanpa bongkar.",
   alternates: {
     canonical: `${siteConfig.domain}/tentang`,
+  },
+  openGraph: {
+    title: "Tentang Klinik Pipa Bandung | Teknisi Pipa 24 Jam",
+    description:
+      "Profil Klinik Pipa Bandung, spesialis pelancaran saluran mampet, deteksi pipa bocor sensor akustik, dan cuci detox pipa air bersih 24 jam tanpa bongkar.",
+    url: `${siteConfig.domain}/tentang`,
+    siteName: siteConfig.name,
+    locale: "id_ID",
+    type: "website",
+    images: [
+      {
+        url: `${siteConfig.domain}/logo%20landscape.png`,
+        width: 1200,
+        height: 630,
+        alt: "Profil Klinik Pipa Bandung",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Tentang Klinik Pipa Bandung | Teknisi Pipa 24 Jam",
+    description:
+      "Profil Klinik Pipa Bandung, spesialis pelancaran saluran mampet, deteksi pipa bocor sensor akustik, dan cuci detox pipa air bersih 24 jam tanpa bongkar.",
+    images: [`${siteConfig.domain}/logo%20landscape.png`],
   },
 };
 

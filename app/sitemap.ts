@@ -4,7 +4,7 @@ import { blogPosts } from "@/lib/blog-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.domain;
-  const siteUpdatedAt = new Date("2026-12-11T00:00:00+07:00");
+  const siteUpdatedAt = new Date("2026-12-13T00:00:00+07:00");
 
   // 1. Static & Core Service Silo Routes
   const staticRoutes = [
